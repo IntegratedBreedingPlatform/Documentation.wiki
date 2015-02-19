@@ -1,0 +1,1 @@
+//TODO add general technical overview of BMS and tech stack etc.
