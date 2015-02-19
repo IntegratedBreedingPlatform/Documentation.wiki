@@ -8,7 +8,7 @@ Assuming this limitation is understood, following are the key steps to create a 
 2. Run the installer and follow the wizard prompts. Select at least one crop database to install on the installation components screen.
 3. On the **Environment specific parameters** screen, enter the address of the host and the port using which the BMS will be accessed by remote users. e.g. ![InstallationEnvParametersScreen](https://github.com/digitalabs/Documentation/blob/master/images/InstallationEnvParametersScreen.png)
   * Values specified on this screen are used to replace the default web tool URLs - localhost:18080 - in the `workbench.workbench_tool` table.
-  * Note that values specified in this screen are only used for web tool URLs. BMS Tomcat internally still runs on the default port 18080. External URL host and port could be different from default and be specified via this screen. For the usual local only installation, leave the default values on this screen.
+  * Note that values specified in this screen are only used for web tool URLs. BMS Tomcat internally still runs on the default port 18080. External URL host and port could be different from default and be specified via this screen. For the usual local only installation the default values on this screen are left as is.
 
 4. Make sure the port (default 18080) is allowed on your network firewall.
 5. Complete the installation process. Don't start BMS yet.
@@ -18,9 +18,9 @@ Assuming this limitation is understood, following are the key steps to create a 
   * `url.germplasm.import`
   * `url.germplasm.details`
 7. Start BMS.
-9. Access BMS remotely via a browser using the URL we configured it to use.
+9. Access BMS remotely via a browser using the URL we configured it to use e.g. if the values were as shown in screenshot above URL will be `http://ibws-clone.cloudapp.net:18080/ibpworkbench/main`
 8. Create a user and login. Create a program and launch it.
-9. Check that the  sure all Web tools under the *Breeding Activities* and *Information Management* categories in sidebar menu -  such as *Manage Lists* and *Import Germplasm* - can be launched without any 404 errors.
+9. Check that all web tools under the *Breeding Activities* and *Information Management* categories in sidebar menu -  such as *Manage Lists* and *Import Germplasm* - can be launched without any HTTP 404 errors.
 
 
 
