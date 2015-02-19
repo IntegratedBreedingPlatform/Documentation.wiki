@@ -5,10 +5,22 @@ Given most components of BMS are web based applications, it can also be installe
 Assuming this limitation is understood, following are the key steps to create a centralised (aka cloud) deployment of the BMS. We will use v4.x (merged-db) for our example. Centralised deployment of BMS v3.x won't be covered here. BMS installation via installer is currently only supported on Windows. 
 
 1. Download the BMS v4.x installer.
-2. Run the installer and follow the wizard prompts.
-3. On the **Environment specific parameters** screen, enter the address of the host and the port using which the BMS will be accessed by remote users. e.g. ![InstallationEnvParametersScreen](https://www.dropbox.com/s/da4bwyma4bv08eo/InstallationEnvParametersScreen.png)
+2. Run the installer and follow the wizard prompts. Select at least one crop database to install on the installation components screen.
+3. On the **Environment specific parameters** screen, enter the address of the host and the port using which the BMS will be accessed by remote users. e.g. ![InstallationEnvParametersScreen](https://github.com/digitalabs/Documentation/blob/master/images/InstallationEnvParametersScreen.png)
+  * Values specified on this screen are used to replace the default web tool URLs - localhost:18080 - in the `workbench.workbench_tool` table.
+  * Note that values specified in this screen are only used for web tool URLs. BMS Tomcat internally still runs on the default port 18080. External URL host and port could be different from default and be specified via this screen. For the usual local only installation, leave the default values on this screen.
+
 4. Make sure the port (default 18080) is allowed on your network firewall.
-5. TODO add remaining instructions for properties file changes..
+5. Complete the installation process. Don't start BMS yet.
+6. Assuming the installation process ran successfully, go to the installation directory usually `C:\Breeding Management System` and open file `infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\fieldbook.properties` in a text editor. Change values of following properties to replace `localhost` with the hostname we used in step 3.
+  * `url.program.locations` 
+  * `url.program.breeding.methods`
+  * `url.germplasm.import`
+  * `url.germplasm.details`
+7. Start BMS.
+9. Access BMS remotely via a browser using the URL we configured it to use.
+8. Create a user and login. Create a program and launch it.
+9. Check that the  sure all Web tools under the *Breeding Activities* and *Information Management* categories in sidebar menu -  such as *Manage Lists* and *Import Germplasm* - can be launched without any 404 errors.
 
 
 
