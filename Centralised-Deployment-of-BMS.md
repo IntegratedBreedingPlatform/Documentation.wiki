@@ -12,7 +12,7 @@ Assuming this limitation is understood, following are the key steps to create a 
 
 4. Make sure the port (default 18080) is allowed on your network firewall.
 5. Complete the installation process. Don't start BMS yet.
-6. Assuming the installation process ran successfully, go to the installation directory usually `C:\Breeding Management System` and open file `infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\fieldbook.properties` in a text editor. Change values of following properties to replace `localhost` with the hostname we used in step 3.
+6. **NOTE: This step applies to BMS versions older than 4.0.2 only. As of 4.0.2, the host and port are not hard coded in property file anymore.**. Assuming the installation process ran successfully, go to the installation directory usually `C:\Breeding Management System` and open file `infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\fieldbook.properties` in a text editor. Change values of following properties to replace `localhost` with the hostname we used in step 3.
   * `url.program.locations` 
   * `url.program.breeding.methods`
   * `url.germplasm.import`
