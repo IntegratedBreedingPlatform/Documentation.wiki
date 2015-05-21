@@ -18,21 +18,39 @@ These functionalities are provided by various web applications and desktop tools
 
 ## Component Applications of BMS
 
-* Workbench
-* Breeding Manager
-* Germplasm Study Browser
-* Fieldbook
-* Dataset Importer
-* Workbench Launcher
-* BMSAPI
+* [Workbench](https://github.com/IntegratedBreedingPlatform/Workbench)
+* [Fieldbook](https://github.com/IntegratedBreedingPlatform/Fieldbook)
+* [Breeding Manager](https://github.com/IntegratedBreedingPlatform/BreedingManager)
+* [Germplasm Study Browser](https://github.com/IntegratedBreedingPlatform/GermplasmStudyBrowser)
+* [BMSAPI](https://github.com/IntegratedBreedingPlatform/BMSAPI)
+* [Dataset Importer](https://github.com/IntegratedBreedingPlatform/DatasetImporter)
+* [GDMS](https://github.com/IntegratedBreedingPlatform/GDMS)
 
 All of the web applications utilise following two libraries for database access and common utility functions:
-* Middleware
-* Commons
+* [Middleware](https://github.com/IntegratedBreedingPlatform/Middleware)
+* [Commons](https://github.com/IntegratedBreedingPlatform/Commons)
+
+In addition to these core web applications, BMS utilises some third-party desktop tools for some parts of the overall breeding management workflow. These tools are :
+
+* [Breeding View](http://www.vsni.co.uk/)
+ * Experimental Design
+ * Single Site Analysis (SSA)
+ * Multi Site Analysis (MSA)
+* [Breeding Manager](http://www.vsni.co.uk/) - 32-bit only
+* [OptiMAS](http://moulon.inra.fr/optimas/index.html)
+* [MBDT](https://www.integratedbreeding.net/179/training/bms-user-manual/marker-assisted-backcross-breeding-tool) - 32-bit only.
+And following other libraries which are dependencies of the above tools:
+* [Graphviz](http://www.graphviz.org/)
+* [R](http://www.r-project.org/)
+* [Flapjack](http://ics.hutton.ac.uk/flapjack/)
 
 ## Tech Stack
-* Spring
-* Hibernate
-* MySQL
-* Tomcat
-* Install4j
+* [Spring](http://spring.io/)
+* [Hibernate](http://hibernate.org/)
+* [MySQL](http://www.mysql.com/)
+* [Tomcat](http://tomcat.apache.org/)
+* [Maven](https://maven.apache.org/)
+* [Bootstrap](http://getbootstrap.com/)
+* [AngularJS](https://angularjs.org/)
+* [Vaadin](https://vaadin.com/home)
+* [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
