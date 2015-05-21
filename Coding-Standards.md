@@ -33,7 +33,10 @@
 
 
 # Back End
-* Follow [Google's Java standards](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html).
-* Import the following formatter and code clean up settings into Eclipse. These settings follow Google's Java standards.
-** Formatter
-** Clean up
+Follow [Google's Java standards](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html).
+
+Import the following formatter and code clean up settings into Eclipse. These settings follow Google's Java standards.
+* [Formatter](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-google-formatting.xml)
+* [Clean up](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-google-cleanup.xml)
+
+These can be run in Eclipse via _Eclipse Code Window_ > _Right Click_ > _Source_ > _Format_ and _Eclipse Code Window_ > _Right Click_ > _Source_ > _Cleanup_.
