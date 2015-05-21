@@ -47,7 +47,7 @@ This section is intended for capturing FAQs and details about some of the checkl
 Changes have been compiled, built, packaged using maven command line and deployed to standalone server outside Eclipse and tested with Workbench
 
 ## Acceptance Tests
-* How do you know if you have to write an acceptance test or not?
+**How do you know if you have to write an acceptance test or not?**
 * If you are writing a new feature, you must start with a feature file and core scenarios for it.
 * When you are working in an area of existing features, look at the smoke test suit in Test Link. See what smoke test is manually carried out for this feature when smoke testing. Start a feature file for this feature capturing the high level feature and scenario that is manually repeated with TestLink every time we smoke test. Try and automate with stepdefs and selenium. Start with a very very basic feature description and the most common simple scenario. Do not try to cover all the scenario at once. 
 
@@ -67,13 +67,16 @@ Changes have been compiled, built, packaged using maven command line and deploye
 * Do the commit messages describe the changes clearly? See operational ground rules on Git Workflow page.
 
 ## Testing Database Scripts
-(Dual-DB) As a developer working on new or modifying database scripts, how should I do integration testing for my changes?
+
+**(Dual-DB) As a developer working on new or modifying database scripts, how should I do integration testing for my changes?**
+
 1. Place a copy of the sql script files inside the <BMS directory>/database/local/common-update/<new date folder>
 2. Update the schema version under <BMS directory>/database/local/common and <BMS directory>/database/local/common-update/<new date folder>
 3. After doing # 2 and #3, test the create program and restore backup functionalities.
 4. If # 3 passed, can proceed with the commit. After commit, use RestoreUtilTest class under IBPWorkbench project to verify that new scripts will not break restore.
 
 **(Single-DB) As a developer working on new or modifying database scripts, how can I test my changes?**
+
 1. Place a copy of the sql script files inside the <BMS directory>/merged/common-update/<new date folder>
 2. Update the schema version under <BMS directory>/merged/common and <BMS directory>/merged/common-update/<new date folder>
 3. If script changes are common, make sure to run Groovy script createcropschema for ALL crops. Else if script change is crop specific, just run createcropschema Groovy script for specific crop.
