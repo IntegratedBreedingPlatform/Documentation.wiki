@@ -8,7 +8,7 @@ Welcome to the BMS Documentation wiki!
   * [Code Reviews]() - Pull Requests for external collaborating teams
   * Centralised workflow for Leafnode team https://leafnode.atlassian.net/wiki/display/LeafnodeDev/Git+Workflow
 * [Development Done Checklist]()
-* [Coding Standards]()
+* [Coding Standards](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Coding-Standards)
   * https://leafnode.atlassian.net/wiki/display/LeafnodeDev/Clean+Code
 
 * [Code Quality Analysis]()
