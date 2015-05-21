@@ -17,11 +17,23 @@
 * Declare classes and ids using `hyphenated-lower-case`
 * Only use an id on an element if you can guarantee that it will be the _only_ element with that id on the page, otherwise use a class
 
-
-
 ## JavaScript
 
+
 ## CSS
+* CSS must be valid
+* Use meaningful class names. Don't use cryptic names that someone couldn't understand without an explanation.
+* Avoid qualifying id and class names with type selectors, i.e. don't use `div.error {}` instead use `.error`
+* Prefix classes with a short, meaningful prefix related to the module or feature that this class is for, e.g. `om-title` is for styling the title of the Ontology Manager.
+* Omit units after "0" values, e.g. `margin: 0;`
+* Avoid user agent detection and CSS "hacks" such as `!important`
+* Order declarations with [this ordering](http://codeguide.co/#css-declaration-order)
+* Use a semicolon after each declaration
+* Put each selector and declaration on a new line
 
 
 # Back End
+* Follow [Google's Java standards](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html).
+* Import the following formatter and code clean up settings into Eclipse. These settings follow Google's Java standards.
+** Formatter
+** Clean up
