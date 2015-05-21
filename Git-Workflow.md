@@ -7,9 +7,9 @@ We use the source control system (Git) for
 
 # Core Principles
 * We use Git as our source control system. 
-* Our workflow is primarily a centralised workflow with some elements of feature branch workflow - based on central repository hosted at GitHub. 
+* Our workflow is primarily a [centralised workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow) with some elements of [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) - based on central repository hosted at GitHub. 
 * Everyone clones from the central repository and work locally.
-* Everyone synchronizes their work back to the central repository by pushing to it only once Definition of Done for development is satisfied.
+* Everyone synchronizes their work back to the central repository by pushing to it only once the code is peer reviewed and all items on the [Development Done Checklist](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Development-Done-Checklist) are satisfied.
 * Everyone keeps their local copy synchronized with the new changes pushed to central repository by pulling regularly.
 * The master branch on central repository should at all times be in a state ready to compile, build, passing tests, package, deploy and potentially release.
 * Keep the history on central repository clean and readable. Master branch must represent the official history of changes clearly.
