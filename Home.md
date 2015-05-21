@@ -2,7 +2,6 @@ Welcome to the BMS Documentation wiki!
 
 ## Developer Documentation
 * [Technical Overview](https://github.com/digitalabs/Documentation/wiki/Technical-Overview)
-* [Getting Help]()
 * [Setting Up Development Environment]()
 * [Git Workflow]()
   * Fork/Pull for external collaborating teams
@@ -16,7 +15,7 @@ Welcome to the BMS Documentation wiki!
   * http://ci.leafnode.io:9000/
 * [Continuous Integration]()
   * http://ci.leafnode.io/jenkins/
-
+* [Getting Help]()
 
 
 ## Installation and Deployment
