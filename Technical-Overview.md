@@ -22,6 +22,7 @@ These functionalities are provided by various web applications and desktop tools
 * [Fieldbook](https://github.com/IntegratedBreedingPlatform/Fieldbook)
 * [Breeding Manager](https://github.com/IntegratedBreedingPlatform/BreedingManager)
 * [Germplasm Study Browser](https://github.com/IntegratedBreedingPlatform/GermplasmStudyBrowser)
+* [WebService](https://github.com/IntegratedBreedingPlatform/WebService)
 * [BMSAPI](https://github.com/IntegratedBreedingPlatform/BMSAPI)
 * [Dataset Importer](https://github.com/IntegratedBreedingPlatform/DatasetImporter)
 * [GDMS](https://github.com/IntegratedBreedingPlatform/GDMS)
