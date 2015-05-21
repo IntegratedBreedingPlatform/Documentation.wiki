@@ -20,6 +20,9 @@
 ## JavaScript
 
 
+### Recommended Reading
+* [JavaScript: The Good Parts by Douglas Crockford](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1)
+
 ## CSS
 * CSS must be valid
 * Use meaningful class names. Don't use cryptic names that someone couldn't understand without an explanation.
@@ -40,3 +43,9 @@ Import the following formatter and code clean up settings into Eclipse. These se
 * [Clean up](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-google-cleanup.xml)
 
 These can be run in Eclipse via _Eclipse Code Window_ > _Right Click_ > _Source_ > _Format_ and _Eclipse Code Window_ > _Right Click_ > _Source_ > _Cleanup_.
+
+### Recommended Reading
+* [Clean Code: A Handbook of Agile Software Craftsmanship by Robert C. Martin](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
+* [The Pragmatic Programmer: From Journeyman to Master by Andrew Hunt](http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X/ref=pd_bxgy_b_img_y)
+* [Effective Java (2nd Edition) by Joshua Bloch](http://www.amazon.com/Effective-Java-2nd-Joshua-Bloch/dp/0321356683/ref=sr_1_1?s=books&ie=UTF8&qid=1401157961&sr=1-1&keywords=effective+java)
+ 
