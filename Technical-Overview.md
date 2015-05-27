@@ -52,6 +52,8 @@ And following other libraries which are dependencies of the above tools:
 * [MySQL](http://www.mysql.com/)
 * [Tomcat](http://tomcat.apache.org/)
 * [Maven](https://maven.apache.org/)
+* [Gulp](http://gulpjs.com/)
+* [Sass](http://sass-lang.com/)
 * [Bootstrap](http://getbootstrap.com/)
 * [AngularJS](https://angularjs.org/)
 * [Vaadin](https://vaadin.com/home)
