@@ -12,5 +12,4 @@ Welcome to the BMS Documentation wiki!
 * [Getting Help](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Getting-Help)
 
 ## Installation and Deployment
-* [Centralised Deployment of BMS](https://github.com/digitalabs/Documentation/wiki/Centralised-Deployment-of-BMS)
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
