@@ -25,7 +25,7 @@ Use JSHint and JSCS to ensure that you are adhering to the standards.
 * [JSHint configuration](https://github.com/leafn0de/javascript/blob/master/linters/.jshintrc)
 * [JSCS configuration](https://github.com/leafn0de/javascript/blob/master/linters/.jscsrc)
 
-Ensure you are using an editor that will support the JSHint and JSCS standards provided. [Sublime Text](http://www.sublimetext.com/) or [WebStorm|https://www.jetbrains.com/webstorm/] are our recommended editors.
+Ensure you are using an editor that will support the JSHint and JSCS standards provided. [Sublime Text](http://www.sublimetext.com/) or [WebStorm](https://www.jetbrains.com/webstorm/) are our recommended editors.
 
 ### Recommended Reading
 * [JavaScript: The Good Parts by Douglas Crockford](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1)
