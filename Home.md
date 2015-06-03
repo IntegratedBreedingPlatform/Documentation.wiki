@@ -2,6 +2,7 @@ Welcome to the BMS Documentation wiki!
 
 ## Developer Documentation
 * [Technical Overview](https://github.com/digitalabs/Documentation/wiki/Technical-Overview)
+* [Database Schema Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation)
 * [Setting Up Development Environment](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-Up-Development-Environment)
 * [Git Workflow](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Git-Workflow)
 * [Code Reviews](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Reviews)
