@@ -51,7 +51,7 @@ Import the following formatter and code clean up settings into Eclipse. These se
 
 These can be run in Eclipse via _Eclipse Code Window_ > _Right Click_ > _Source_ > _Format_ and _Eclipse Code Window_ > _Right Click_ > _Source_ > _Cleanup_.
 
-For IntelliJ Idea the Formatter settings can be imported from the [same eclipse settings file] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-google-formatting.xml) using Preferences > Editor > Code Style > Java > Scheme > Manage > Import > Eclipse XML Profile  
+For IntelliJ Idea the Formatter settings can be imported from the [same eclipse settings file] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-google-formatting.xml) using Preferences > Editor > Code Style > Java > Scheme > Manage > Import > Eclipse XML Profile. For Clean Up use Code > Reformat Code, Auto-Indent Lines and Optimise Imports commands before committing.
 
 ### Recommended Reading
 * [Clean Code: A Handbook of Agile Software Craftsmanship by Robert C. Martin](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
