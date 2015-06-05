@@ -26,8 +26,12 @@ Use JSHint and JSCS to ensure that you are adhering to the standards.
 * [JSCS configuration](https://github.com/leafn0de/javascript/blob/master/linters/.jscsrc)
 
 Ensure you are using an editor that will support the JSHint and JSCS standards provided. [Sublime Text](http://www.sublimetext.com/) or [WebStorm](https://www.jetbrains.com/webstorm/) are our recommended editors.
+_WebStorm_ applies JSHint and JSCS validation automatically if config files put in the project directory.
 
-JSHint and JSCS validation could also be used in eclipse using plugins (jshint-eclipse or Tern IDE + Tern Linters), although their support is not ideal.
+JSHint and JSCS validation could also be used in _Eclipse_ using plugins (jshint-eclipse or Tern IDE + Tern Linters), although their support is not ideal.
+* jshint-eclipse should be configured both on IDE level (Enable JS Hint errors) and on project level (Enable JSHint for these files and folders and add js folders). And it runs on project build.
+* Tern jshint needs a path in project to the .jshintrc file to be configured on project properties.It runs when you are making changes to the file.
+* (please, add your instructions of how to configure jscs in eclipse if you've managed to do that)
 
 ### Recommended Reading
 * [JavaScript: The Good Parts by Douglas Crockford](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1)
