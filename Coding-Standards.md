@@ -30,7 +30,7 @@ _WebStorm_ applies JSHint and JSCS validation automatically if config files put 
 
 JSHint and JSCS validation could also be used in _Eclipse_ using plugins (jshint-eclipse or Tern IDE + Tern Linters), although their support is not ideal.
 * jshint-eclipse should be configured both on IDE level (Enable JS Hint errors) and on project level (Enable JSHint for these files and folders and add js folders). And it runs on project build.
-* Tern jshint needs a path in project to the .jshintrc file to be configured on project properties.It runs when you are making changes to the file.
+* Tern jshint needs a path in project to the .jshintrc file to be configured on project properties. It runs when you are making changes to the file.
 * (please, add your instructions of how to configure jscs in eclipse if you've managed to do that)
 
 ### Recommended Reading
