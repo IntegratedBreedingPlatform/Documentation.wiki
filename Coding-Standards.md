@@ -27,6 +27,8 @@ Use JSHint and JSCS to ensure that you are adhering to the standards.
 
 Ensure you are using an editor that will support the JSHint and JSCS standards provided. [Sublime Text](http://www.sublimetext.com/) or [WebStorm](https://www.jetbrains.com/webstorm/) are our recommended editors.
 
+JSHint and JSCS validation could also be used in eclipse using plugins (jshint-eclipse or Tern IDE + Tern Linters), although their support is not ideal.
+
 ### Recommended Reading
 * [JavaScript: The Good Parts by Douglas Crockford](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1)
 
@@ -51,7 +53,9 @@ Import the following formatter and code clean up settings into Eclipse. These se
 
 These can be run in Eclipse via _Eclipse Code Window_ > _Right Click_ > _Source_ > _Format_ and _Eclipse Code Window_ > _Right Click_ > _Source_ > _Cleanup_.
 
-For IntelliJ Idea the Formatter settings can be imported from the [same eclipse settings file] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-google-formatting.xml) using _Preferences_ > _Editor_ > _Code Style_ > _Java_ > _Scheme_ > _Manage_ > _Import_ > _Eclipse XML Profile_. For Clean Up use _Code_ > _Reformat Code_, _Auto-Indent Lines_ and _Optimise Imports_ commands before committing. If you commit from Idea alternatively you could set on _Commit Changes_ window _Before Commits_ flags - _Reformat code_, _Rearrange code_ and _Optimize imports_ 
+For IntelliJ Idea the Formatter settings can be imported from the [same eclipse settings file] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-google-formatting.xml) using _Preferences_ > _Editor_ > _Code Style_ > _Java_ > _Scheme_ > _Manage_ > _Import_ > _Eclipse XML Profile_. 
+You will also need to setup Indent = 4 manually in _Editor_ > _Code Style_ > _Java_
+For Clean Up use _Code_ > _Reformat Code_, _Auto-Indent Lines_ and _Optimise Imports_ commands before committing. If you commit from Idea alternatively you could set on _Commit Changes_ window _Before Commits_ flags - _Reformat code_, _Rearrange code_ and _Optimize imports_ 
 
 ### Recommended Reading
 * [Clean Code: A Handbook of Agile Software Craftsmanship by Robert C. Martin](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
