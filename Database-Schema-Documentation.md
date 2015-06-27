@@ -2,6 +2,7 @@ The BMS database, also referred to as IBDBV2, is a hybrid schema composed of the
 
 ![BMS DB Schema June 2015](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/bms_schema.png)
 
+See expanded image [here](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/bms_schema.png)
 
 Both schemas are designed to store semi-structured data.
 
