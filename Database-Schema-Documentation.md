@@ -1,2 +1,17 @@
-//TODO 
-Transfer content from the [Confluence page](http://confluence.leafnode.io/display/CD/ibdbv2+Database+Documentation) here.
+The BMS database, also referred to as IBDBV2, is a hybrid schema composed of the ICIS database and also the CHADO natural diversity model. The following diagram lists out the tables in the current schema categorised for ICIS vs CHADO origin. The relative 'domains' of the database are also highlighted. There are collections of tables that store data relating to a single real world concept that the application manages.
+
+
+
+
+Both schemas are designed to store semi-structured data.
+
+### Semi-structured Data ###
+
+
+
+
+### Challenges of the Schema ###
+
+
+
+Database documents of many kinds - including most importantly the docs containing data dictionary are published as PDF files in this directory [https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs](https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs)
