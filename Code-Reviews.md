@@ -1,3 +1,8 @@
+# Goals
+Code Reviews have two purposes.
+1. To review quality and problem solving approach
+2. To make sure that code could be understood by somebody who didn't write it, or wasn't already maintaining it
+
 # Why?
 Code reviews are an important part of the software development process. Here's why..
 
@@ -9,10 +14,6 @@ Code reviews are an important part of the software development process. Here's w
 * Multiple members of the team end up with a good understanding of the changes 
 * The implementer has an opportunity to upskill when a reviewer provides suggestions to improve their solution 
 * Different members of the team are able to review each others code and be exposed to areas of the product they may not have worked on before
-
-Code Reviews have two purposes.
-1. To review quality and problem solving approach
-2. To make sure that code could be understood by somebody who didn't write it, or wasn't already maintaining it
 
 # How?
 Code reviews should be done frequently on small chunks of code 
