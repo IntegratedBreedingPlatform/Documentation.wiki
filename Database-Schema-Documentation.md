@@ -1,6 +1,6 @@
 The BMS database, also referred to as IBDBV2, is a hybrid schema composed of the ICIS database and also the CHADO natural diversity model. The following diagram lists out the tables in the current schema categorised for ICIS vs CHADO origin. The relative 'domains' of the database are also highlighted. There are collections of tables that store data relating to a single real world concept that the application manages.
 
-![BMS DB Schema June 2015](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_schema.png)
+![BMS DB Schema June 2015](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/bms_schema.png)
 
 
 Both schemas are designed to store semi-structured data.
