@@ -20,6 +20,12 @@ NoSQL databases are 'schemaless' or semi-structured by nature.
 
 ### Challenges of the Schema ###
 
+The challenges we face in the BMS schema are :
+* column names are unintelligible
+* tables are self referential
+* tables contain codes that have extra meaning (e.g. -1 means 'deleted')
+* props tables may use many inter-related rows to represent a single column
+* our Ontology contains an 'aggregate' of concepts. CHADO has never catered for this.
 
 ### Data Dictionary and Related Documents ###
 
