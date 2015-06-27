@@ -34,7 +34,7 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
  * Seed Inventory Management
  * Managing Germplasm and Lists
 * [Germplasm Study Browser](https://github.com/IntegratedBreedingPlatform/GermplasmStudyBrowser)
-* Cross Study Queries
+ * Cross Study Queries
 * [WebService](https://github.com/IntegratedBreedingPlatform/WebService)
 * [BMSAPI](https://github.com/IntegratedBreedingPlatform/BMSAPI)
 * [Dataset Importer](https://github.com/IntegratedBreedingPlatform/DatasetImporter)
