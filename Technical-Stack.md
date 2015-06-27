@@ -5,15 +5,14 @@ The Technical Stack, and the corresponding features that are expressed in these 
 
 
 ### Primary Platform ###
-* Spring Framework [https://spring.io/](https://spring.io/)
-The Spring Framework is a comprehensive framework that supplies enterprise server features around a backbone of dependency injection. The extra features Spring offers are numerous - we use a subset and will likely adopt more
+* Spring Framework [https://spring.io/](https://spring.io/) : The Spring Framework is a comprehensive framework that supplies enterprise server features around a backbone of dependency injection. The extra features Spring offers are numerous - we use a subset and will likely adopt more
   * Dependency Injection
   * Security
   * Mail
   * REST
   * Testing
   * Transactions (coming)
-* Hibernate [http://hibernate.org/](http://hibernate.org/)
+* Hibernate [http://hibernate.org/](http://hibernate.org/) : Hibernate is a long standing Object-Relational Mapping technology modelled on the Container Managed Beans on EJB 2.0, but lighter, more flexible and more powerful. Hibernate readily couples with the Spring Framework to provide data access management at an enterprise level.
 
 ### UI ###
 * Vaadin 6 [https://vaadin.com/home](https://vaadin.com/home)
