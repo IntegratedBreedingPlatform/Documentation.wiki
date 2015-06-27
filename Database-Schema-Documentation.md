@@ -13,5 +13,6 @@ Both schemas are designed to store semi-structured data.
 ### Challenges of the Schema ###
 
 
+### Data Dictionary and Related Documents ###
 
 Database documents of many kinds - including most importantly the docs containing data dictionary are published as PDF files in this directory [https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs](https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs)
