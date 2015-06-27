@@ -10,6 +10,10 @@ Code reviews are an important part of the software development process. Here's w
 * The implementer has an opportunity to upskill when a reviewer provides suggestions to improve their solution 
 * Different members of the team are able to review each others code and be exposed to areas of the product they may not have worked on before
 
+Code Reviews have two purposes.
+1. To review quality and problem solving approach
+2. To make sure that code could be understood by somebody who didn't write it, or wasn't already maintaining it
+
 # How?
 Code reviews should be done frequently on small chunks of code 
 * The smaller the chunk of code the shorter the time of the review
@@ -27,6 +31,7 @@ Code reviews should be done frequently on small chunks of code
 * Potential issues or improvements to the solution 
 * The development standards have been followed
 * Items on the Definition of Done have been / can be completed
+* Could the code be understood by an independent third party?
 
 **Code is only pushed when the reviewer is satisfied**
 * All items brought up in the review should be discussed and fixed where appropriate
