@@ -9,8 +9,8 @@ Welcome to the BMS Documentation wiki!
 * [Code Reviews](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Reviews)
 * [Development Done Checklist](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Development-Done-Checklist)
 * [Coding Standards](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Coding-Standards)
-* [Code Quality Analysis](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Quality-Analysis)
 * [Continuous Integration](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Continuous-Integration)
+* [Code Quality Analysis](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Quality-Analysis)
 * [Getting Help](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Getting-Help)
 
 ## Installation and Deployment
