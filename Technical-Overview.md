@@ -23,13 +23,23 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
 ## Component Applications of BMS
 
 * [Workbench](https://github.com/IntegratedBreedingPlatform/Workbench)
+** Breeding Program Planning
 * [Fieldbook](https://github.com/IntegratedBreedingPlatform/Fieldbook)
+** Creating Nurseries
+** Design Field maps
+** Experimental Design
+** Label Printing
+** Running Trials
 * [Breeding Manager](https://github.com/IntegratedBreedingPlatform/BreedingManager)
+** Seed Inventory Management
+** Managing Germplasm and Lists
 * [Germplasm Study Browser](https://github.com/IntegratedBreedingPlatform/GermplasmStudyBrowser)
+* Cross Study Queries
 * [WebService](https://github.com/IntegratedBreedingPlatform/WebService)
 * [BMSAPI](https://github.com/IntegratedBreedingPlatform/BMSAPI)
 * [Dataset Importer](https://github.com/IntegratedBreedingPlatform/DatasetImporter)
 * [GDMS](https://github.com/IntegratedBreedingPlatform/GDMS)
+** Genotyping 
 
 All of the web applications utilise following two libraries for database access and common utility functions:
 * [Middleware](https://github.com/IntegratedBreedingPlatform/Middleware)
