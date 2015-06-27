@@ -8,7 +8,14 @@ Both schemas are designed to store semi-structured data.
 
 ### Semi-structured Data ###
 
+Sometimes we would prefer to store data where each 'row' or itm in a table has different number of fields.
 
+Sometimes we are trying to avoid empty fields and sometimes we are trying to allow for fields (columns) we haven't anticipated.
+
+
+This is what semi-structured data is. A 'core' number of columns are always populated, and then there are optional columns. The number of columns is not restricted. The 'props' tables - projectprop, listdataprop, geolocationprop, cvtermprop are CHADO tables built for this purpose. The udflds table (user defined fields) is also designed to facilitate extra columns for all ICIS tables.
+
+NoSQL databases are 'schemaless' or semi-structured by nature. 
 
 
 ### Challenges of the Schema ###
