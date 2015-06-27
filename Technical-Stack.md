@@ -1,4 +1,3 @@
-### Technical Stack ###
 
 The Technical Stack, and the corresponding features that are expressed in these different technologies are shown below. The technologies used in the BMS are listed and explained in the order that they were adopted - to explain the technologies, but also to give a historical view of how the application has evolved.
 
