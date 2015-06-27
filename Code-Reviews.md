@@ -1,5 +1,6 @@
 # Goals
 Code Reviews have two purposes.
+
 1. To review quality and problem solving approach
 2. To make sure that code could be understood by somebody who didn't write it, or wasn't already maintaining it
 
