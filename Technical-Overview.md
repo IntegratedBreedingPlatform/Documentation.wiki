@@ -18,7 +18,7 @@ Breeding Management System (BMS) is a suit of web applications and desktop tools
 
 The module level architecture of the BMS is displayed below. The depiction of Middleware in this diagram is a single module. The truth is that middleware is packaged inside each war file deployed as a duplicated library jar. In the near future we would like to extract middle ware behind an API and deploy into the Web Server only once.
 
-
+![Modular Overview BMS](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/GCP_Arch_Platform_V4.png)
 
 ## Component Applications of BMS
 
