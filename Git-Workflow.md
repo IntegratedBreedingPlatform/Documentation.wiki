@@ -1,3 +1,5 @@
+//TODO Add the fork/pull workflow section for teams external to Leafnode.
+
 # Why?
 We use the source control system (Git) for
 * Collaboration
