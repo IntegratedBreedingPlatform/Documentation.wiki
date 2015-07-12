@@ -60,6 +60,8 @@ These can be run in Eclipse via _Eclipse Code Window_ > _Right Click_ > _Source_
 For *IntelliJ Idea* the Formatter settings can be imported from the [same eclipse settings file] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-google-formatting.xml) using _Preferences_ > _Editor_ > _Code Style_ > _Java_ > _Scheme_ > _Manage_ > _Import_ > _Eclipse XML Profile_. 
 
 You will also need to setup Indent = 4 manually in _Editor_ > _Code Style_ > _Java_
+And in Settings -> Java -> Code Style -> Imports -> Class count to use import with '*';
+Set it to 99, which is the same as Eclipse.
 
 For Clean Up use _Code_ > _Reformat Code_, _Auto-Indent Lines_ and _Optimise Imports_ commands before committing. If you commit from Idea alternatively you could set on _Commit Changes_ window _Before Commits_ flags - _Reformat code_, _Rearrange code_ and _Optimize imports_ 
 
