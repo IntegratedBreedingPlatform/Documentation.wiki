@@ -32,6 +32,10 @@ JSHint and JSCS validation could also be used in _Eclipse_ using plugins (jshint
 * jshint-eclipse should be configured both on IDE level (Enable JS Hint errors) and on project level (Enable JSHint for these files and folders and add js folders). And it runs on project build.
 * Tern jshint needs a path in project to the .jshintrc file to be configured on project properties. It runs when you are making changes to the file.
 * (please, add your instructions of how to configure jscs in eclipse if you've managed to do that)
+* We have JavaScript formatter and code cleanup profiles that must be used if you are editing JavaScript in Eclipse:
+** [Formatter](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-javascript-formatting.xml)
+** [Clean up](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/eclipseSettings/leafnode-javascript-cleanup.xml)
+
 
 ### Recommended Reading
 * [JavaScript: The Good Parts by Douglas Crockford](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1)
