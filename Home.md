@@ -6,7 +6,7 @@ Welcome to the BMS Documentation wiki!
 * [Technical Stack](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Stack)
 * [Ontology](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Ontology)
 * [Setting Up Development Environment](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-Up-Development-Environment)
-* [Git Workflow](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Git-Workflow)
+* [Git Workflow](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Leafnode-Git-Workflow)
 * [Code Reviews](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Reviews)
 * [Development Done Checklist](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Development-Done-Checklist)
 * [Coding Standards](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Coding-Standards)
