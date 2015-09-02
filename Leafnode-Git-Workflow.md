@@ -1,3 +1,8 @@
+# General Notice
+As of September 1, 2015, Leafnode Development is moving to a branch-per-feature and Pull Request model, where code is *only* merged into the master branch via review which includes code design, logic, maintainability and unit/integration test review. This model will allow us to offset rework, address technical debt in the product and provide training by example in the art of reviewing code to each other.
+
+Please read through general principles of development and review, and take care to follow the steps outlined in order to submit code to reviewers for ultimate merge to the master branch.
+
 # Why?
 We use the source control system (Git) for
 * Collaboration
