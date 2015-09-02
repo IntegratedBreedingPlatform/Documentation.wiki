@@ -26,7 +26,7 @@ We use the source control system (Git) for
 * No commits should be made without name of a code reviewer. No commits should be made prior to the review i.e. no post-commit reviews.
 * Creating a branch per issue or per feature is required. 
 * Use meaningful and consist format branch names e.g. BMS-123-Keyword where keyword is an easily understood indicator of the work.
-* To keep the history clean and readable, use rebase instead of merge as much as possible (when your branch is still local and has **not** been pushed) when pulling work from central repository. **Rebasing must NOT be done on branches once they are pushed.** [Perils of Rebasing](http://git-scm.com/book/en/v2/Git-Branching-Rebasing#The-Perils-of-Rebasing) and [a pretty good StackOverflow explanation](http://stackoverflow.com/questions/2715085/rebasing-and-what-does-one-mean-by-rebasing-pushed-commits)
+* To keep the history clean and readable, use rebase instead of merge as much as possible (when your branch is still local and has **not** been pushed) when pulling work from central repository. **Rebasing must NOT be done on branches once they are pushed.** --> See the [Perils of Rebasing](http://git-scm.com/book/en/v2/Git-Branching-Rebasing#The-Perils-of-Rebasing) and [a pretty good StackOverflow explanation](http://stackoverflow.com/questions/2715085/rebasing-and-what-does-one-mean-by-rebasing-pushed-commits)
 * Avoid auto merges
 * Tags for releases should follow a consistent naming convention. Use the version number of software branch rather than date stamps.
 * When pushing to the central repository, ensure there is nothing that is specific to your local copy that gets pushed. Discard all local/temporary branches/tags etc.
