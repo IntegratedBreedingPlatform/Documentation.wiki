@@ -33,15 +33,14 @@ We use the source control system (Git) for
  
 ## Write good commit messages
 
-The seven rules of a great git commit message
+Rules of a great git commit message
 
 * Separate subject from body with a blank line
 * Limit the subject line to 50 characters
 * Capitalize the subject line
 * Do not end the subject line with a period
-* Use the imperative mood in the subject line
 * Wrap the body at 72 characters
-* Use the body to explain what and why vs. how
+* Use the body to explain what and why rather than how
 
 ```
 Summarise changes in around 50 characters or less
@@ -69,8 +68,8 @@ Further paragraphs come after blank lines.
 If you use an issue tracker, put references to them at the bottom,
 like this:
 
-issue: BMS-1384
-reviewer: Developer Name
+Issue: BMS-1384
+Reviewer: Developer Name
 ```
 
 ## Steps to follow
