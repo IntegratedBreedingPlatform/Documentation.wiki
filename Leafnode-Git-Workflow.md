@@ -31,11 +31,47 @@ We use the source control system (Git) for
 * Tags for releases should follow a consistent naming convention. Use the version number of software branch rather than date stamps.
 * When pushing to the central repository, ensure there is nothing that is specific to your local copy that gets pushed. Discard all local/temporary branches/tags etc.
  
-##Example commit message format
+## Write good commit messages
+
+The seven rules of a great git commit message
+
+Keep in mind: This has all been said before.
+* Separate subject from body with a blank line
+* Limit the subject line to 50 characters
+* Capitalize the subject line
+* Do not end the subject line with a period
+* Use the imperative mood in the subject line
+* Wrap the body at 72 characters
+* Use the body to explain what and why vs. how
+
 ```
-Fixed workbench database connection leak by making sure the connection is closed after use. Also added unit tests for the same.
-Issue: BMS-123
-Reviewer: Developer Name
+Summarise changes in around 50 characters or less
+
+More detailed explanatory text, if necessary. Wrap it to about 72
+characters or so. In some contexts, the first line is treated as the
+subject of the commit and the rest of the text as the body. The
+blank line separating the summary from the body is critical (unless
+you omit the body entirely); various tools like `log`, `shortlog`
+and `rebase` can get confused if you run the two together.
+
+Explain the problem that this commit is solving. Focus on why you
+are making this change as opposed to how (the code explains that).
+Are there side effects or other unintuitive consequenses of this
+change? Here's the place to explain them.
+
+Further paragraphs come after blank lines.
+
+ - Bullet points are okay, too
+
+ - Typically a hyphen or asterisk is used for the bullet, preceded
+   by a single space, with blank lines in between, but conventions
+   vary here
+
+If you use an issue tracker, put references to them at the bottom,
+like this:
+
+issue: BMS-1384
+reviewer: Developer Name
 ```
 
 ## Steps to follow
@@ -52,3 +88,4 @@ Reviewer: Developer Name
 * https://www.atlassian.com/git/tutorials/comparing-workflows
 * http://git-scm.com/book/en/Git-Branching-Branching-Workflows
 * https://sandofsky.com/blog/git-workflow.html
+* http://chris.beams.io/posts/git-commit/
