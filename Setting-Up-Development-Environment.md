@@ -8,6 +8,7 @@ The recommended front end development environment is [Sublime Text](http://www.s
 * Install [Sublime Text](http://www.sublimetext.com/).
 * Install [Node.js](https://nodejs.org/en/) (and npm which comes with Node).
 * Install [JSHint](https://www.npmjs.com/package/jshint) globally via npm, using `npm install jshint -g`
+* Install [JSCS](http://jscs.info/overview) globally via npm, using `npm install jscs -g`
 * Install [Sublime Package Control](https://packagecontrol.io/installation)
 * Via the [Sublime Package Manager](https://packagecontrol.io/docs/usage), install the following packages
  * [SublimeLinter](http://www.sublimelinter.com/en/latest/)
