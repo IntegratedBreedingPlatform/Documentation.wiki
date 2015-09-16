@@ -13,3 +13,11 @@ The recommended front end development environment is [Sublime Text](http://www.s
  * [SublimeLinter-jscs](https://packagecontrol.io/packages/SublimeLinter-jscs)
  * [SublimeLinter-jshint](https://github.com/SublimeLinter/SublimeLinter-jshint)
 * Get the [JSCS](https://github.com/leafn0de/javascript/blob/master/linters/.jscsrc) and [JSHint](https://github.com/leafn0de/javascript/blob/master/linters/.jshintrc) config files from our [Leafnode JavaScript repoository](https://github.com/leafn0de/javascript) and place them in the folder that you check out all of your source code into. JSHint and JSCS will walk up the folder structure from the file you have open, so if you put them at the highest level, you will only need to have one copy of each in a single location.
+* In Sublime, under _Preferences_ -> _Settings - User_ add the following settings:
+````
+"detect_indentation": false,
+"ensure_newline_at_eof_on_save": true,
+"tab_size": 4,
+"translate_tabs_to_spaces": false,
+"trim_trailing_white_space_on_save": true,
+````
