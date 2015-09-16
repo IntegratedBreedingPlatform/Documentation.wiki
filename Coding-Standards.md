@@ -25,7 +25,7 @@ Use JSHint and JSCS to ensure that you are adhering to the standards.
 * [JSHint configuration](https://github.com/leafn0de/javascript/blob/master/linters/.jshintrc)
 * [JSCS configuration](https://github.com/leafn0de/javascript/blob/master/linters/.jscsrc)
 
-Ensure you are using an editor that will support the JSHint and JSCS standards provided. [Sublime Text](http://www.sublimetext.com/) or [WebStorm](https://www.jetbrains.com/webstorm/) are our recommended editors.
+Ensure you are using an editor that will support the JSHint and JSCS standards provided. [Sublime Text](http://www.sublimetext.com/) or [WebStorm](https://www.jetbrains.com/webstorm/) are our recommended editors. For instructions on setting up Sublime, see [Setting Up Development Environment](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-Up-Development-Environment).
 _WebStorm_ applies JSHint and JSCS validation automatically if config files put in the project directory.
 
 JSHint and JSCS validation could also be used in _Eclipse_ using plugins (jshint-eclipse or Tern IDE + Tern Linters), although their support is not ideal.
