@@ -20,4 +20,13 @@ The recommended front end development environment is [Sublime Text](http://www.s
 "tab_size": 4,
 "translate_tabs_to_spaces": false,
 "trim_trailing_white_space_on_save": true,
+"folder_exclude_patterns":
+[
+	".sass-cache",
+	".git"
+]
 ````
+* Once you are ready to work on a particular repository, e.g. Workbench, in Sublime, open _Project_ -> _Add Folder to Project..._ and add the folder containing the source code for that repository.
+* Select _Project_ -> _Save Project As..._ and save the project with the repo name, e.g. `workbench.sublime-project`.
+* Select _Project_ -> Edit Project and add the `folder_exclude_patterns` with values that correspond to folders that we don't need to appear in the sublime folder explorer or in search results, e.g. `"folder_exclude_patterns": ["logs", "nsis", "target", "pipeline", "schema", ".settings", "webapp", "node", "node_modules", "reports", "coverage", "java", ".externalToolBuilders"]`
+* Do the same with `file_exclude_patterns`, e.g. `"file_exclude_patterns": ["*.classpath", "*.project"]`
