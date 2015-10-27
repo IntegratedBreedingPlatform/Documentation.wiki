@@ -24,16 +24,16 @@
 || Task || (/) / (x) ||
 | Followed all standards (no new Sonar rule violations introduced) | |
 | Automated Unit and integration tests (JUnit) have been written and passed | |
-| Acceptance tests (Cucumber + Stepdefs Impl) have been written where possible/applicable e.g. for new features | |
-| Deployed on Standalone Server ideally a BMS install | |
+| ** Deployed on Standalone Server ideally a BMS install | |
 | Database script changes tested on clean install and update install using Groovy scripts | |
 | Tested in all supported browsers | |
 | Tested UI changes at minimum resolution | |
-| Code has been reviewed (or pair programmed) | |
-| Is the code cleaner than when you started? The BSR. | |
-| Code has been committed and CI build has passed | |
-| Exploratory and acceptance testing has been completed | |
-| Branch has been merged and deleted | |
+| **Reviewer** Code has been reviewed | |
+| **Reviewer** Code has been committed and CI build has passed | |
+| **Reviewer** Branch has been merged and deleted | |
+| **Reviewer** Pushed to QA | |
+
+** = waiting for single stream deployment infrastructure to be constructed
 ```
 ## Bookmarklet
 ```
@@ -80,7 +80,6 @@ Changes have been compiled, built, packaged using maven command line and deploye
 1. Place a copy of the sql script files inside the <BMS directory>/merged/common-update/<new date folder>
 2. Update the schema version under <BMS directory>/merged/common and <BMS directory>/merged/common-update/<new date folder>
 3. If script changes are common, make sure to run Groovy script createcropschema for ALL crops. Else if script change is crop specific, just run createcropschema Groovy script for specific crop.
-
 
 
 
