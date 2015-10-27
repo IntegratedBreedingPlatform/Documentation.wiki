@@ -37,7 +37,7 @@
 ```
 ## Bookmarklet
 ```
-javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '|| Task || (/) / (x) ||\n| Followed all standards (no new Sonar rule violations introduced) | |\n| Automated Unit and integration tests (JUnit) have been written and passed | |\n| Acceptance tests (Cucumber + Stepdefs Impl) have been written where possible/applicable e.g. for new features | |\n| Deployed on Standalone Server ideally a BMS install | |\n| Database script changes tested on clean install and update install using Groovy scripts | |\n| Tested in all supported browsers | |\n| Tested UI changes at minimum resolution | |\n| Code has been reviewed (or pair programmed) | |\n| Is the code cleaner than when you started? The BSR. | |\n| Code has been committed and CI build has passed | |\n| Exploratory and acceptance testing has been completed | |\n| Branch has been merged and deleted | |'}());
+javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '|| Task || (/) / (x) ||\n| Followed all standards (no new Sonar rule violations introduced) | |\n| Automated Unit and integration tests (JUnit) have been written and passed | |\n| Acceptance tests (Cucumber + Stepdefs Impl) have been written where possible/applicable e.g. for new features | |\n| Deployed on Standalone Server ideally a BMS install | |\n| Database script changes tested on clean install and update install using Groovy scripts | |\n| Tested in all supported browsers | |\n| Tested UI changes at minimum resolution | |\n| |REVIEWER : Code has been reviewed | |\n| REVIEWER : Code has been committed and CI build has passed | |\n| REVIEWER : Branch has been merged and deleted | |'}());
 ```
 
 # Detailed explanations and FAQs about checklist items
@@ -80,7 +80,6 @@ Changes have been compiled, built, packaged using maven command line and deploye
 1. Place a copy of the sql script files inside the <BMS directory>/merged/common-update/<new date folder>
 2. Update the schema version under <BMS directory>/merged/common and <BMS directory>/merged/common-update/<new date folder>
 3. If script changes are common, make sure to run Groovy script createcropschema for ALL crops. Else if script change is crop specific, just run createcropschema Groovy script for specific crop.
-
 
 
 
