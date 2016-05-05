@@ -18,7 +18,7 @@ Adopting Liqiuibase in existing projects can be done in different ways as descri
 
 We have chosen to use BMS v 4.0.0.BETA6 as a baseline version and start developing the changelogs for each release after that. All existing manual SQL tracked on [confluence page](https://leafnode.atlassian.net/wiki/display/GCP/Database+Schema+and+Reference+Data+Change+Tracker) have been written as Liquibase changelogs and tested already as part of initial integration work.
 
-Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Following sections provide covers some key points in this regard for various stakeholders.
+Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Following sections covers some key aspects in this regard for various stakeholders.
 
 ## Developers
 
