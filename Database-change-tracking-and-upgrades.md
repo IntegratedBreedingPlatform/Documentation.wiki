@@ -1,4 +1,14 @@
-As of BMS v4.0.0.BETA.12 we are introducing [Liquibase](http://www.liquibase.org/index.html) for database change tracking and automation of upgrades. 
+## User story
+
+**As a** BMS user (developer, tester, data manager, systems administrator responsible for installations, breeder)
+
+**I want to** have my BMS database schema upgraded automatically when I deploy new release versions of BMS. I also want to keep a clear track record of changes made to the database schema over time.
+
+**So that** I do not need to manually track or apply database changes which is very error prone. I can upgrade from older versions to newer versions of BMS easily.
+
+## Liquibase
+
+As of BMS v4.0.0.BETA.12 we are introducing [Liquibase](http://www.liquibase.org/index.html) to satisfy the key user story  of systematic database change tracking and automation of upgrades with every release.
 
 Liquibase is a popular open source tool in its genre. It comes with a [DSL](https://en.wikipedia.org/wiki/Domain-specific_language) - XML, YAML, JSON or SQL format - to define all database modifications as **changesets** organised as **changelogs**. This along with the command line tools and integration hooks allows automation for the process of applying database changes.
 
