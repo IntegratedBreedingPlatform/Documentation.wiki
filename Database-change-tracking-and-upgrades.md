@@ -21,6 +21,7 @@ Liquibase is a popular open source tool in its genre. It comes with a [DSL](http
 * It is am open source tool with active development community, good documentation and support.
 * Pretty much an industry standard. Our guru [Mr. JHipster](https://jhipster.github.io/) also agrees.
 * Enforces best practices for database change tracking.
+* Database change tracking is embedded into the development process.
 * Changelog serves as a clearly readable history of database changes. Liquibase database change tracker table `DATABASECHANGELOG` provides the same clear visibility of what changes have been applied since initial installation.
 
 ## Approach
