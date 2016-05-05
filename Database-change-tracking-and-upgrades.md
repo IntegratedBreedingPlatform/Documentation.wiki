@@ -13,12 +13,12 @@ Liquibase is a popular open source tool in its genre. It comes with a [DSL](http
 * Enforces best practices for database change tracking.
 * Changelog serves as a clearly readable history of database changes. Liquibase database change tracker table `DATABASECHANGELOG` provides the same clear visibility of what changes have been applied since initial installation.
 
-Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Some notes in that regard..
-
 ## Approach
 Adopting Liqiuibase in existing projects can be done in different ways as described in http://www.liquibase.org/documentation/existing_project.html
 
 We have chosen to use BMS v 4.0.0.BETA6 as a baseline version and start developing the changelogs for each release after that. All existing manual SQL tracked on [confluence page](https://leafnode.atlassian.net/wiki/display/GCP/Database+Schema+and+Reference+Data+Change+Tracker) have been written as Liquibase changelogs and tested already as part of initial integration work.
+
+Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Following sections provide covers some key points in this regard for various stakeholders.
 
 ## Developers
 
