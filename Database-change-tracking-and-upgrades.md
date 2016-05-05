@@ -33,8 +33,8 @@ Adopting a new tool such as Liquibase is not only a learning exercise but a cult
  - Never update changelog of a version that is considered "released" to clients. Liquibase will detect if changes are made to previous versions of changelogs and throw error and prevent statrup if this happens.
  - Never put organization specific data/changes in the product change logs. They should remain manual scripts. Example : CIMMYT specific data/inserts.
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate automatic upgrades (application of changesets) on startup. 
- - When running on external Tomcat, add it `setenv.sh` (linux) or `setenv.bat` (Windows) add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` (linux) or `JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` (windows).
- - In Tomcat launch configuration in case of running from within Eclipse. Run -> Run Configurations and choose your Tomcat run configuration. Click the Arguments tab and add -Dspring.profiles.active=development at the end of VM arguments.
+ - In Tomcat launch configuration in case of running from within Eclipse. Run -> Run Configurations and choose your Tomcat run configuration. Click the Arguments tab and add `-Dspring.profiles.active=development` at the end of VM arguments. 
+ - When running on external Tomcat, add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` in `setenv.sh` for Linux. Add  `JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` in `setenv.bat` for Windows.
 * Auto updates are disabled for production environments as a best practice.
 * Author and identifiers must be assigned to ensure uniqueness within a changelog.
 
