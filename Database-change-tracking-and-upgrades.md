@@ -2,20 +2,25 @@ As of BMS v4.0.0.BETA.12 we are introducing [Liquibase](http://www.liquibase.org
 
 Liquibase is a popular open source tool in its genre. It comes with a [DSL](https://en.wikipedia.org/wiki/Domain-specific_language)  - XML, YAML, JSON or SQL format - to define all database modifications as **changesets** plus a set of command line tools and integration hooks to automate the process of applying database changes.
 
-### Key advantages and business value
+## Key advantages and business value
 
-* Enforces best practices for database change tracking
-* Provides automation tools of database upgrades
-* Provides generation of diff scripts for manual application if needed for example in production environments where auto updates are not allowed
+* Liquibase automates database upgrades. Manual upgrade tracking with confluence pages and sql scripts, is error prone.
+
+* Also provides generation of diff scripts for manual application if needed for example in production environments where auto updates are not allowed
 	- due to admin restrictions
 	- due to compliance requirements such as SOX
 	- or simply as a best practice for production environments
 * Open source tool with active development community, good documentation and support
 * Pretty much an industry standard. [JHipster](https://jhipster.github.io/) also agrees.
+* Enforces best practices for database change tracking
+* Changelog serves as a clearly readable history of database changes. Liquibase database change tracker tables `DATABASECHANGELOG` provide the same clear visibility of what changes have been applied since initial installation.
 
-### Developers
 
-* Read the [online documentation](http://www.liquibase.org/documentation/index.html)
+Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Some notes in that regard...
+
+## Developers
+
+* Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works in detail.
 * Understand the core Liquibase concepts such as [changelog](http://www.liquibase.org/documentation/databasechangelog.html), [changeset](http://www.liquibase.org/documentation/changeset.html), [precondition](http://www.liquibase.org/documentation/changeset.html).
 * Get familiar to changelog format. We have chosen to use [XML](http://www.liquibase.org/documentation/xml_format.html).
 * Understand how Liquibase is integrated in BMS code base. See `org.generationcp.middleware.liquibase.LiquibaseInitBean` and `applicationContext.xml` of the Workbench application.
@@ -27,19 +32,22 @@ Liquibase is a popular open source tool in its genre. It comes with a [DSL](http
 * Auto updates are disabled for production environments as a best practice.
 * Author and identifiers must be assigned to ensure uniqueness within a changelog.
 
-### Testers
+## Testers
+
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on startup.
 * When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions.
+* Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works.
 
 ## Production releases
 * Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
 * //TODO add script and command examples
 
 ## Data managers
-* Coordinate database changes with development team so that changesets can be developed and addded to Liquibase config for each change in every release.
+* Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works.
+* Coordinate database changes with development team so that changesets can be developed and added to Liquibase config for each change in every release.
 * //TODO what else?
 
-### Misc other things
+## Misc other things
 
 What are other alternatives to Liquibase?
 * [FlywayDB](https://flywaydb.org/)
