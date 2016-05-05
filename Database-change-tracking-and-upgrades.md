@@ -1,0 +1,42 @@
+As of BMS v4.0.0.BETA.12 we are introducing [Liquibase](http://www.liquibase.org/index.html) for database change tracking and automation of upgrades. 
+
+Liquibase is a popular open source tool in its genre. It comes with a [DSL](https://en.wikipedia.org/wiki/Domain-specific_language)  - XML, YAML, JSON or SQL format - to define all database modifications as **changesets** plus a set of command line tools and integration hooks to automate the process of applying database changes.
+
+### Key advantages and business value
+
+* Enforces best practices for database change tracking
+* Provides automation tools of database upgrades
+* Provides generation of diff scripts for manual application if needed for example in production environments where auto updates are not allowed
+	- due to admin restrictions
+	- due to compliance requirements such as SOX
+	- or simply as a best practice for production environments
+* Open source tool with active development community, good documentation and support
+* Pretty much an industry standard. [JHipster](https://jhipster.github.io/) also agrees.
+
+### Developers
+
+* Read the online documentation around the core Liquibase concepts
+* Get familiar to changelog DSL
+* Understand how Liquibase is integrated in BMS code base. See `org.generationcp.middleware.liquibase.LiquibaseInitBean` and `applicationContext.xml` of the Workbench application.
+* Understand best practices of writing database change logs and follow them. Enforce those in code reviews.
+* Some of the "must follow" best practices are:
+ - Always write pre-conditions for each changeset.
+ - Never update changelog of a version that is already released to clients/UAT.
+* Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on startup. Usually done by adding it to setenv.sh or bat OR in the JVM/Tomcat launch configuration in case of running from within IDE.
+* Auto updates are disabled for production environments as a best practice.
+* Each release version must have its own changelog file. Follow the existing structure of how the changelogs are organized.
+* Author and identifiers must be assigned to ensure uniqueness within a changelog.
+
+For testers:
+* Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on startup.
+* When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions.
+
+For production releases
+* Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
+* //TODO add script and command examples
+
+### Curios exploration
+
+Are there other alternatives?
+* [FlywayDB](https://flywaydb.org/)
+* [Mite](https://github.com/soitgoes/mite)
