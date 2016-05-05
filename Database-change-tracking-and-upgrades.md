@@ -41,7 +41,7 @@ Adopting a new tool such as Liquibase is not only a learning exercise but a cult
 ## Testers
 
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on application startup.
- - Under <BMS_INSTALL>/infrastructure/tomcat/bin there is setenv.sh (linux) or setenv.bat (Windows) add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` to it.
+ - Under BMS_INSTALL_DIR/infrastructure/tomcat/bin there is setenv.sh (linux) or setenv.bat (Windows) add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` to it.
 * When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions.
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how Liquibase works.
 
