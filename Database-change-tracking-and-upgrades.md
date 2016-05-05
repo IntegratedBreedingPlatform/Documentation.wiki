@@ -22,11 +22,10 @@ We have chosen to use BMS v 4.0.0.BETA6 as a baseline version and start developi
 
 ## Developers
 
-* Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works in detail.
-* Understand the core Liquibase concepts such as [changelog](http://www.liquibase.org/documentation/databasechangelog.html), [changeset](http://www.liquibase.org/documentation/changeset.html), [precondition](http://www.liquibase.org/documentation/changeset.html).
-* Get familiar to changelog format. We have chosen to use [XML](http://www.liquibase.org/documentation/xml_format.html).
-* Understand how Liquibase is integrated in BMS code base. See `org.generationcp.middleware.liquibase.LiquibaseInitBean` and `applicationContext.xml` of the Workbench application.
-* LiquibaseInitBean wakes up on Workbench application startup and knows what changes to apply to all crop and workbench databses, and applies them as needed. It knows what is applied and what is not, using its own `DATABASECHANGELOG` table in each database.
+* Read the [online documentation](http://www.liquibase.org/documentation/index.html) to learn core concepts - such as [changelog](http://www.liquibase.org/documentation/databasechangelog.html), [changeset](http://www.liquibase.org/documentation/changeset.html), [precondition](http://www.liquibase.org/documentation/changeset.html) - and how Liquibase works in detail.
+* Get familiar to changelog format. We have chosen to use the de facto [XML](http://www.liquibase.org/documentation/xml_format.html).
+* Understand how Liquibase is integrated in BMS codebase. See `org.generationcp.middleware.liquibase.LiquibaseInitBean` in Middleware and the `applicationContext.xml` of the Workbench application.
+* *LiquibaseInitBean* wakes up on Workbench application startup and knows what changes to apply to all crop and workbench databses, and applies them as needed. It knows what is applied and what is not, using its own `DATABASECHANGELOG` table in each database.
 * Understand best practices of writing database change logs and follow them. Enforce those in code reviews. e.g. Some of the "must follow" best practices are:
  - Each release version must have its own changelog file. Follow the existing structure of how the changelogs are organized.
  - Always write pre-conditions for each changeset.
