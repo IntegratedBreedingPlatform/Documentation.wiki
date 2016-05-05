@@ -15,19 +15,19 @@ Liquibase is a popular open source tool in its genre. It comes with a [DSL](http
 
 ### Developers
 
-* Read the online documentation around the core Liquibase concepts
-* Get familiar to changelog DSL
+* Read the [online documentation](http://www.liquibase.org/documentation/index.html)
+* Understand the core Liquibase concepts such as [changelog](http://www.liquibase.org/documentation/databasechangelog.html), [changeset](http://www.liquibase.org/documentation/changeset.html), [precondition](http://www.liquibase.org/documentation/changeset.html).
+* Get familiar to changelog format. We have chosen to use [XML](http://www.liquibase.org/documentation/xml_format.html).
 * Understand how Liquibase is integrated in BMS code base. See `org.generationcp.middleware.liquibase.LiquibaseInitBean` and `applicationContext.xml` of the Workbench application.
-* Understand best practices of writing database change logs and follow them. Enforce those in code reviews.
-* Some of the "must follow" best practices are:
+* Understand best practices of writing database change logs and follow them. Enforce those in code reviews. e.g. Some of the "must follow" best practices are:
+ - Each release version must have its own changelog file. Follow the existing structure of how the changelogs are organized.
  - Always write pre-conditions for each changeset.
  - Never update changelog of a version that is already released to clients/UAT.
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on startup. Usually done by adding it to setenv.sh or bat OR in the JVM/Tomcat launch configuration in case of running from within IDE.
 * Auto updates are disabled for production environments as a best practice.
-* Each release version must have its own changelog file. Follow the existing structure of how the changelogs are organized.
 * Author and identifiers must be assigned to ensure uniqueness within a changelog.
 
-For testers:
+### For testers
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on startup.
 * When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions.
 
@@ -35,8 +35,12 @@ For production releases
 * Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
 * //TODO add script and command examples
 
-### Curios exploration
+## Data managers
+* Coordinate database changes with development team so that changesets can be developed and addded to Liquibase config for each change in every release.
+* //TODO what else?
 
-Are there other alternatives?
+### Misc other things
+
+What are other alternatives to Liquibase?
 * [FlywayDB](https://flywaydb.org/)
 * [Mite](https://github.com/soitgoes/mite)
