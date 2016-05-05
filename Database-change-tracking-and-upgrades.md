@@ -27,11 +27,11 @@ Liquibase is a popular open source tool in its genre. It comes with a [DSL](http
 * Auto updates are disabled for production environments as a best practice.
 * Author and identifiers must be assigned to ensure uniqueness within a changelog.
 
-### For testers
+### Testers
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on startup.
 * When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions.
 
-For production releases
+## Production releases
 * Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
 * //TODO add script and command examples
 
