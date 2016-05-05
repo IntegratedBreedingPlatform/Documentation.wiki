@@ -30,7 +30,7 @@ We have chosen to use BMS v 4.0.0.BETA6 as a baseline version and start developi
  - Each release version must have its own changelog file. Follow the existing structure of how the changelogs are organized.
  - Always write [pre-conditions](http://www.liquibase.org/documentation/preconditions.html) for each database change e.g. use a precondition to check that index exists, before a *drop index* type change. See existing examples.
  - Pay special attention to what should be set as the action on precondition failure.
- - Never update changelog of a version that is already released to clients/UAT.
+ - Never update changelog of a version that is considered "released" to clients. Liquibase will detect if changes are made to previous versions of changelogs and throw error and prevent statrup if this happens.
  - Never put organization specific data/changes in the product change logs. They should remain manual scripts. Example : CIMMYT specific data/inserts.
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate automatic upgrades (application of changesets) on startup. Usually done by adding it to setenv.sh or bat OR in the JVM/Tomcat launch configuration in case of running from within IDE.
 * Auto updates are disabled for production environments as a best practice.
