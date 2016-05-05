@@ -6,7 +6,7 @@ Liquibase is a popular open source tool in its genre. It comes with a [DSL](http
 
 * Liquibase enables automation of database upgrades. Manual upgrade tracking with confluence pages and sql scripts, is error prone.
 * Also provides generation of diff scripts for manual application if needed for example in production environments where auto updates are often not allowed or recommended as a best practice
- - due to admin restrictions
+ - due to admin access and policy restrictions
  - due to [compliance requirements such as SOX](http://www.liquibase.org/2007/07/sox-compliance-and-database-refactoring.html)
 * It is am open source tool with active development community, good documentation and support.
 * Pretty much an industry standard. Our guru [Mr. JHipster](https://jhipster.github.io/) also agrees.
