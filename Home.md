@@ -3,6 +3,8 @@ Welcome to the BMS Documentation wiki!
 ## Developer Documentation
 * [Technical Overview](https://github.com/digitalabs/Documentation/wiki/Technical-Overview)
 * [Database Schema Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation)
+* [Database Change Tracking and Upgrades
+](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-change-tracking-and-upgrades)
 * [Technical Stack](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Stack)
 * [Ontology](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Ontology)
 * [Setting Up Development Environment](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-Up-Development-Environment)
