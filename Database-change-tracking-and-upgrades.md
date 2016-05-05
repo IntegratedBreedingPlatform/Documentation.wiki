@@ -32,18 +32,36 @@ Adopting a new tool such as Liquibase is not only a learning exercise but a cult
 
 ## Testers
 
-* Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on startup.
+* Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgraded on application startup.
 * When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions.
-* Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works.
+* Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how Liquibase works.
 
 ## Production releases
 * Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
-* //TODO add script and command examples
+
+## Generating SQL script for production environments
+
+This is Work in progress. But here is how it will look like (Liuux)
+
+```
+	BMS_HOME=<Put BMS_INSTALL dir path here>
+	$BMS_HOME/infrastructure/mysql/bin/mysql -N -u root --port=43306 -e "SELECT db_name FROM workbench.workbench_crop" | while read db_name; do
+
+    	eval "java -jar $BMS_HOME/infrastructure/tomcat/webapps/ibpworkbench/WEB-INF/lib/liquibase-core-3.5.0.jar
+    		--classpath=$BMS_HOME/infrastructure/tomcat/webapps/ibpworkbench.war
+    		--driver=com.mysql.jdbc.Driver
+    		--changeLogFile=liquibase/crop_master.xml
+    		--url="jdbc:mysql://localhost:43306/$db_name"
+    		--username=root
+    		--password=
+    		updateSQL"
+	done
+```
 
 ## Data managers
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works.
-* Coordinate database changes with development team so that changesets can be developed and added to Liquibase config for each change in every release.
-* //TODO what else?
+* Coordinate database changes with development team so that changesets can be developed and added to Liquibase config for each change in every release. This applies to **each and every change** made in DBScripts master.
+* //TODO what else do they need to know?
 
 ## Misc other things
 
