@@ -33,7 +33,7 @@ Adopting a new tool such as Liquibase is not only a learning exercise but a cult
  - Never update changelog of a version that is considered "released" to clients. Liquibase will detect if changes are made to previous versions of changelogs and throw error and prevent statrup if this happens.
  - Never put organization specific data/changes in the product change logs. They should remain manual scripts. Example : CIMMYT specific data/inserts.
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate automatic upgrades (application of changesets) on startup. 
- - When running on external Tomcat, add it to setenv.sh or setenv.bat `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development`
+ - When running on external Tomcat, add it `setenv.sh` (linux) or `setenv.bat` (Windows) add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` (linux) or `JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` (windows).
  - In Tomcat launch configuration in case of running from within Eclipse. Run -> Run Configurations and choose your Tomcat run configuration. Click the Arguments tab and add -Dspring.profiles.active=development at the end of VM arguments.
 * Auto updates are disabled for production environments as a best practice.
 * Author and identifiers must be assigned to ensure uniqueness within a changelog.
@@ -42,7 +42,7 @@ Adopting a new tool such as Liquibase is not only a learning exercise but a cult
 
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and 
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgrades on application startup.
- - Under BMS_INSTALL_DIR/infrastructure/tomcat/bin there is setenv.sh (linux) or setenv.bat (Windows) add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` to it.
+ - Under BMS_INSTALL_DIR/infrastructure/tomcat/bin there is setenv.sh (linux) or setenv.bat (Windows) add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` (linux) or ``JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` (windows).
 how Liquibase works.
 * When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions. Example of log output when Liquibase does its work successfully on startup looks like:
 ```
