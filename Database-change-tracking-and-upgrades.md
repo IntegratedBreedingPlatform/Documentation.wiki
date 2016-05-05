@@ -1,22 +1,19 @@
 As of BMS v4.0.0.BETA.12 we are introducing [Liquibase](http://www.liquibase.org/index.html) for database change tracking and automation of upgrades. 
 
-Liquibase is a popular open source tool in its genre. It comes with a [DSL](https://en.wikipedia.org/wiki/Domain-specific_language)  - XML, YAML, JSON or SQL format - to define all database modifications as **changesets** plus a set of command line tools and integration hooks to automate the process of applying database changes.
+Liquibase is a popular open source tool in its genre. It comes with a [DSL](https://en.wikipedia.org/wiki/Domain-specific_language) - XML, YAML, JSON or SQL format - to define all database modifications as **changesets** organised as **changelogs**. This along with the command line tools and integration hooks allows automation for the process of applying database changes.
 
 ## Key advantages and business value
 
-* Liquibase automates database upgrades. Manual upgrade tracking with confluence pages and sql scripts, is error prone.
+* Liquibase enables automation of database upgrades. Manual upgrade tracking with confluence pages and sql scripts, is error prone.
+* Also provides generation of diff scripts for manual application if needed for example in production environments where auto updates are often not allowed or recommended as a best practice
+ - due to admin restrictions
+ - due to [compliance requirements such as SOX](http://www.liquibase.org/2007/07/sox-compliance-and-database-refactoring.html)
+* It is am open source tool with active development community, good documentation and support.
+* Pretty much an industry standard. Our guru [Mr. JHipster](https://jhipster.github.io/) also agrees.
+* Enforces best practices for database change tracking.
+* Changelog serves as a clearly readable history of database changes. Liquibase database change tracker table `DATABASECHANGELOG` provides the same clear visibility of what changes have been applied since initial installation.
 
-* Also provides generation of diff scripts for manual application if needed for example in production environments where auto updates are not allowed
-	- due to admin restrictions
-	- due to compliance requirements such as SOX
-	- or simply as a best practice for production environments
-* Open source tool with active development community, good documentation and support
-* Pretty much an industry standard. [JHipster](https://jhipster.github.io/) also agrees.
-* Enforces best practices for database change tracking
-* Changelog serves as a clearly readable history of database changes. Liquibase database change tracker tables `DATABASECHANGELOG` provide the same clear visibility of what changes have been applied since initial installation.
-
-
-Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Some notes in that regard...
+Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Some notes in that regard..
 
 ## Developers
 
