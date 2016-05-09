@@ -107,7 +107,9 @@ mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" |
    		--changeLogFile=liquibase/crop_master.xml \
    		--url='jdbc:mysql://localhost:3306/$DB_NAME' \
    		--logLevel=debug \
-   		--username=root --password= updateSQL"
+   		--username=root \
+                --password= \
+                updateSQL"
 
 done
 ```
