@@ -53,7 +53,7 @@ Adopting a new tool such as Liquibase is not only a learning exercise but a cult
 
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand at high level the concepts and how Liquibase works. 
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgrades on application startup.
- - Run `BMS_HOME/infrastructure/tomcat/bin/BMSTomcat.exe`. Under the Java tab there should be a Java Options tab. Add/append `-Dspring.profiles.active=development`. Restart BMSTomcat service. See [this StackOverflow post](http://stackoverflow.com/questions/6225682/passing-jvm-arguments-to-tomcat-when-running-as-a-service) if you need more context/screenshots.
+ - Run `BMS_HOME/infrastructure/tomcat/bin/BMSTomcatw.exe`. Under the Java tab there should be a Java Options tab. Add/append `-Dspring.profiles.active=development`. Restart BMSTomcat service. See [this StackOverflow post](http://stackoverflow.com/questions/6225682/passing-jvm-arguments-to-tomcat-when-running-as-a-service) if you need more context/screenshots.
 * When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions. Example of log output when Liquibase does its work successfully on startup looks like:
 ```
 INFO 5/05/16 5:04 PM: liquibase: Successfully acquired change log lock
