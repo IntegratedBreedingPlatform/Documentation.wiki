@@ -99,6 +99,7 @@ This is Work in progress. But here is how it will look like (Liuux)
 
 ```
 TOMCAT_HOME=/Users/naymesh/servers/tomcat
+
 mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" | while read DB_NAME; do
 
    	eval "java -jar $TOMCAT_HOME/webapps/ibpworkbench/WEB-INF/lib/liquibase-core-3.5.0.jar \
@@ -108,8 +109,8 @@ mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" |
    		--url='jdbc:mysql://localhost:3306/$DB_NAME' \
    		--logLevel=debug \
    		--username=root \
-                --password= \
-                updateSQL"
+   		--password= \
+   		updateSQL"
 
 done
 ```
