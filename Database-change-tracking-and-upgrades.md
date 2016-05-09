@@ -98,18 +98,18 @@ INFO 5/05/16 5:04 PM: liquibase: Successfully released change log lock
 This is Work in progress. But here is how it will look like (Liuux)
 
 ```
-	BMS_HOME=<Put BMS_INSTALL dir path here>
-	$BMS_HOME/infrastructure/mysql/bin/mysql -N -u root --port=43306 -e "SELECT db_name FROM workbench.workbench_crop" | while read db_name; do
+TOMCAT_HOME=/Users/naymesh/servers/tomcat
+mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" | while read DB_NAME; do
 
-    	eval "java -jar $BMS_HOME/infrastructure/tomcat/webapps/ibpworkbench/WEB-INF/lib/liquibase-core-3.5.0.jar
-    		--classpath=$BMS_HOME/infrastructure/tomcat/webapps/ibpworkbench.war
-    		--driver=com.mysql.jdbc.Driver
-    		--changeLogFile=liquibase/crop_master.xml
-    		--url="jdbc:mysql://localhost:43306/$db_name"
-    		--username=root
-    		--password=
-    		updateSQL"
-	done
+   	eval "java -jar $TOMCAT_HOME/webapps/ibpworkbench/WEB-INF/lib/liquibase-core-3.5.0.jar \
+   		--classpath=$TOMCAT_HOME/webapps/ibpworkbench.war \
+   		--driver=com.mysql.jdbc.Driver \
+   		--changeLogFile=liquibase/crop_master.xml \
+   		--url='jdbc:mysql://localhost:3306/$DB_NAME' \
+   		--logLevel=debug \
+   		--username=root --password= updateSQL"
+
+done
 ```
 
 ## Data managers
