@@ -118,6 +118,7 @@ done
 ## Data managers
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works.
 * Coordinate database changes with development team so that changesets can be developed and added to Liquibase config for each change in every release. This applies to **each and every change** made in DBScripts master.
+* If there is a need to make changes or add to existing DBScripts, make them as one small set of related changes in one commit at a time. This helps a lot in developing Liquibase changesets.
 * //TODO what else do they need to know?
 
 ## Misc other things
