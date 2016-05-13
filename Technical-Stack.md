@@ -33,5 +33,4 @@ The Technical Stack, and the corresponding features that are expressed in these 
 * [Gulp](http://gulpjs.com/)
 * [Sass](http://sass-lang.com/)
 * [Bootstrap](http://getbootstrap.com/)
-* [JQuery](https://jquery.com/)
 * [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
