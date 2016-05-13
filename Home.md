@@ -2,12 +2,12 @@ Welcome to the BMS Documentation wiki!
 
 ## Developer Documentation
 * [Development Process Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Development-Process-Overview)
+* [Setting Up Development Environment](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-Up-Development-Environment)
 * [Technical Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Overview)
 * [Technical Stack](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Stack)
 * [Database Schema Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation)
 * [Database Change Tracking and Upgrades
 ](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-change-tracking-and-upgrades)
-* [Setting Up Development Environment](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-Up-Development-Environment)
 * [Code Reviews](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Reviews)
 * [Development Done Checklist](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Development-Done-Checklist)
 * [Coding Standards](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Coding-Standards)
