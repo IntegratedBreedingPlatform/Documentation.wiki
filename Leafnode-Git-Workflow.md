@@ -29,7 +29,8 @@ Please read through general principles of development and review, and take care 
 * Create a branch with an appropriate name e.g. BMS-123-Keyword where keyword is an easily understood indicator of the work.
 * Commit atomic units of work in your branch with clear and conscise commit messages.
 * Push your branch to the remote repository.
-* When all the work is complete and is ready for review as per the DoD checklist, [create a pull-request](https://help.github.com/articles/creating-a-pull-request/).
+* When all the work is complete and is ready for branch testing the Definition of Done checklist, utilise the Jenkins pipeline deploy system to deploy your branch code for QA to test.
+* Once in-branch testing is done and any issues reported are addressed in branch [create a pull-request](https://help.github.com/articles/creating-a-pull-request/).
 * Pull request will be reviewed by Team NZ, review comments will be provided.
 * If there are changes to be made as a result of the review, make them in the same branch and push them. Your changes will become part of the existing pull request (no need to create a new pull request). Comment on the pull request that this has been done so that the reviewer can see them.
 * Reviewer will merge the pull request into master once all changes have been satisfactorily reviewed and accepted.
