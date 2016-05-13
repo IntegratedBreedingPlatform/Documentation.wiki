@@ -62,4 +62,4 @@ And following other libraries which are dependencies of the above tools:
 * [Flapjack](http://ics.hutton.ac.uk/flapjack/)
 
 ## Tech Stack
-See [https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Stack]
+https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Stack
