@@ -12,7 +12,7 @@ Breeding Management System (BMS) is a suit of web applications and desktop tools
 * Managing Germplasm and Lists
 * Statistical Analysis of Trial Data
 * Cross Study Queries
-* Genotyping 
+* Genotyping Dataset Management
 
 ## Component Architecture ##
 
