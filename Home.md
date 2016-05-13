@@ -16,5 +16,8 @@ Welcome to the BMS Documentation wiki!
 * [Code Quality Analysis](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Quality-Analysis)
 * [Getting Help](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Getting-Help)
 
+## QA Documentation
+* //TODO Rachita to add QA process, tools and best practices related pages and link here.
+
 ## Installation and Deployment
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
