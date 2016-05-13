@@ -24,3 +24,16 @@ The Technical Stack, and the corresponding features that are expressed in these 
 * AngularJS [https://angularjs.org/](https://angularjs.org/)
  * AngularJS is a popular MVC framework for Javascript
 
+//TODO add summaries for..
+
+* [MySQL](http://www.mysql.com/)
+* [Liquibase](http://www.liquibase.org/index.html)
+* [Atomikos Distributed Transaction Manager](https://www.atomikos.com/Main/WebHome)
+* [Tomcat](http://tomcat.apache.org/)
+* [Maven](https://maven.apache.org/)
+* [Gulp](http://gulpjs.com/)
+* [Sass](http://sass-lang.com/)
+* [Bootstrap](http://getbootstrap.com/)
+* [JQuery](https://jquery.com/)
+* [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
+
