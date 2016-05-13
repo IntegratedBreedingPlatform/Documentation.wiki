@@ -16,7 +16,7 @@ The Technical Stack, and the corresponding features that are expressed in these 
 
 ### UI ###
 * Vaadin 6 [https://vaadin.com/home](https://vaadin.com/home)
- * Vaadin is a GWT derivative. Vaadin takes Java swing style Java and interprets it to JS HTML. The TML is heavily nested and the layout managers can produce generated HTML that is difficult to read and control from the Java alone.
+ * Vaadin is a GWT derivative. Vaadin takes Java swing style Java and interprets it to JS HTML. The generated HTML is heavily nested and the layout managers can produce generated HTML that is difficult to read and control from the Java alone.
 * Javascript/JQuery [https://jquery.com/](https://jquery.com/)
  * JQuery is a long established framework for making it easy for Javascript code to access and manipulate the DOM - the Object Oriented expression of the underlying structure of the HTML page.
 * Thymeleaf [http://www.thymeleaf.org/](http://www.thymeleaf.org/)
