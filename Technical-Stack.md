@@ -11,7 +11,7 @@ The Technical Stack, and the corresponding features that are expressed in these 
   * Mail
   * REST
   * Testing
-  * Transactions (coming)
+  * Distributed Transaction Management - [Atomikos](https://www.atomikos.com/Main/WebHome)
 * Hibernate [http://hibernate.org/](http://hibernate.org/) : Hibernate is a long standing Object-Relational Mapping technology modelled on the Container Managed Beans on EJB 2.0, but lighter, more flexible and more powerful. Hibernate readily couples with the Spring Framework to provide data access management at an enterprise level.
 
 ### UI ###
@@ -28,7 +28,6 @@ The Technical Stack, and the corresponding features that are expressed in these 
 
 * [MySQL](http://www.mysql.com/)
 * [Liquibase](http://www.liquibase.org/index.html)
-* [Atomikos Distributed Transaction Manager](https://www.atomikos.com/Main/WebHome)
 * [Tomcat](http://tomcat.apache.org/)
 * [Maven](https://maven.apache.org/)
 * [Gulp](http://gulpjs.com/)
@@ -36,4 +35,3 @@ The Technical Stack, and the corresponding features that are expressed in these 
 * [Bootstrap](http://getbootstrap.com/)
 * [JQuery](https://jquery.com/)
 * [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
-
