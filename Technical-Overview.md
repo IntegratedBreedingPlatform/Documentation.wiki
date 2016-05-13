@@ -62,17 +62,4 @@ And following other libraries which are dependencies of the above tools:
 * [Flapjack](http://ics.hutton.ac.uk/flapjack/)
 
 ## Tech Stack
-* [Spring](http://spring.io/)
-* [Hibernate](http://hibernate.org/)
-* [MySQL](http://www.mysql.com/)
-* [Liquibase](http://www.liquibase.org/index.html)
-* [Atomikos Distributed Transaction Manager](https://www.atomikos.com/Main/WebHome)
-* [Tomcat](http://tomcat.apache.org/)
-* [Maven](https://maven.apache.org/)
-* [Gulp](http://gulpjs.com/)
-* [Sass](http://sass-lang.com/)
-* [Bootstrap](http://getbootstrap.com/)
-* [AngularJS](https://angularjs.org/)
-* [JQuery](https://jquery.com/)
-* [Vaadin](https://vaadin.com/home)
-* [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
+See [https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Stack]
