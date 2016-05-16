@@ -1,4 +1,4 @@
-## QA Team activities
+## QA checklist
  
 * Sanity testing on IE, Chrome and Firefox
 * Biweekly Smoke Testing using TestLink
@@ -7,3 +7,4 @@
 * Regression Test (Biweekly) for different modules
 * Reporting Test Results and report JIRA tickets for issues found
 * Creating feature files for Automated Tests
+* Raising blocker/important bugs immediately to the team
