@@ -1,5 +1,3 @@
-## QA Tools used for testing BMS
-
 ## TestLink
 * Store all the regression/smoke test cases for different modules of the application
 * Run regression tests and smoke tests regularly using the test cases
