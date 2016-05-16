@@ -1,12 +1,13 @@
-#QA Tools used for testing BMS
+## QA Tools used for testing BMS
 
 ## TestLink
-* Store all the test cases for the application
+* Store all the regression/smoke test cases for different modules of the application
+* Run regression tests and smoke tests regularly using the test cases
 
 ## JIRA
 * Report issues found on the application
-* Test new feature tickets
-* monitor the tickets coming into QA
+* Test story/bug tickets
+* Monitor the tickets coming into QA
 
 ## Confluence
 * Refer to requirement details for testing
