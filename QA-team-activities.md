@@ -1,4 +1,4 @@
-## QA team activities
+## QA Team activities
  
 * Sanity testing on IE, Chrome and Firefox
 * Biweekly Smoke Testing using TestLink
