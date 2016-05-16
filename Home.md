@@ -17,6 +17,7 @@ Welcome to the BMS Documentation wiki!
 * [Getting Help](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Getting-Help)
 
 ## QA Documentation
+* [Global-User-Acceptance-Criteria](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Global-User-Acceptance-Criteria)
 * //TODO Rachita to add QA process, tools and best practices related pages and link here.
 
 ## Installation and Deployment
