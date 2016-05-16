@@ -19,8 +19,8 @@ Welcome to the BMS Documentation wiki!
 ## QA Documentation
 * [Global-User-Acceptance-Criteria](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Global-User-Acceptance-Criteria)
 * [QA Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Tools)
-* QA checklist (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-team-activities)
+* [QA checklist](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-team-activities)
 * //TODO Rachita to add QA process, tools and best practices related pages and link here.
 
-## Installation and Deployment
+## Installation an Deployment
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
