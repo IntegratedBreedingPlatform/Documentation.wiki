@@ -10,3 +10,14 @@
 
 ## Confluence
 * Refer to requirement details for testing
+
+## Jenkins
+* Building new WAR files
+
+## MySQL Workbench
+* For testing any database related issues
+    
+## Screen capture/Video capture tool
+* For adding details regarding any issue reported on JIRA
+
+
