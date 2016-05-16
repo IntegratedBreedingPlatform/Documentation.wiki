@@ -2,6 +2,8 @@ All commits to the master branch are managed via a **Feature Branch and Pull Req
 
 https://bocoup.com/weblog/git-workflow-walkthrough-feature-branches
 
+![](http://image.slidesharecdn.com/gitbranchmanagement-140301040840-phpapp02/95/git-branch-management-6-638.jpg?cb=1393647122)
+
 * for each JIRA Epic, Enhancement or Bug ticket, a branch is created with the ticket number in the name
 * testing occurs in branch via branch deployment scripts running inside Jenkins
 * preliminary code review occurs
