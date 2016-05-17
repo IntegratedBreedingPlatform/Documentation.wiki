@@ -33,7 +33,7 @@ Database documents of many kinds - including most importantly the docs containin
 
 ##Schema Diagrams
 
-**NOTE** Right click the image and "Open link/image in new tab" browser option to see full resolution image with zooming etc.
+**NOTE** Right click the image and choose "Open image in new tab" or similar browser option to see full resolution image with zooming etc.
 
 ### Full schema diagram
 ![Full Schema May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/FullSchema.png)
