@@ -27,11 +27,11 @@ The challenges we face in the BMS schema are :
 * props tables may use many inter-related rows to represent a single column
 * our Ontology contains an 'aggregate' of concepts. CHADO has never catered for this.
 
-### Data Dictionary and Related Documents ###
+## Data Dictionary and Related Documents
 
 Database documents of many kinds - including most importantly the docs containing data dictionary are published as PDF files in this directory [https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs](https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs)
 
-##Schema Diagrams
+## Schema Diagrams
 
 **NOTE** Right click the image and choose "Open image in new tab" or similar browser option to see full resolution image with zooming etc.
 
@@ -49,6 +49,8 @@ For additional reading see [Controlled Vocabulary Model documentation on Chado W
 ![DMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
 
 For additional reading see [Natural diversity Module documentation on Chado Wiki](http://gmod.org/wiki/Chado_Natural_Diversity_Module) which this schema was adopted from.
+
+Also refer the word document [Phenotyping Data Management System for IBDB-20150430.docx](https://github.com/IntegratedBreedingPlatform/Documentation/raw/master/db_docs/Phenotyping%20Data%20Management%20System%20for%20IBDB-20150430.docx) for the conceptual understanding of the phenotyping related design concepts.
 
 ### Genealogy Management System (GMS)
 ![GMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GeneologyManagementSystem.png)
