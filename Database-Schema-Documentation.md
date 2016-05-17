@@ -43,8 +43,12 @@ As you can see there are many tables in the full schema so it is hard to visuali
 ### Ontology Management System (OMS)
 ![OMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/OntologyManagementSystem.png)
 
+For additional reading see [Controlled Vocabulary Model documentation on Chado Wiki](http://gmod.org/wiki/Chado_CV_Module) which this schema was adopted from.
+
 ### Study Data Management System (DMS)
 ![DMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
+
+For additional reading see [Natural diversity Module documentation on Chado Wiki](http://gmod.org/wiki/Chado_Natural_Diversity_Module) which this schema was adopted from.
 
 ### Genealogy Management System (GMS)
 ![GMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GeneologyManagementSystem.png)
