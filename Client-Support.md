@@ -6,7 +6,7 @@ For client found bugs, the following steps would be performed:
 2. If clients reported it using an old version, QA would investigate if  the behavior is reproducible in both the old version and the current version using the current Test Environment.
 3. If through the investigation the bug was reproduced (both old and current versions if applicable), then the said QA would submit a Jira Report specifying it as a "Bug". 
 4. If through the investigation the bug was not reproduced, then further analysis would be needed until all these possible causes have been eliminated:
-4. * Additional steps are required to reproduce the bug
+*** Additional steps are required to reproduce the bug
 4. * Bug is intermitent and would require more investigation
 4 (c).               * Bug is only reproducible in the client's environment
 4 (d).               * Bug has been fixed due to changes in the code (possible if old version was used by the client)
