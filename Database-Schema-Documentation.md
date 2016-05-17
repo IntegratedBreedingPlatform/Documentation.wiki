@@ -58,9 +58,14 @@ Also refer the word document [Phenotyping Data Management System for IBDB-201504
 Read along with
 * [2a Genealogy Management System - Overview.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/2a%20Genealogy%20Management%20System%20-%20Overview.pdf)
 * [2b Genealogy Management System - Schema 6-0.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/2b%20Genealogy%20Management%20System%20-%20Schema%206-0.pdf)
+* [3a List Management Module - Overview and Schema ](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/3a%20List%20Management%20Module%20-%20Overview%20and%20Schema%205-5.pdf)
+* [3b List Management Module - List Names - Schema 5-6.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/3b%20List%20Management%20Module%20-%20List%20Names%20-%20Schema%205-6.pdf)
 
 ### Inventory Management System (IMS)
 ![IMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
+
+Read along with
+* [4 Inventory Management System - Schema 5-4.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/4%20Inventory%20Management%20System%20-%20Schema%205-4.pdf)
 
 ## Genotypic Data Management System (GDMS)
 ![GDMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GenotypingDataManagementSystem.png)
