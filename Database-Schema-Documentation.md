@@ -35,7 +35,7 @@ Database documents of many kinds - including most importantly the docs containin
 
 ### Full schema diagram
 
-![Full Schema May 2016](Documentation/SchemaDiagrams/Diagrams/FullSchema.png)
+![Full Schema May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/FullSchema.png)
 
 As you can see there are many tables in the full schema so it is hard to visualise in a single diagram. Following sections show diagrams of the core sub-modules of the schema.
 
