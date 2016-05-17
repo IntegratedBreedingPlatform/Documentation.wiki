@@ -30,3 +30,26 @@ The challenges we face in the BMS schema are :
 ### Data Dictionary and Related Documents ###
 
 Database documents of many kinds - including most importantly the docs containing data dictionary are published as PDF files in this directory [https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs](https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs)
+
+##Schema Diagrams
+
+### Full schema diagram
+
+![Full Schema May 2016](Documentation/SchemaDiagrams/Diagrams/FullSchema.png)
+
+As you can see there are many tables in the full schema so it is hard to visualise in a single diagram. Following sections show diagrams of the core sub-modules of the schema.
+
+### Ontology Management System (OMS)
+![OMS May 2016](Documentation/SchemaDiagrams/Diagrams/OntologyManagementSystem.png)
+
+### Study Data Management System (DMS)
+![DMS May 2016](Documentation/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
+
+### Genealogy Management System (GMS)
+![GMS May 2016](Documentation/SchemaDiagrams/Diagrams/GeneologyManagementSystem.png)
+
+### Inventory Management System (IMS)
+![IMS May 2016](Documentation/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
+
+## Genotypic Data Management System (GDMS)
+![GDMS May 2016](Documentation/SchemaDiagrams/Diagrams/GenotypingDataManagementSystem.png)
