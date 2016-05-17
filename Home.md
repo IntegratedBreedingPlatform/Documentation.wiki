@@ -22,6 +22,7 @@ Welcome to the BMS Documentation wiki!
 * [QA checklist](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-team-activities)
 * [Release Test Checklist](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Release-Test-Checklist)
 * [QA Process](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Process)
+* [Client Support](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Client-Support)
 
 ## Installation an Deployment
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
