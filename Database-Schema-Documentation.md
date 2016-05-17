@@ -40,16 +40,16 @@ Database documents of many kinds - including most importantly the docs containin
 As you can see there are many tables in the full schema so it is hard to visualise in a single diagram. Following sections show diagrams of the core sub-modules of the schema.
 
 ### Ontology Management System (OMS)
-![OMS May 2016](Documentation/SchemaDiagrams/Diagrams/OntologyManagementSystem.png)
+![OMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/OntologyManagementSystem.png)
 
 ### Study Data Management System (DMS)
-![DMS May 2016](Documentation/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
+![DMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
 
 ### Genealogy Management System (GMS)
-![GMS May 2016](Documentation/SchemaDiagrams/Diagrams/GeneologyManagementSystem.png)
+![GMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GeneologyManagementSystem.png)
 
 ### Inventory Management System (IMS)
-![IMS May 2016](Documentation/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
+![IMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
 
 ## Genotypic Data Management System (GDMS)
-![GDMS May 2016](Documentation/SchemaDiagrams/Diagrams/GenotypingDataManagementSystem.png)
+![GDMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GenotypingDataManagementSystem.png)
