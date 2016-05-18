@@ -31,6 +31,12 @@ We have chosen to use BMS v 4.0.0.BETA6 as a baseline version and start developi
 
 Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Following sections covers some key aspects in this regard for various stakeholders.
 
+## Current implementation structure
+* Files are located within the Middleware project, inside src/main/resources/liquibase.
+* This folder contains two subdirectories and two main changelog files, one of each type for workbench and crop related changes.
+* Each subdirectory is meant to store changelog files for its type; i.e., *workbench_changelog* contains changelog files meant for the workbench database. Changes are split per release version using the version name as the file name, so you can expect files named *4_0_0_BETA_9.xml*, *4_0_0_BETA_12.xml* inside.
+* The main changelog files in src/main/resources/liquibase maintains a list of the individual, per-release changelog files as imports. If a new changelog file needs to be added due to preparation for a new release, this file *needs* to be listed within the main changelog file as well.
+
 ## Developers
 
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to learn core concepts - such as [changelog](http://www.liquibase.org/documentation/databasechangelog.html), [changeset](http://www.liquibase.org/documentation/changeset.html), [precondition](http://www.liquibase.org/documentation/changeset.html) - and how Liquibase works in detail.
