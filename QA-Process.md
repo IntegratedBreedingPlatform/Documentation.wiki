@@ -10,6 +10,8 @@ We have a rapidboard setup for tracking the progress of current sprint tickets.
 
 Checklist for QA for testing a ticket:
 * Add test scenarios covered on the ticket
+* Make sure all requirements specified on the ticket are met
 * If testing a UI related fix then test it in all browsers
 * When testing a new feature, test the complete module using that feature to look for any regression bugs
+* Have any communication with the developer documented on the ticket as comments
 
