@@ -1,4 +1,4 @@
-## QA Checklist for a Major/Training/Demo release:
+
 * Perform Regression Testing on all modules of the product during code freeze
 * Run smoke test before the installer/Patch build to ensure that there are no blocker issues before the final build
 * Verify clean install using the new installer (if new installer was built)
