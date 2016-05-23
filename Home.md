@@ -22,7 +22,7 @@ Welcome to the BMS Documentation wiki!
 * [QA Responsibilities](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-responsibilities)
 * [QA Checklist for a Release](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Checklist-for-a-Release)
 * [Client Support](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Client-Support)
-* [QA Process](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Process)
+* [Story/Bug Ticket Testing Process](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Bug-Ticket-Testing-Process)
 * [Global-User-Acceptance-Criteria](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Global-User-Acceptance-Criteria)
 * [QA Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Tools)
 
