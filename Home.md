@@ -19,7 +19,7 @@ Welcome to the BMS Documentation wiki!
 ## QA Documentation
 
 
-* [QA Responsibilities](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-team-activities)
+* [QA Responsibilities](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-responsibilities)
 * [Release Test Checklist](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Release-Test-Checklist)
 * [Client Support](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Client-Support)
 * [QA Process](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Process)
