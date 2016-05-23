@@ -1,15 +1,3 @@
-## QA checklist
- 
-* Sanity testing on IE, Chrome and Firefox
-* Biweekly Smoke Testing using TestLink
-* Branch testing on development ticket before Code Review
-* Testing story/bug tickets on master code in "Waiting in QA" status
-* Regression Test (Biweekly) for different modules
-* Reporting Test Results and report JIRA tickets for issues found
-* Adding test cases for new features to TestLink
-* Creating feature files for Automated Tests
-* Raising blocker/important bugs immediately to the team
-
 * Test to ensure that the new feature added meets the appropriate standards and requirements
 * Branch test every task before the code is reviewed and merged into master branch
 * Biweekly Smoke Test the complete product using the smoke test Test Plan maintained on the TestLink Tool
