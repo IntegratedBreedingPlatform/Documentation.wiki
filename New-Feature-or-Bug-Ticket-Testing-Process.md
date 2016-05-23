@@ -16,7 +16,9 @@ We have a RapidBoard setup for tracking the progress of current sprint tickets.
 * Test with Boundary values and invalid values
 * Check for any error/exceptions messages during the testing
 * If a UI related feature, then test the ticket in all browsers
+* Add test cases for this feature to this ticket
 * Test the module using that feature to check for any regression
+* Have all communication with the developer documented on the ticket as comments
 
 
 ### QA Checklist for testing bug tickets
