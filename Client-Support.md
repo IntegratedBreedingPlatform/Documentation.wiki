@@ -3,9 +3,9 @@ Client testing is expected to yield bug reports and change requests.  For such c
 The steps followed to test client reported bugs:
 
 1. Investigate if the bug is reproducible on the current UAT Environment and on the latest master code (in development) using the steps provided by the client
-(a). If the bug could not be reproduced, request for additional details from the reporter of the bug. 
-(b). If the bug was reproduced (both old and current versions if applicable), then the said QA would submit a Jira Report specifying it as a "Bug".
-2. When the bug could not be reproduced even when we have all the required details, we need to investigate further to verify
+2 (a). If the bug could not be reproduced, request for additional details from the reporter of the bug. 
+2 (b). If the bug was reproduced (both old and current versions if applicable), then the said QA would submit a Jira Report specifying it as a "Bug".
+3. When the bug could not be reproduced even when we have all the required details, we need to investigate further to verify
 2. (a) if the reported bug can only be reproduced on a specific version of the browser, or
 2. (b) the reported bug is intermittent. We need to collect error logs when the bug is replicated so it can be investigated by the development team
 
