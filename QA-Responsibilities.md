@@ -1,24 +1,24 @@
-* Test to ensure that the new feature added meets the appropriate standards and requirements
+* Test to ensure that the new features added meets the appropriate standards and requirements
 
 * Branch test every task before the code is reviewed and merged into master branch
 
-* Biweekly smoke test the entire BMS application using the smoke test Test Plan maintained on the TestLink Tool
+* Biweekly Smoke Test the complete product using the smoke test Test Plan maintained on the TestLink Tool
 
-* Test every story/bug ticket merged into master code
+* Test every story/bug ticket merged into master
 
-* Regression Test each module of the product by executing test cases from Test Plans maintained for all the modules on TestLink
+* Regression Test each module of BMS by executing test cases from Test Plans maintained for all the modules on TestLink
 
 * Create bug tickets for new issues found following a specific format to ensure that all details are included and ensuring that there is no existing bug ticket for it already to avoid duplicate tickets
 
-* Do performance testing using large test data to find product limitations and possibilities for future improvements
+* Do performance testing using large test data to find BMS limitations and possibilities for future improvements
 
 * Test bug tickets reported by clients to reproduce the bug
 
-* Retest and close any old bug tickets reported regularly
+* Retest and close any old bug tickets reported
 
-* Create improvement tickets for adding/improving validation messages or UI design in the product
+* Create improvement tickets for adding/improving validation messages or UI design in BMS
 
-* Add/update test data for various functionalities of the product
+* Maintain test data for various functionalities of BMS
 
 * Add test cases for new features added in a Sprint cycle to the TestLink Tool
 
