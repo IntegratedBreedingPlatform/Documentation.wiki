@@ -12,3 +12,12 @@ For client found bugs, the following steps would be performed:
 (d) Bug has been fixed due to changes in the code (possible if old version was used by the client)
    
 The same steps would be done for change requests although this time, the reported behavior would be submitted as an "Improvement".
+
+Client testing is expected to yield bug reports and change requests. For such cases, QAs would first determine the nature of the reported behavior.
+The steps followed to test client reported bugs:
+•	Investigate if the bug is reproducible on the current UAT Environment and on the latest master code (in development) using the steps provided by the client
+o	If the bug could not be reproduced, request for additional details from the reporter of the bug. 
+o	If the bug was reproduced (both old and current versions if applicable), then the said QA would submit a Jira Report specifying it as a "Bug". 
+•	When the bug could not be reproduced even when we have all the required details, we need to investigate further to verify
+o	if the reported bug can only be reproduced on a specific version of the browser, or
+o	the reported bug is intermittent. We need to collect error logs when the bug is replicated so it can be investigated by the development team
