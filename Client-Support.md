@@ -1,6 +1,10 @@
-Client testing is expected to yield bug reports and change requests.  For such cases, QAs would first determine the nature of the reported behavior.
+Client testing is expected to yield bug reports and change requests.  For such cases, QA would first determine the nature of the reported behavior.
 
-For client found bugs, the following steps would be performed:
+The steps followed to test client reported bugs:
+
+1. Investigate if the bug is reproducible on the current UAT Environment and on the latest master code (in development) using the steps provided by the client
+1. (a) If the bug could not be reproduced, request for additional details from the reporter of the bug. 
+1. (b) If the bug was reproduced (both old and current versions if applicable), then the said QA would submit a Jira Report specifying it as a "Bug".
 
 1. QA would investigate if the behavior is reproducible using the current Test 	Environment based on the steps given by the client. 
 2. If clients reported it using an old version, QA would investigate if  the behavior is reproducible in both the old version and the current version using the current Test Environment.
@@ -11,7 +15,6 @@ For client found bugs, the following steps would be performed:
 (c) Bug is only reproducible in the client's environment
 (d) Bug has been fixed due to changes in the code (possible if old version was used by the client)
    
-The same steps would be done for change requests although this time, the reported behavior would be submitted as an "Improvement".
 
 Client testing is expected to yield bug reports and change requests. For such cases, QAs would first determine the nature of the reported behavior.
 The steps followed to test client reported bugs:
