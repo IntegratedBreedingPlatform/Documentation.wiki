@@ -2,7 +2,7 @@
 
 * Branch test every task before the code is reviewed and merged into master branch
 
-* Biweekly Smoke Test the complete product using the smoke test Test Plan maintained on the TestLink Tool
+* Biweekly smoke test the entire BMS application using the smoke test Test Plan maintained on the TestLink Tool
 
 * Test every story/bug ticket merged into master code
 
