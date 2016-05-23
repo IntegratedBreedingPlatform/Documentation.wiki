@@ -6,9 +6,9 @@
 
 * Test every story/bug ticket merged into master code
 
-* Regression Test each module of BMS by executing test cases from Test Plans maintained for all the modules on TestLink
+* Regression Test each module of the product by executing test cases from Test Plans maintained for all the modules on TestLink
 
-* Create bug tickets for new issues found following a specific format to ensure that all details are included and ensuring that there is no existing bug ticket for it already to avoid duplicate tickets
+* Create bug tickets for new issues found following a specific [format](https://leafnode.atlassian.net/wiki/display/GCP/Guidelines+for+Creating+GCP+JIRA+tickets) to ensure that all details are included and ensuring that there is no existing bug ticket for it already to avoid duplicate tickets
 
 * Do performance testing using large test data to find product limitations and possibilities for future improvements
 
@@ -18,7 +18,7 @@
 
 * Create improvement tickets for adding/improving validation messages or UI design in the product
 
-* Add/update test data for various functionalities of BMS
+* Add/update test data for various functionalities of the product
 
 * Add test cases for new features added in a Sprint cycle to the TestLink Tool
 
