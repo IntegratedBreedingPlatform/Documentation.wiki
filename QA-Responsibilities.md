@@ -10,6 +10,8 @@
 
 * Create bug tickets for new issues found following a specific format to ensure that all details are included and ensuring that there is no existing bug ticket for it already to avoid duplicate tickets
 
+* Do performance testing using large test data to find product limitations and possibilities for future improvements
+
 * Test bug tickets reported by clients to reproduce the bug
 
 * Retest and close any old bug tickets reported regularly
