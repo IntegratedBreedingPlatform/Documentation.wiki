@@ -8,6 +8,7 @@ We have a RapidBoard setup for tracking the progress of current sprint tickets.
 
 * Once the testing is complete and all requirements on the ticket are met as expected, the ticket is moved from "In QA" to "Resolved".
 
+The idea is to let the testing seamlessly blend into a parallel development/testing phase where continuous code check-in, build and testing is done.
 
 ### QA Checklist for testing new feature tickets
 * Test to confirm if all requirements on the ticket have been met
