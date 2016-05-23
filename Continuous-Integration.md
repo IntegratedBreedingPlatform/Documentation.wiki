@@ -6,7 +6,9 @@ Groovy scripts are stashed for safekeeping in GitHub
 
 Our major usage of Jenkins is for :
 
-* Continuous Integration - build and test on every push to the master branch
+* Continuous Integration - build and test on **every push to the master branch**
+
+* Continuous Integration - NIGHTLY build
 
 * Branch Build and Test - for safety purposes during Code Review
 
