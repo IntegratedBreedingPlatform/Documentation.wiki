@@ -8,5 +8,5 @@ Client testing is expected to yield bug reports and change requests. The steps f
 
 * If the bug could not be reproduced on the UAT Environment where it was reported, request for additional details from the reporter of the bug. 
 
-* If the bug could not be reproduced on the UAT Environment when we have all the required details, we need to investigate further and verify if the reported bug can only be reproduced on a specific version of the browser, or the reported bug is intermittent. We need to collect error logs when the bug is replicated so it can be investigated by the development team.
+* If the bug could not be reproduced on the UAT Environment when we have all the required details, we need to investigate further and verify if the reported bug can only be reproduced on a specific version of the browser, or the reported bug is intermittent. We need to collect error logs when the bug is replicated so it can be investigated by the development team later.
 
