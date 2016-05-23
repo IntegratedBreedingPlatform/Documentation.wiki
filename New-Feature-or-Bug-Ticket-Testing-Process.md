@@ -9,7 +9,7 @@ We have a RapidBoard setup for tracking the progress of current sprint tickets.
 * Once the testing is complete and all requirements on the ticket are met as expected, the ticket is moved from "In QA" to "Resolved".
 
 
-### QA Checklist for testing new feature ticket
+### QA Checklist for testing new feature tickets
 * Test to confirm if all requirements on the ticket have been met
 * Check for any Field Level or User Interface Validations that should be in place
 * Test all possible scenarios for confirmation/success message
@@ -19,7 +19,7 @@ We have a RapidBoard setup for tracking the progress of current sprint tickets.
 * Test the module using that feature to check for any regression
 
 
-### QA Checklist for testing a bug ticket
+### QA Checklist for testing bug tickets
 * Add test scenarios covered on the ticket
 * Verify if all the issues specified on the ticket are met
 * If testing a UI related fix then test it in all browsers
