@@ -18,6 +18,7 @@ We have a RapidBoard setup for tracking the progress of current sprint tickets.
 * If a UI related feature, then test the ticket in all browsers
 * Test the module using that feature to check for any regression
 
+
 ### QA Checklist for testing a bug ticket
 * Add test scenarios covered on the ticket
 * Verify if all the issues specified on the ticket are met
