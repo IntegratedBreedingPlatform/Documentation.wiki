@@ -2,11 +2,11 @@
 * Branch test every task before the code is reviewed and merged into master branch
 * Biweekly Smoke Test the complete product using the smoke test Test Plan maintained on the TestLink Tool
 * Test every story/bug ticket merged into master code
-* Regression Test each module of the product by executing test cases from Test Plans maintained for all the modules on TestLink.
+* Regression Test each module of the product by executing test cases from Test Plans maintained for all the modules on TestLink
 * Create bug tickets for new issues found following a specific format to ensure that all details are included and ensuring that there is no existing bug ticket for it already to avoid duplicate tickets
 * Test bug tickets reported by clients to reproduce the bug
-* Retest and close any old bug tickets reported
-* Create improvement tickets for adding/improving validation messages or UI design in the product.
+* Retest and close any old bug tickets reported regularly
+* Create improvement tickets for adding/improving validation messages or UI design in the product
 * Add/update test data for various functionalities of the product
 * Add test cases for new features added in a Sprint cycle to the TestLink Tool
 * Review and update any existing test cases if needed
