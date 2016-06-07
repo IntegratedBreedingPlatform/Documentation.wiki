@@ -69,6 +69,11 @@ The Technical Stack, and the corresponding features that are expressed in these 
 * [Bootstrap](http://getbootstrap.com/)
 * [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
 
+# Architecture
+According to Martin Fowler “Software architecture is a shared understanding of the system design. This understanding includes how the system is divided into components and how the components interact through interfaces. These components are usually composed of smaller components, but the architecture only includes the components and interfaces that are understood by all the developers.”
+
+# Current State
+
 ## Component Architecture
 
 The module level architecture of the BMS is displayed below. The depiction of Middleware in this diagram is a single module. The truth is that middleware is packaged inside each war file deployed as a duplicated library jar. In the near future we would like to extract middle ware behind an API and deploy into the Web Server only once.
@@ -115,3 +120,10 @@ And following other libraries which are dependencies of the above tools:
 * [Graphviz](http://www.graphviz.org/)
 * [R](http://www.r-project.org/)
 * [Flapjack](http://ics.hutton.ac.uk/flapjack/)
+
+## Key Entities
+## Key Workflows
+
+## Open/Create Trial
+
+## Germplasm Search
