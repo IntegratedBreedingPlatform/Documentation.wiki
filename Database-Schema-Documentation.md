@@ -8,7 +8,7 @@ Both schemas are designed to store semi-structured data.
 
 ### Semi-structured Data ###
 
-Sometimes we would prefer to store data where each 'row' or itm in a table has different number of fields.
+Sometimes we would prefer to store data where each 'row' or item in a table has different number of fields.
 
 Sometimes we are trying to avoid empty fields and sometimes we are trying to allow for fields (columns) we haven't anticipated.
 
