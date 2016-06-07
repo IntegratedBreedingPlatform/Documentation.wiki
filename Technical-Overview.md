@@ -38,7 +38,7 @@ The Technical Stack, and the corresponding features that are expressed in these 
 ![Tech Stack by War - functionality correlated](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/wars_tech_func.png)
 
 
-## Primary Platform
+### Primary Platform
 * Spring Framework [https://spring.io/](https://spring.io/) : The Spring Framework is a comprehensive framework that supplies enterprise server features around a backbone of dependency injection. The extra features Spring offers are numerous - we use a subset and will likely adopt more
   * Dependency Injection
   * Security
@@ -48,7 +48,7 @@ The Technical Stack, and the corresponding features that are expressed in these 
   * Distributed Transaction Management - [Atomikos](https://www.atomikos.com/Main/WebHome)
 * Hibernate [http://hibernate.org/](http://hibernate.org/) : Hibernate is a long standing Object-Relational Mapping technology modelled on the Container Managed Beans on EJB 2.0, but lighter, more flexible and more powerful. Hibernate readily couples with the Spring Framework to provide data access management at an enterprise level.
 
-## UI
+### UI
 * Vaadin 6 [https://vaadin.com/home](https://vaadin.com/home)
  * Vaadin is a GWT derivative. Vaadin takes Java swing style Java and interprets it to JS HTML. The generated HTML is heavily nested and the layout managers can produce generated HTML that is difficult to read and control from the Java alone.
 * Javascript/JQuery [https://jquery.com/](https://jquery.com/)
@@ -58,9 +58,11 @@ The Technical Stack, and the corresponding features that are expressed in these 
 * AngularJS [https://angularjs.org/](https://angularjs.org/)
  * AngularJS is a popular MVC framework for Javascript
 
-//TODO add summaries for..
+### Database
 
-* [MySQL](http://www.mysql.com/)
+BMS uses MySQL as its data store. BMS uses InnoDB as its MySQL storage engine. InnoDB is used to provides the standard ACID-compliant transaction features, along with declarative referential integrity.
+
+### Other Technologies Used
 * [Liquibase](http://www.liquibase.org/index.html)
 * [Tomcat](http://tomcat.apache.org/)
 * [Maven](https://maven.apache.org/)
@@ -72,9 +74,11 @@ The Technical Stack, and the corresponding features that are expressed in these 
 # Architecture
 According to Martin Fowler “Software architecture is a shared understanding of the system design. This understanding includes how the system is divided into components and how the components interact through interfaces. These components are usually composed of smaller components, but the architecture only includes the components and interfaces that are understood by all the developers.”
 
-# Current State
+## Current State
 
-## Component Architecture
+### Current Architecture Overview
+![Current Architecture Overview] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_currentstate_tiers.png)
+### Component Architecture
 
 The module level architecture of the BMS is displayed below. The depiction of Middleware in this diagram is a single module. The truth is that middleware is packaged inside each war file deployed as a duplicated library jar. In the near future we would like to extract middle ware behind an API and deploy into the Web Server only once.
 
@@ -121,9 +125,12 @@ And following other libraries which are dependencies of the above tools:
 * [R](http://www.r-project.org/)
 * [Flapjack](http://ics.hutton.ac.uk/flapjack/)
 
-## Key Entities
-## Key Workflows
+### Key Entities
+### Key Workflows
 
-## Open/Create Trial
+### Open/Create Trial
 
-## Germplasm Search
+### Germplasm Search
+
+## Reference State
+![Reference Architecture Overview] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_referencestate_tiers.png)
