@@ -1,4 +1,4 @@
-### INTRODUCTION
+### Introduction
 
 The ICIS GMS database stores and manages information on genesis, genealogy, nomenclature and chronology of germplasm for a particular crop. It operates on the principle of unique identification of germplasm through system assigned Germplasm IDs (GIDs).
 
