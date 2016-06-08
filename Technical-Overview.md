@@ -151,6 +151,15 @@ And following other libraries which are dependencies of the above tools:
 ### Germplasm Search
 
 # Reference State
+
+Business and technology are constantly changing. Architecture must accommodate change have the ability to respond to a constantly changing business and technological environment. There are a couple of patterns that we can use to help accommodate change. This include:
+* Reduce intercomponent dependencies
+* Leverage industry standards technologies (Hibernate, Spring, Tomcat) and protocols (REST and SOAP)
+* Use domain specific architecture - Generic architectures are difficult to change. They are too broad and take into account scenarios that are not used. We must limit the scope of our architecture by taking into account the domain and industry trends.
+
+With the above in mind, our current high-level reference architecture is depicted below. 
+
+ 
 ![Reference Architecture Overview] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_referencestate_tiers.png)
 
 # Database Schema
