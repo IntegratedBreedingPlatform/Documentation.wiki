@@ -157,7 +157,7 @@ With the above in mind, our current **high-level** reference architecture is dep
  
 ![Reference Architecture Overview] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_referencestate_tiers.png)
 
-The architecture above architecture is designed to accommodate three main tasks during a breeding cycle. These includes:
+The architecture above is designed to accommodate three main tasks during a breeding cycle. These includes:
 
 * **Data Collection and Curation** - The main goal of this subsystem is to ensure easy data collection and curation. 
 * **Breeding Cycle Management** - The main goal of this subsystem is to ensure easy setup and management of various workflows during a breeding cycle
