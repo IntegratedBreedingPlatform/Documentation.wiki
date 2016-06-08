@@ -1,6 +1,12 @@
 ### Introduction
 
-DMS intro...
+Study module (also known as DMS - Data Management System) of BMS is based on Chado natural diversity module. Here we will focus on key table structures and how they are used in BMS.
+
+It is highly recommended that following conceptual and background information documents be read first:
+
+* [Chado natural diversity module wiki](http://gmod.org/wiki/Chado_Natural_Diversity_Module).
+* Word document [Phenotyping Data Management System for IBDB-20150430.docx](https://github.com/IntegratedBreedingPlatform/Documentation/raw/master/db_docs/Phenotyping%20Data%20Management%20System%20for%20IBDB-20150430.docx) for the conceptual understanding of the phenotyping related design concepts.
+
 
 ### project Table
 
