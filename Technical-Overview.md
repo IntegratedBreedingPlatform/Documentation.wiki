@@ -77,8 +77,24 @@ BMS uses MySQL as its data store. BMS uses InnoDB as its MySQL storage engine. I
 According to Martin Fowler “Software architecture is a shared understanding of the system design. This understanding includes how the system is divided into components and how the components interact through interfaces. These components are usually composed of smaller components, but the architecture only includes the components and interfaces that are understood by all the developers.”
 
 ## Current Architecture Overview
+
+The BMS uses a [multi layered](https://en.wikipedia.org/wiki/Multilayered_architecture) architecture. Layered architecture is a common architecture pattern that is widely used in Java EE applications. Layered architecture organises components into horizontal layer each performing a specific role. Typically a layered architecture has five layers: 
+
+* **Presentation Layer** - This layer is responsible for all user interface and browser communication logic.
+* **Business layer** - This layer is responsible for executing business rules associated with the request. The business layer is 
+* **Service Layers** - This layer consists of common services used by the business layer. This layer is optional and is often combined into the business layer depending on the applications complixity.
+* **Persistence layer** - This layer is responsible for storing application state. Application state is usually stored in a database.
+* **Database layer** - The data store chosen for the application.  
+
+The current BMS architecture is depicted below. 
+
 ![Current Architecture Overview] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_currentstate_tiers.png)
 
+Note in a number of our legacy application especially those using Vaadin the presentation and business layer have been combined into a single component. This is far from ideal and makes automated testing difficult. 
+
+The architecture used in the Ontology Manager is our desired architecture throughout the system. The Ontology Manager uses AngularJS in the presentation layer. AngularJS enables modularisation of UI components. The BMSAPI component contains both our business and service layer. The BMSAPI interacts with middleware which is our persistence layer which further interacts with MySQL i.e. our database layer.
+
+ 
 ## Component Architecture
 
 The module level architecture of the BMS is displayed below. The depiction of Middleware in this diagram is a single module. The truth is that middleware is packaged inside each war file deployed as a duplicated library jar. In the near future we would like to extract middle ware behind an API and deploy into the Web Server only once.
