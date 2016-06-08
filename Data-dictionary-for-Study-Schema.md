@@ -56,7 +56,7 @@ Stores "snapshot" of the Germplasm list entries that are used in the study. Simi
 |seed_source|Seed source|Text|255|
 |designation|Designation/name of the Germplasm|Text|255|
 |group_name|Cross name of the germplasm|Text|255|
-|duplicate_notes|Notes about duplications. Probably used in cross lists. Confirm.|Text|200|
+|duplicate_notes|Notes about duplications in reciprocal cross lists? TODO Confirm.|Text|200|
 
 ### project_relationship Table
 
@@ -133,19 +133,21 @@ This is where measurements, trait observations are stored for each observation u
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|phenotype_outlier_id|||
-|phenotype_id|||
-|value|||
-|date_modified|||
+|phenotype_outlier_id|Primary key. DB record id.|Integer|4|
+|phenotype_id|Foreign key to the phenotype table|Integer|4|
+|value|Value of the outlying data for the phenotype.|Text|45|
+|date_modified|Date last modified.|Integer|4|
 
 ### nd_experiment_stock Table
 
+Join table between *nd_experiment* and *stock* tables.
+
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|nd_experiment_stock_id|||
-|nd_experiment_id|||
-|stock_id|||
-|type_id|||
+|nd_experiment_stock_id|Primary key. DB record id.|Integer|4|
+|nd_experiment_id|Foreign key to the nd_experiment table|Integer|4|
+|stock_id|Foreign key to the stock table|Integer|4|
+|type_id|Foreign key to the cvterm table record representing an ontology term. TODO confirm what this is for.|Integer|4|
 
 ### stock table
 
@@ -153,15 +155,15 @@ Stores information about the Germplasm material used in the study.
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|stock_id|||
-|dbxref_id|||
-|organism_id|||
-|name|||
-|uniquename|||
-|value|||
-|description|||
-|type_id|||
-|is_obsolete|||
+|stock_id|Primary key. DB record id.|Integer|4|
+|dbxref_id|Probably unused.|Integer|4|
+|organism_id|Probably unused.|Integer|4|
+|name|Designation/name of the Germplasm stock used in study|Text|255|
+|uniquename|GID of the germplasm. TODO Confirm.|Text|255|
+|value|Probably unused.TODO Confirm.|Text|255|
+|description|Probably unused.TODO Confirm.|Text|255|
+|type_id|Foreign key to the cvterm table. TODO confirm usage.|Integer|4|
+|is_obsolete|Probably unused. TODO Confirm.|Tiny Int|1|
 
 ### nd_geolocation Table
 
