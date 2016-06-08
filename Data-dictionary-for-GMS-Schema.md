@@ -9,7 +9,7 @@ In this page we will focus on describing the table structure and related key con
 
 ### GERMPLASM TABLE (GERMPLSM)
 
-Main details of germplasm genesis, origin and preferred name
+Main details of germplasm its parents, genesis methods and other metadata.
 
 | Columns Short Name (Name) | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
