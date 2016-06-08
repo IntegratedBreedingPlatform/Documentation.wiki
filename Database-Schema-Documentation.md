@@ -27,13 +27,6 @@ The challenges we face in the BMS schema are :
 * props tables may use many inter-related rows to represent a single column
 * our Ontology contains an 'aggregate' of concepts. CHADO has never catered for this.
 
-## Data Dictionary and Related Documents
-
-* [Data dictionary for GMS Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
-
-
-//TODO remove the line below once we have all data dictionary pages inline.
-Database documents of many kinds - including most importantly the docs containing data dictionary are published as PDF files in this directory [https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs](https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs)
 
 ## Schema Diagrams
 
@@ -73,3 +66,11 @@ Read along with
 
 ## Genotypic Data Management System (GDMS)
 ![GDMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GenotypingDataManagementSystem.png)
+
+## Data Dictionary and Related Documents
+
+* [Data dictionary for GMS Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
+
+
+//TODO remove the line below once we have all data dictionary pages inline.
+Database documents of many kinds - including most importantly the docs containing data dictionary are published as PDF files in this directory [https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs](https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs)
