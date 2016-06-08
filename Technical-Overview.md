@@ -163,7 +163,7 @@ The architecture above is designed to accommodate three main tasks during a bree
 * **Breeding Cycle Management** - The main goal of this subsystem is to ensure easy setup and management of various workflows during a breeding cycle
 * **Analytics** - This subsystem is responsible for the most important part of the breeding cycle i.e. making informed decisions based current and historical data collected.
 
-Note a layered architectural pattern will no be enough to support our reference architecture and will need to look towards other architectural patterns to help realise our reference architecture.
+Note a layered architectural pattern will no be enough to support our reference architecture and will need to look towards other architectural patterns to help realise our reference architecture. 
 
 # Database Schema
 See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation) page.
