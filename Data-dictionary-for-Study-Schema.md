@@ -41,6 +41,14 @@ Stores name/value pair style properties for each of the dataset in *project* tab
 |value|Value of the property|Text|255|
 |rank|One property is described in this table with multiple rows. Rank is used to group related properties.|Integer|4|
 
+### listdata_project Table
+
+Stores "snapshot" of the Germplasm list entries that are used in the study.
+
+| Column Name | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|||||
+
 ### project_relationship Table
 
 Defines relationships for the three dataset entries in project table.
