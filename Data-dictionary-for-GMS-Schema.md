@@ -117,7 +117,7 @@ Table of germplasm attributes used to store information about germplasm genesis,
 | ATTRIBUTE_USER_ID (AUID) | ID of the user giving the attribute value. UID in USERS table | Number (Integer) | 4 |
 | ATTRIBUTE _VALUE (AVAL) | Contains the attribute value. | Text | 255 |
 | ATTRIBUTE_LOCATION_NO (ALOCN) | Identifier for the location where the attribute value was set. LOCN on the LOCATION table. ALOCN = MISSING if the location is unknown. | Number (Integer) | 4 |
-| ATTRIBUTE_REFERENCE(AREF) | Key to the reference for the attribute data. MISSING if the source is unknown | Number (Long) | 4 |
+| ATTRIBUTE_REFERENCE(AREF) | Key to the reference for the attribute data. MISSING if the source is unknown | Number (Integer) | 4 |
 | ATTRIBUTE_DATE (ADATE) | Date of value assignation. (YYYYMMDD) | Number (Integer) | 4 |
 
 ### USER DEFINED CONSTANTS AND DATA FIELDS
