@@ -166,7 +166,4 @@ The architecture above architecture is designed to accommodate three main tasks 
 Note a layered architectural pattern will no be enough to support our reference architecture and will need to look towards other architectural patterns to help realise our reference architecture.
 
 # Database Schema
-## Overview
-## Semi Structured Data
-## Data Dictionary
-## Schema ERD
+See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation) page.
