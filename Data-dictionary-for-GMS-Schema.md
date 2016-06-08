@@ -2,6 +2,8 @@
 
 The ICIS GMS database stores and manages information on genesis, genealogy, nomenclature and chronology of germplasm for a particular crop. It operates on the principle of unique identification of germplasm through system assigned Germplasm IDs (GIDs). It also manages the ambiguities of synonyms and homonyms through name searching facilities.
 
+In this page we will focus on describing the table structure and related key concepts only. For detailed information about the conceptual background please refer to the [ICIS Wiki GMS Overview](http://cropforge.github.io/iciswiki/articles/t/d/m/TDM_GMS_Overview_5.5_1a1a.html). 
+
 ### GERMPLASM TABLE (GERMPLSM)
 
 Main details of germplasm genesis, origin and preferred name
