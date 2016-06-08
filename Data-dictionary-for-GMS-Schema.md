@@ -46,7 +46,7 @@ Stores all germplasm names, abbreviations and naming details.
 | ------------- | ------------- | ------------- | ------------- |
 | NAME_ID (NID) | Unique identifier for the name | Number (Integer) | 4 |
 | GERMPLASM_ID (GID) | Identifier for the germplasm associated with the name. GID in GERMPLSM table | Number (Integer) | 4 |
-| NAME_TYPE (NTYPE) | Number that identifies the type of name or abbreviation. FLDNO in UDFLDS table | Number (Integer) | 2 |
+| NAME_TYPE (NTYPE) | Number that identifies the type of name or abbreviation. FLDNO in UDFLDS table | Number (Integer) | 4 |
 | NAME_STATUS(NSTAT) | Number indicating the storage type and status of the name: 1 – Preferred name (must be ASCII), 8 - Preferred ID, 2 - Preferred abbreviations (must be ASCII), 3 - Chinese-GBK (GD) DBCS names, 4 - Chinese Big 5, 5 - Japanese 6 – Korean, 10 - UNICODE names which are not preferred, 9 - the name is marked as deleted | Number (Integer) | 4 |
 | NAME_USER_ID (NUID) | ID of the user naming the germplasm. UID in the USERS table | Number (Integer) | 4 |
 | NAME_VALUE (NVAL) | Germplasm name. For ASCII names each character occupies one byte, but for UNICODE names (eg Chinese), each character occupies 2 bytes| Text | 255 |
