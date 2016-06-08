@@ -157,10 +157,16 @@ Business and technology are constantly changing. Architecture must accommodate c
 * Leverage industry standards technologies (Hibernate, Spring, Tomcat) and protocols (REST and SOAP)
 * Use domain specific architecture - Generic architectures are difficult to change. They are too broad and take into account scenarios that are not used. We must limit the scope of our architecture by taking into account the domain and industry trends.
 
-With the above in mind, our current high-level reference architecture is depicted below. 
-
+With the above in mind, our current **high-level** reference architecture is depicted below. Note there are no absolutes in software and undoubtedly this architecture will evolve. 
  
 ![Reference Architecture Overview] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_referencestate_tiers.png)
+
+The architecture above architecture is designed to accommodate three main tasks during a breeding cycle. These includes:
+# **Data Collection and Curation** - The main goal of this subsystem is to ensure easy data collection and curation. 
+# **Breeding Cycle Management** - The main goal of this sub system is to ensure easy setup and management of various workflows during a breeding cycle
+# **Analytics** - This subsystem is responsible for the most important part of the breeding cycle i.e. making informed decisions based current and historical data collected.
+
+Note a layered architectural pattern will no be enough to support our reference architecture and will need to look towards other architectural patterns to help realise our reference architecture.
 
 # Database Schema
 ## Overview
