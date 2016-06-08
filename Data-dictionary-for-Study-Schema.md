@@ -48,21 +48,28 @@ Defines relationships for the three dataset entries in project table.
 
 ### nd_experiment Table
 
+From Chado wiki:
+> This is the core table for the natural diversity module, representing each individual assay that is undertaken (nb this is usually *not* an entire experiment). Each nd_experiment should give rise to a single genotype or phenotype and be described via 1 (or more) protocols. Collections of assays that relate to each other should be linked to the same record in the project table. Experiment.type is a cvterm that will define which records are expected for other tables. Any CV may be used but it was designed with terms such as: [phenotype_assay, genotype_assay, field_collection, cross_experiment] in mind.
+
+Each row in the table represents one observation unit in a study against which many measurements/observations are recorded. Equates to a plot.
+
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|nd_experiment_id|||
-|nd_geolocation_id|||
-|type_id|||
+|nd_experiment_id|Primary key. DB record id.|Integer|4|
+|nd_geolocation_id|Foreign key joining to the nd_geolocation table. One study can have many geo locations e.g. in multi-location international trials.|Integer|4|
+|type_id|Foriegn key to cvterm that describes the type of observation unit e.g. Plot, environment etc.|Integer|4|
 
 ### nd_experimentprop Table
 
+Stores name/value pair style properties for each of experiment units in *nd_experiment* table.
+
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|nd_experimentprop_id|||
-|nd_experiment_id|||
-|type_id|||
-|value|||
-|rank|||
+|nd_experimentprop_id|Primary key. DB record id.|Integer|4|
+|nd_experiment_id|Forieng key to nd_experiment table record for which this record defines a property.|Integer|4|
+|type_id|Foreign key to the cvterm table. Represents the "name" part of the name/value property.|Integer|4|
+|value|Value of the property|Text|255|
+|rank|One property could be described in this table with multiple rows. Rank is used to group related properties.|Integer|4|
 
 ### nd_experiment_project Table
 
