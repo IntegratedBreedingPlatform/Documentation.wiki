@@ -47,7 +47,16 @@ Stores "snapshot" of the Germplasm list entries that are used in the study.
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|||||
+|listdata_project_id||||
+|list_id||||
+|germplasm_id||||
+|check_type||||
+|entry_id||||
+|entry_code||||
+|seed_source||||
+|designation||||
+|group_name||||
+|duplicate_notes||||
 
 ### project_relationship Table
 
