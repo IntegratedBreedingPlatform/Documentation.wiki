@@ -99,31 +99,26 @@ BMS must support multiple crops including custom crops. Currently, there is a da
 
 ## Component Architecture
 
-The module level architecture of the BMS is displayed below. The depiction of Middleware in this diagram is a single module. The truth is that middleware is packaged inside each war file deployed as a duplicated library jar. In the near future we would like to extract middle ware behind an API and deploy into the Web Server only once.
+The module level architecture of the BMS is displayed below. The depiction of Middleware in this diagram is a single module. The truth is that middleware is packaged inside each war file deployed as a duplicated library jar. In the near future we would like to extract middleware behind an API and deploy into the Web Server only once.
 
 ![Modular Overview BMS](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/GCP_Arch_Platform_V4.png)
 
-## Component Applications of BMS
+* [Workbench](https://github.com/IntegratedBreedingPlatform/Workbench) - The main purpose of the workbench component is to enable single sign on to other BMS application. The Workbench also enables rudimentary user management.
 
-* [Workbench](https://github.com/IntegratedBreedingPlatform/Workbench)
- * Breeding Program Planning
-* [Fieldbook](https://github.com/IntegratedBreedingPlatform/Fieldbook)
+* [Fieldbook](https://github.com/IntegratedBreedingPlatform/Fieldbook) - The filedbook is the heart of the BMS and enables management of various workflows during the breeding cycle. This includes: 
  * Creating Nurseries
  * Design Field maps
  * Experimental Design
  * Label Printing
  * Running Trials
-* [Breeding Manager](https://github.com/IntegratedBreedingPlatform/BreedingManager)
+* [Breeding Manager](https://github.com/IntegratedBreedingPlatform/BreedingManager) - The breeding manager enables managements of germplasm and inventory. Major submodules include:
  * Seed Inventory Management
  * Managing Germplasm and Lists
-* [Germplasm Study Browser](https://github.com/IntegratedBreedingPlatform/GermplasmStudyBrowser)
- * Cross Study Queries
-* [WebService](https://github.com/IntegratedBreedingPlatform/WebService)
-* [BMSAPI](https://github.com/IntegratedBreedingPlatform/BMSAPI)
-* [Dataset Importer](https://github.com/IntegratedBreedingPlatform/DatasetImporter)
- * Importing Trial and Nursery data in BMS Fieldbook format
-* [GDMS](https://github.com/IntegratedBreedingPlatform/GDMS)
- * Genotyping 
+* [Germplasm Study Browser](https://github.com/IntegratedBreedingPlatform/GermplasmStudyBrowser) - This submodule provides the ability to cross germplasm and perform cross-study queries. Warning the cross-study queries part of the application is non-performant and needs further optimisation.
+* [BMSAPI](https://github.com/IntegratedBreedingPlatform/BMSAPI) - New effort to build a BRAPI compliant API layer for the BMS. The dream is to have every UI component access the BMS via the BMSAPI layer.
+* [Dataset Importer](https://github.com/IntegratedBreedingPlatform/DatasetImporter) - Tool to help import studies (Trial and Nursery) into the system. 
+* [GDMS](https://github.com/IntegratedBreedingPlatform/GDMS) - Module to help capture genotypic data. 
+* [WebService](https://github.com/IntegratedBreedingPlatform/WebService) - Web service that receives and stores analytic data.
 
 All of the web applications utilise following two libraries for database access and common utility functions:
 * [Middleware](https://github.com/IntegratedBreedingPlatform/Middleware)
@@ -139,7 +134,7 @@ In addition to these core web applications, BMS utilises some third-party deskto
 * [OptiMAS](http://moulon.inra.fr/optimas/index.html)
 * [MBDT](https://www.integratedbreeding.net/179/training/bms-user-manual/marker-assisted-backcross-breeding-tool) - 32-bit only.
 
-And following other libraries which are dependencies of the above tools:
+The following are libraries which are used by the BMS:
 * [Graphviz](http://www.graphviz.org/)
 * [R](http://www.r-project.org/)
 * [Flapjack](http://ics.hutton.ac.uk/flapjack/)
