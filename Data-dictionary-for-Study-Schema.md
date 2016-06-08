@@ -11,7 +11,7 @@ DMS intro...
 |description|||
 |program_uuid|||
 
-Following shows the three (dataset) rows in project table that are inserted when a trial T1 is created in BMS:
+Following example shows the three (dataset) rows in project table that are inserted when a trial (named T1) is created in BMS:
 
 ```
 +------------+----------------+----------------+--------------------------------------+
