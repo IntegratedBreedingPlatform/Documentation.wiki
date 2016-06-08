@@ -24,8 +24,8 @@ The BMS was originally conceptualised as a desktop application essentially for d
 
 ## BMS Enterprise Application
 
-Around 18 months ago there was a major pivot in BMS’s vision. BMS was now envisioned as an enterprise application. The main goal of the BMS was to provide key institution's the same level of technological advancements as leading North American agricultural companies. Potential customers included major CGIAR institutions and GOBI. The move to an enterprise application involved:
-* **Database Consolidation** - Originally the BMS was backed by a set of databases for each crop. This was inspired by the ICIS Workbook i.e. a simple excel workbook for individual breeders. The first step toward a multi-user system was consolidating existing databases to enable the addition of application transaction. 
+Around 18 months ago there was a major pivot in BMS’s vision. BMS was now envisioned as an enterprise application. The main goal of the BMS was to provide key breeding institutions with the same level of technological advancements as leading North American agricultural companies. Potential customers included major CGIAR institutions and GOBII. The move to an enterprise application involved:
+* **Database Consolidation** - Originally the BMS was backed by a set of databases (local and central) per program for each crop. This was inspired by the ICIS Workbook i.e. a simple excel workbook for individual breeders. The first step toward a multi-user system was consolidating existing databases to enable the addition of application transaction. 
 * **Adding application transaction and concurrency controls** 
 * **Adding authentication and Authorisation**
 * **Plethora of new features**
