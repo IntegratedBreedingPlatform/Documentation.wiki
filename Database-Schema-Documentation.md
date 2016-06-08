@@ -29,6 +29,10 @@ The challenges we face in the BMS schema are :
 
 ## Data Dictionary and Related Documents
 
+* [Data dictionary for GMS Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
+
+
+//TODO remove the line below once we have all data dictionary pages inline.
 Database documents of many kinds - including most importantly the docs containing data dictionary are published as PDF files in this directory [https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs](https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs)
 
 ## Schema Diagrams
