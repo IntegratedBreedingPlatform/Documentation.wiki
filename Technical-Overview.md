@@ -94,7 +94,7 @@ Note in a number of our legacy application especially those using Vaadin the pre
 
 The architecture used in the Ontology Manager is our desired architecture throughout the system. The Ontology Manager uses AngularJS in the presentation layer. AngularJS enables modularisation of UI components. The BMSAPI component contains both our business and service layer. The BMSAPI interacts with middleware which is our persistence layer which further interacts with MySQL i.e. our database layer.
 
-BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. This leads to transactional and performance overheads that are not ideal. Ideally, we would have a [multi-tenanted](https://en.wikipedia.org/wiki/Multitenancy) single database supporting multiples crops and multiple clients.
+BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. This leads to transactional and performance overheads that are not ideal. Ideally, we would have a [multi-tenanted](https://en.wikipedia.org/wiki/Multitenancy) single database supporting multiple crops and multiple clients.
 
 ## Component Architecture
 
