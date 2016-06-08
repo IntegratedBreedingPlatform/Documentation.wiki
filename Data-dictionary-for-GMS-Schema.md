@@ -101,7 +101,7 @@ Details of methods of germplasm genesis
 | PREFIX | Prefix for naming rule configuration | Text | 255 |
 | COUNT | Count for naming rule configuration | Text | 255 |
 | SUFFIX | Suffix for naming rule configuration | Text | 255 |
-| PROGRAM_UUID | Unique ID of the program record in workbench_project table of the Workbench database. | Text | 36 |
+| PROGRAM_UUID | Unique ID of the program record in workbench_project table of the Workbench database. If null, the method record is accessible in all programs of this crop. When specific program UUID is set it indicates that program's specific breeding method.  | Text | 36 |
 
 ### GERMPLASM ATTRIBUTES
 Attributes are text variables used to store information about the genesis, genealogy, nomenclature or chronology of germplasm. Attribute types are defined and described on the USER_DEFINED_FIELDS table. Like names, attributes may contain imbedded information in the form of sub-fields or variables within the attribute text. The structure and format of such attributes is defined through the USER_FIELD_FMT of the USER_DEFINED_FIELDS table, as is the format of structured names.
@@ -112,13 +112,13 @@ Table of germplasm attributes used to store information about germplasm genesis,
 | Columns Short Name (Name) | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
 | ATTRIBUTE_ID (AID) | ID of the Attribute (unique) | Number (Long) | 4 |
-| GERMPLASM _ID (GID) | ID of germplasm with which the attribute is associated. GID in GERMPLASM table. | Number (Long) | 4 |
-| ATTRIBUTE_TYPE (ATYPE) | Number that identifies the attribute. FLDNO in UDFLDS table. Use 999 to mark the attribute as deleted. | Number (Integer). | 2 |
-| ATTRIBUTE_USER_ID (AUID) | ID of the user giving the attribute value. UID in USERS table | Number (Integer) | 2 |
+| GERMPLASM _ID (GID) | ID of germplasm with which the attribute is associated. GID in GERMPLASM table. | Number (Integer) | 4 |
+| ATTRIBUTE_TYPE (ATYPE) | Number that identifies the attribute. FLDNO in UDFLDS table. Use 999 to mark the attribute as deleted. | Number (Integer). | 4 |
+| ATTRIBUTE_USER_ID (AUID) | ID of the user giving the attribute value. UID in USERS table | Number (Integer) | 4 |
 | ATTRIBUTE _VALUE (AVAL) | Contains the attribute value. | Text | 255 |
-| ATTRIBUTE_LOCATION_NO (ALOCN) | Identifier for the location where the attribute value was set. LOCN on the LOCATION table. ALOCN = MISSING if the location is unknown. | Number (Long) | 4 |
+| ATTRIBUTE_LOCATION_NO (ALOCN) | Identifier for the location where the attribute value was set. LOCN on the LOCATION table. ALOCN = MISSING if the location is unknown. | Number (Integer) | 4 |
 | ATTRIBUTE_REFERENCE(AREF) | Key to the reference for the attribute data. MISSING if the source is unknown | Number (Long) | 4 |
-| ATTRIBUTE_DATE (ADATE) | Date of value assignation. (YYYYMMDD) | Number (Long) | 4 |
+| ATTRIBUTE_DATE (ADATE) | Date of value assignation. (YYYYMMDD) | Number (Integer) | 4 |
 
 ### USER DEFINED CONSTANTS AND DATA FIELDS
 The ICIS structure allows considerable flexibility in the type and scope of information that can be stored. It does this by storing structural information (metadata) in the USER DEFINED FIELDS TABLE (UDFLDS). Some of this structural information is standard across implementations and is pre-loaded, some is specific to particular crops and is loaded by the central database administrator, and some is specific to local installations and can be loaded or modified by individual users. Types of metadata range from the definition of constants, where only the range or scope of allowable values is defined, to definition of fields where the type, scope and structure are defined. Allowable user or reference types are examples of constants and attribute or location descriptors are fields since they include both description and structure. In some cases both types are possible. For example name types may also have a format describing the structure of information imbedded in a name of a particular type.
@@ -128,14 +128,14 @@ Table of definitions of user defined fields and constants
 
 | Columns Short Name (Name) | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-| USER_FIELD_NO (FLDNO) | Unique identifier for the user defined field. NTYPE in NAMES table, ATYPE in the ATRIBUTS table and MATTR in the METHODS table, DTYPE in the LOCDES table and to the table and field specified in FTABLE and FTYPE for constant definitions | Number (Integer) | 2 |
+| USER_FIELD_NO (FLDNO) | Unique identifier for the user defined field. NTYPE in NAMES table, ATYPE in the ATRIBUTS table and MATTR in the METHODS table, DTYPE in the LOCDES table and to the table and field specified in FTABLE and FTYPE for constant definitions | Integer | 4 |
 | USER_FIELD_TABLE (FTABLE) | Short Name of the ICIS data table to contain the user defined field:NAMES, ATRIBUTS or LOCDES or the table containing the constant link| Text | 24 |
 | USER_FIELD_TYPE (FTYPE) | Type of defined field: NAME, ATTRIBUTE, ABBREVIATION, or DESCRIPTOR or field name for definition of constants | Text | 12 |
 | USER_FIELD_CODE (FCODE) | Short name for the user defined field or a permissible values for a constant | Text | 50 |
 | USER_FIELD_NAME (FNAME) | Long name for the user defined field or descriptive value for a constant | Text | 50 |
-| USER_FIELD_FMT (FFMT) | Definition of sub-fields or variables contained in the user defined field. These variables can have multiple elements, and may contain text, integer or real valued data. (See section 3.6.3). If FFMT is blank then the user-defined field contains a single, unnamed text variable with variable length such as a name. | Text | 255 |
+| USER_FIELD_FMT (FFMT) | Definition of sub-fields or variables contained in the user defined field. These variables can have multiple elements, and may contain text, integer or real valued data. If FFMT is blank then the user-defined field contains a single, unnamed text variable with variable length such as a name. | Text | 255 |
 | USER_FIELD_DESCRIPTION (FDESC) | Full description of the user defined field, which must describe all sub-fields specified in FFMT and may contain a bibliographic reference. | Text | 255 |
-| LOCAL_FIELD_NO(LFLDNO) | Local field number | Integer | 2 |
-| FIELD_USER_ID(FUID) | ID of the user defining the field | Integer | 2 |
+| LOCAL_FIELD_NO(LFLDNO) | Local field number | Integer | 4 |
+| FIELD_USER_ID(FUID) | ID of the user defining the field | Integer | 4 |
 | FIELD_DATE(FDATE) | Date of field definition | Integer | 4 |
 | SCALE_ID(SCALEID) | Identification number of its scale. The valid values can be stored in the SCALEDIS or SCALECON table | Integer | 4 |
