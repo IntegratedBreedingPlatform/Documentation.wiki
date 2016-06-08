@@ -43,20 +43,20 @@ Stores name/value pair style properties for each of the dataset in *project* tab
 
 ### listdata_project Table
 
-Stores "snapshot" of the Germplasm list entries that are used in the study.
+Stores "snapshot" of the Germplasm list entries that are used in the study. Similar to *listdata* table of the List Management module. This is a copy made to preserve the list entries which were part of the germplasm list when it was selected in Nursery/Trial. This is to ensure that when original Germplasm list is modified in anyway through list manager, the list entries used in Nursery/Trial are not affected.
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|listdata_project_id||||
-|list_id||||
-|germplasm_id||||
-|check_type||||
-|entry_id||||
-|entry_code||||
-|seed_source||||
-|designation||||
-|group_name||||
-|duplicate_notes||||
+|listdata_project_id|Primary key. DB record id.|Integer|4|
+|list_id|Foreign key to the listnms record with metadata about the list.|Integer|4|
+|germplasm_id|Foreign key to the germplsm table, the GID of the list entry.|Integer|4|
+|check_type|Foreign key to the cvterm record describing the type of entry (test entry/check entry).|Integer|4|
+|entry_id|Entry id. Unique number within a list.|Integer|4|
+|entry_code|Entry code. Textual id of the list entry.|Text|47|
+|seed_source|Seed source|Text|255|
+|designation|Designation/name of the Germplasm|Text|255|
+|group_name|Cross name of the germplasm|Text|255|
+|duplicate_notes|Notes about duplications. Probably used in cross lists. Confirm.|Text|200|
 
 ### project_relationship Table
 
