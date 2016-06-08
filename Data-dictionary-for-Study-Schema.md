@@ -169,19 +169,21 @@ Stores information about the Germplasm material used in the study.
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|nd_geolocation_id|||
-|description|||
-|latitude|||
-|longitude|||
-|geodetic_datum|||
-|altitude|||
+|nd_geolocation_id|Primary key. DB record id.|Integer|4|
+|description|Description of the geographic location|Text|255|
+|latitude|Latitude.|Float|4|
+|longitude|Longitude.|Float|4|
+|geodetic_datum|Geodetic datum.|Text|32|
+|altitude|Altitude.|Float|4|
 
 ### nd_geolocation_prop Table
 
+Name/Value pair style propertied associated with a study location/instance.
+
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|nd_geolocationprop_id|||
-|nd_geolocation_id|||
-|type_id|||
-|value|||
-|rank|||
+|nd_geolocationprop_id|Primary key. DB record id.|Integer|4|
+|nd_geolocation_id|Foreign key to the nd_geolocation table. |Integer|4|
+|type_id|Foreign key to the cvterm table, representing the "name" part of the property|Integer|4|
+|value|Value of the geolocation property|Text|255|
+|rank|Groups related geo location properties|Integer|4|
