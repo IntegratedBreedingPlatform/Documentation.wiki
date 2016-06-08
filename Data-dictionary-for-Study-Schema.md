@@ -11,6 +11,18 @@ DMS intro...
 |description|||
 |program_uuid|||
 
+Following shows the three (dataset) rows in project table that are inserted when a trial T1 is created in BMS:
+
+```
++------------+----------------+----------------+--------------------------------------+
+| project_id | name           | description    | program_uuid                         |
++------------+----------------+----------------+--------------------------------------+
+|      25007 | T1             | T1             | 36ad2439-9e16-47ae-bf72-355be4c1a764 |
+|      25008 | T1-ENVIRONMENT | T1-ENVIRONMENT | 36ad2439-9e16-47ae-bf72-355be4c1a764 |
+|      25009 | T1-PLOTDATA    | T1-PLOTDATA    | 36ad2439-9e16-47ae-bf72-355be4c1a764 |
++------------+----------------+----------------+--------------------------------------+
+```
+
 ### projectprop Table
 
 | Column Name | Description | Type | Size (bytes) |
