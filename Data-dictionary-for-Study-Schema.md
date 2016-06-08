@@ -56,7 +56,7 @@ Stores "snapshot" of the Germplasm list entries that are used in the study. Simi
 |seed_source|Seed source|Text|255|
 |designation|Designation/name of the Germplasm|Text|255|
 |group_name|Cross name of the germplasm|Text|255|
-|duplicate_notes|Notes about duplications in reciprocal cross lists? TODO Confirm.|Text|200|
+|duplicate_notes|Used to list all the duplicates and reciprocals (plot or pedigree level). It is populated when you create crosses. This is useful in determining which of the stocks can be bulked together.|Text|200|
 
 ### project_relationship Table
 
