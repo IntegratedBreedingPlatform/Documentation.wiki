@@ -1,6 +1,6 @@
 # Introduction
 
-Breeding Management System (BMS) is a suite of web applications and desktop tools that help breeders manage the breeding process. It consists of tools that help in following key areas of the breeding process:
+Breeding Management System (BMS) is a suite of web applications and desktop tools that help breeders manage the breeding process. It consists of tools that help in key areas of the breeding process:
 
 * Breeding Program Planning
 * Creating Nurseries
@@ -20,11 +20,11 @@ There are a couple of key things to keep in mind when looking at the current BMS
 
 ## BMS Desktop Application
 
-The BMS was originally conceptualised as a desktop application essentially for developing nations i.e. Sub-Saharan Africa and south and south-east Asia. The primary purpose BMS was to provide a set of interconnected tools to help **individual breeders** manage their day to day activity.
+The BMS was originally conceptualised as a desktop application essentially for developing nations i.e. Sub-Saharan Africa, south and south-east Asia. The primary purpose BMS was to provide a set of interconnected tools to help **individual breeders** manage their day to day activity.
 
 ## BMS Enterprise Application
 
-Around 18 months ago there was a major pivot in BMS’s vision. BMS was now envisioned as an enterprise application. The main goal of the BMS was to provide key institutions the same level of technological advancements as leading North American agricultural companies. Potential customers included major CGIAR institutions and GOBI. The move to an enterprise application involved:
+Around 18 months ago there was a major pivot in BMS’s vision. BMS was now envisioned as an enterprise application. The main goal of the BMS was to provide key institution's the same level of technological advancements as leading North American agricultural companies. Potential customers included major CGIAR institutions and GOBI. The move to an enterprise application involved:
 * **Database Consolidation** - Originally the BMS was backed by a set of databases for each crop. This was inspired by the ICIS Workbook i.e. a simple excel workbook for individual breeders. The first step toward a multi-user system was consolidating existing databases to enable the addition of application transaction. 
 * **Adding application transaction and concurrency controls** 
 * **Adding authentication and Authorisation**
