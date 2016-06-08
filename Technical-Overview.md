@@ -146,6 +146,9 @@ The following are libraries which are used by the BMS:
 
 ### Germplasm Search
 
+# Database Schema
+See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation) page.
+
 # Reference State
 
 Business and technology are constantly changing. Architecture must accommodate change have the ability to respond to a constantly changing business and technological environment. There are a couple of patterns that we can use to help accommodate change. This include:
@@ -164,6 +167,3 @@ The architecture above is designed to accommodate three main tasks during a bree
 * **Analytics** - This subsystem is responsible for the most important part of the breeding cycle i.e. making informed decisions based current and historical data collected.
 
 Note a layered architectural pattern will no be enough to support our reference architecture and will need to look towards other architectural patterns to help realise our reference architecture. 
-
-# Database Schema
-See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation) page.
