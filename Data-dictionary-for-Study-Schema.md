@@ -79,21 +79,27 @@ Stores name/value pair style properties for each of experiment units in *nd_expe
 
 ### nd_experiment_project Table
 
+Join table for *nd_experiment* and *project* tables.
+
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|nd_experiment_project_id|||
-|project_id|||
-|nd_experiment_id|||
+|nd_experiment_project_id|Primary key. DB record id.|Integer|4|
+|project_id|Foreign key to the project table|Integer|4|
+|nd_experiment_id|Foreign key to the nd_experiment table|Integer|4|
 
 ### nd_experiment_phenotype Table
 
+Join table for *nd_experiment* and *phenotype* tables.
+
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|nd_experiment_phenotype_id|||
-|nd_experiment_id|||
-|phenotype_id|||
+|nd_experiment_phenotype_id|Primary key. DB record id.|Integer|4|
+|nd_experiment_id|Foreign key to the nd_experiment table|Integer|4|
+|phenotype_id|Foreign key to the phenotype table|Integer|4|
 
 ### phenotype Table
+
+This is where measurements, trait observations are stored for each observation unit in study.
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
@@ -125,6 +131,8 @@ Stores name/value pair style properties for each of experiment units in *nd_expe
 |type_id|||
 
 ### stock table
+
+Stores information about the Germplasm material used in the study.
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
