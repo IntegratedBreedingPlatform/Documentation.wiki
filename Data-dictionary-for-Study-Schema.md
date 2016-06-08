@@ -111,14 +111,14 @@ This is where measurements, trait observations are stored for each observation u
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
-|phenotype_id|||
-|uniquename|||
-|name|||
-|observable_id|||
-|attr_id|||
-|value|||
-|cvalue_id|||
-|assay_id|||
+|phenotype_id|Primary key. DB record id.|Integer|4|
+|uniquename|Probably not used.|Text|255|
+|name|Always same as observable_id in but text form. TODO insert explanation from Graham's email here. |Text|255|
+|observable_id|Foreign key to cvterm table which represents the variable (trait) being measured.|Integer|4|
+|attr_id|Probably not used|Integer|4|
+|value|Value of the trait or characteristic observed.|Text|255|
+|cvalue_id|Probably not used.|Integer|4|
+|assay_id|Probably not used|Integer|4|
 
 ### phenotype_outlier Table
 
