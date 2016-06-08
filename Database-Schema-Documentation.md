@@ -70,6 +70,7 @@ Read along with
 ## Data Dictionary and Related Documents
 
 * [Data dictionary for GMS Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
+* [Data dictionary for Study Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Study-Schema)
 
 
 //TODO remove the line below once we have all data dictionary pages inline.
