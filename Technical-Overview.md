@@ -30,6 +30,7 @@ Around 18 months ago there was a major pivot in BMS’s vision. BMS was now envi
 * **Adding authentication and Authorisation**
 * **Plethora of new features**
 * **Performance improvements where required** - Since the BMS was originally coded for individual breeders moving to a multi-user system through up a number of performance bottlenecks that need to be analysed and repaired. 
+* **BMSAPI**
 
 # Tech Stack
 
