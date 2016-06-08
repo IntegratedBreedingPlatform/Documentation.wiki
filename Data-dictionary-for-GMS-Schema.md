@@ -24,7 +24,9 @@ Main details of germplasm genesis, origin and preferred name
 | GERMPLASM_REPLACE (GRPLCE) | Records deletion or replacement for the current GERMPLASM record. 0 for unchanged, own GID for deleted, and replacement GID for replaced | Number (Integer) | 4 |
 
 ### OTHER_PROGENITORS TABLE (PROGNTRS)
+
 Stores IDs of progenitors for generative methods that require more than two parents
+
 | Columns Short Name (Name) | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
 | GERMPLASM_ID (GID) | Identifier for the germplasm. GID in the GERMPLSM table | Number (Long) | 4 |
