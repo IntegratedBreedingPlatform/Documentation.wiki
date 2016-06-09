@@ -42,7 +42,7 @@ As example lets say we have a cvterm  for the variable plant height:
 |     18020 | Plant_height | Plant height - soil to tip at maturity  (cm) |
 +-----------+--------------+----------------------------------------------+
 ```
-The relationships this term has to other terms are querried by running the following query shows all the relationships:
+The relationships this term has to other terms are obtained by running the following query:
 
 ```
 select cvtr.cvterm_relationship_id, cvtr.subject_id, cvtr.type_id as relationship_type_id,  cvt_type.name as relationship_type_name, cvtr.object_id, cvt_object.name as object_name 
@@ -72,4 +72,26 @@ which reads: The variable **Plant_height** measures a **property** called "Plant
 
 ### cvtermprop Table
 
+Generic name value pair style properties of a cvterm.
+
+| Column Name | Description | Type | Size (bytes) |
+| ----------- | ----------- | ------- | ----------- |
+|cvtermprop_id | Primary key. DB record id.| Integer|4 |
+|cvterm_id | Foreign key to the cvterm to which this property belongs.| Integer|4 |
+|type_id | Foreign key to the cvterm that defines the "Name" of the property.| Integer|4 |
+|value | Value of the property.| Text|200 |
+|rank | Used to order properties of a single cv term.| Integer|4 |
+
+
 ### cvtermsynonym Table
+Synonyms of the cvterms.
+
+| Column Name | Description | Type | Size (bytes) |
+| ----------- | ----------- | ------- | ----------- |
+|cvtermsynonym_id | Primary key. DB record id.| Integer|4 |
+|cvterm_id | Foreign key to the cvterm whose synonym this is.| Integer|4 |
+|synonym | The synonym.| Text|200 |
+|type_id | Foreign key to the cvterm that defines the type of synonym.| Integer|4 |
+
+
+
