@@ -54,7 +54,7 @@ A list consists of germplasm entries, which are stored in the table, (LISTDATA).
 
 Name/value pair style properties associated with each list data row.
 
-| Columns - Long Name (Name) | Description | Type | Length (bytes) |
+| Columns Name | Description | Type | Length (bytes) |
 | --- | --- | --- | ---|
 | listdataprop_id|Primary key. DB Record id. | Integer| 4|
 | listdata_id| Foreign key to the listdata table.| Integer| 4|
