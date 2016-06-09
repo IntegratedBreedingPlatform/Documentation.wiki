@@ -16,12 +16,20 @@ When a newly generated list is saved, the GMS assigns a unique identification nu
 | LIST_DESCRIPTION (LISTDESC) | Title or description of the list | Text | 255 |
 | LIST_HIERARCHY (LHIERARCHY) | ID of the parent list folder | Long | 4 |
 | LIST_STATUS (LSTATUS) | Status of list or folder: 0=Folder, 1=Open List, 1x = hidden, 1xx = locked, 1xxx= final, 9= Deleted | Long | 4 |
+|SDATE| | Integer|4|
+|EDATE| | Integer|4|
+|LISTLOCN| | Integer|4|
+|LISTREF| | Integer|4|
+|PROJECTID| | Integer|4|
+|PROGRAM_UUID| | Integer|4|
+|NOTES|Notes!|Text|Variable|
 
 There are six fields in the LISTNMS table for which the user must enter values: list_name, list_date, list_type, list_description, list_hierarchy and list_status. The list_type (LISTTYPE) field describes the purpose of a list. Users can define List_types by setting constants in the UDFLDS table (3.6.2). The list_description (LISTDESC) contains a title or short description of the contents and purpose of a list. The fields list_id (LISTID) and list_user_id (LISTUID) are generated or maintained by the ICIS system. The List_status field contains integer codes which can have four digits WXYZ where:
-  Z - flag for either a folder(0) or a list(1)
-  Y - flag for hide(1) or unhide(0)
-  X - flag for Lock(1) or unlock(0)
-  W - flag for Final(1) or not Final(0)
+* Z - flag for either a folder(0) or a list(1)
+* Y - flag for hide(1) or unhide(0)
+* X - flag for Lock(1) or unlock(0)
+* W - flag for Final(1) or not Final(0)
+
 Thus, a row in LISTNMS can represent either a list or a folder. A Folder, can contain another folder(subfolder) or a List, but no ListData Entries. A List can only contain ListData entries.
 Locking/unlocking and finalizing a list are done recursively to its subfolders and lists. For example if folder PARENT has subfolders SUBF1, SUBF2, and list LST1, and hidden list LST2 and if PARENT is locked (liststatus = 100) then SUBF1, SUBF2 will also have liststatus = 100, LST1 will have liststatus = 101 and LST2 will have liststatus = 111
 
@@ -45,6 +53,8 @@ A list consists of germplasm entries, which are stored in the table, (LISTDATA).
 
 | Columns - Long Name (Name) | Description | Type | Length (bytes) |
 | --- | --- | --- | ---|
-
-
+| listdataprop_id| | Integer| 4|
+| listdata_id| | Integer| 4|
+| column_name| |Text |50 |
+| value| | Text|255 |
 
