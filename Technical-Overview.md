@@ -89,9 +89,7 @@ The BMS uses a [multi layered](https://en.wikipedia.org/wiki/Multilayered_archit
 
 The current BMS architecture is depicted below. 
 
-![Direct Link](http://www.gliffy.com/go/publish/10693383)
-
-![Current Architecture Overview] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_currentstate_tiers.png)
+![Current Architecture Overview] (http://www.gliffy.com/go/publish/image/10693383/M.png)
 
 Note in a number of our legacy application especially those using Vaadin the presentation and business layer have been combined into a single component. This is far from ideal and makes automated testing difficult. 
 
