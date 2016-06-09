@@ -69,11 +69,9 @@ Read along with
 
 ## Data Dictionary and Related Documents
 
-* [Data dictionary for GMS Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
-* [Data dictionary for Study Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Study-Schema)
-* [Data dictionary for Ontology Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Ontology-Schema)
+* [Data dictionary for Ontology Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Ontology-Schema)
+* [Data dictionary for Germplasm Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
+* [Data dictionary for Study Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Study-Schema)
+* [Data dictionary for Inventory Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Inventory-Schema)
 
-
-
-//TODO remove the line below once we have all data dictionary pages inline.
-Database documents of many kinds - including most importantly the docs containing data dictionary are published as PDF files in this directory [https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs](https://github.com/IntegratedBreedingPlatform/Documentation/tree/master/db_docs)
+//TODO Add data dictionary pages for GDMS and other misc tables.
