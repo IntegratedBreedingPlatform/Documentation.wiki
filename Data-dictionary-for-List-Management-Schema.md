@@ -9,7 +9,7 @@ When a newly generated list is saved, the GMS assigns a unique identification nu
 | Columns - Long Name (Name) | Description | Type | Length (bytes) |
 | --- | --- | --- | ---|
 | LIST_ID (LISTID) | The unique ID for each list generated | Integer | 4 |
-| LIST_NAME (LISTNAME) | Corresponding name of list | Text | 47 |
+| LIST_NAME (LISTNAME) | Corresponding name of list | Text | 50 |
 | LIST_DATE (LISTDATE) | Date list was created | Integer | 4 |
 | LIST_TYPE (LISTTYPE) | Type of list; links to LISTYPE and FCODE in the UDFLDS table | Text | 10 |
 | LIST_USER_ID (LISTUID) | ID of user owning the list | Integer | 2 |
@@ -21,7 +21,7 @@ When a newly generated list is saved, the GMS assigns a unique identification nu
 |LISTLOCN| | Integer|4|
 |LISTREF| | Integer|4|
 |PROJECTID| | Integer|4|
-|PROGRAM_UUID| | Integer|4|
+|PROGRAM_UUID| | Text|36|
 |NOTES|Notes!|Text|Variable|
 
 There are six fields in the LISTNMS table for which the user must enter values: list_name, list_date, list_type, list_description, list_hierarchy and list_status. The list_type (LISTTYPE) field describes the purpose of a list. Users can define List_types by setting constants in the UDFLDS table (3.6.2). The list_description (LISTDESC) contains a title or short description of the contents and purpose of a list. The fields list_id (LISTID) and list_user_id (LISTUID) are generated or maintained by the ICIS system. The List_status field contains integer codes which can have four digits WXYZ where:
@@ -39,22 +39,24 @@ A list consists of germplasm entries, which are stored in the table, (LISTDATA).
 
 | Columns - Long Name (Name) | Description | Type | Length (bytes) |
 | --- | --- | --- | ---|
-| LIST_ID (LISTID) | ID of the list to which the entry belongs (links to the LISTNMS Table) | Integer | 2 |
-| GERMPLASM_ID (GID) | GID of germplasm entry. | Long | 4 |
-| ENTRY_ID (ENTRYID) | Sort order for entries in a list | Long | 4 |
+| LIST_ID (LISTID) | ID of the list to which the entry belongs (links to the LISTNMS Table) | Integer | 4 |
+| GERMPLASM_ID (GID) | GID of germplasm entry. | Integer | 4 |
+| ENTRY_ID (ENTRYID) | Sort order for entries in a list | Integer | 4 |
 | ENTRY_CODE (ENTRYCD) | Entry no. or plot in a nursery identifying an entry | Text | 47 |
 | SEED SOURCE (SOURCE) | Seed source of germplasm entry | Text | 255 |
 | DESIGNATION (DESIG) | Germplasm name | Text | 255 |
 | GROUP_NAME(GRPNAME) | Germplasm cross history | Text | 255 |
-| LIST_RECORD_ID (LRECID) | Record ID within the list | Long | 4 |
-| LIST_RECORD_STATUS (LRSTATUS) | Status of the entry: 0 = active, 9 = deleted | Long | 4 |
+| LIST_RECORD_ID (LRECID) | Record ID within the list | Integer | 4 |
+| LIST_RECORD_STATUS (LRSTATUS) | Status of the entry: 0 = active, 9 = deleted | Integer | 4 |
+| LOCAL_LIST_RECORD_ID (LLRECID) | Local List ID. Legacy. Unused. | Integer | 4 |
 
 ###  listdataprops Table
 
+Name/value pair style properties associated with each list data row.
+
 | Columns - Long Name (Name) | Description | Type | Length (bytes) |
 | --- | --- | --- | ---|
-| listdataprop_id| | Integer| 4|
-| listdata_id| | Integer| 4|
-| column_name| |Text |50 |
-| value| | Text|255 |
-
+| listdataprop_id|Primary key. DB Record id. | Integer| 4|
+| listdata_id| Foreign key to the listdata table.| Integer| 4|
+| column_name| Name of the property.|Text |50 |
+| value| Value of the property. | Text|255 |
