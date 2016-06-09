@@ -40,38 +40,23 @@ As you can see there are many tables in the full schema so it is hard to visuali
 ### Ontology Management System (OMS)
 ![OMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/OntologyManagementSystem.png)
 
-For additional reading see [Controlled Vocabulary Model documentation on Chado Wiki](http://gmod.org/wiki/Chado_CV_Module) which this schema was adopted from.
+[Data dictionary for Ontology Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Ontology-Schema)
 
 ### Study Data Management System (DMS)
+
 ![DMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
 
-For additional reading see [Natural diversity Module documentation on Chado Wiki](http://gmod.org/wiki/Chado_Natural_Diversity_Module) which this schema was adopted from.
-
-Also refer the word document [Phenotyping Data Management System for IBDB-20150430.docx](https://github.com/IntegratedBreedingPlatform/Documentation/raw/master/db_docs/Phenotyping%20Data%20Management%20System%20for%20IBDB-20150430.docx) for the conceptual understanding of the phenotyping related design concepts.
+[Data dictionary for Study Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Study-Schema)
 
 ### Genealogy Management System (GMS)
 ![GMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GeneologyManagementSystem.png)
 
-Read along with
-* [2a Genealogy Management System - Overview.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/2a%20Genealogy%20Management%20System%20-%20Overview.pdf)
-* [2b Genealogy Management System - Schema 6-0.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/2b%20Genealogy%20Management%20System%20-%20Schema%206-0.pdf)
-* [3a List Management Module - Overview and Schema ](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/3a%20List%20Management%20Module%20-%20Overview%20and%20Schema%205-5.pdf)
-* [3b List Management Module - List Names - Schema 5-6.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/3b%20List%20Management%20Module%20-%20List%20Names%20-%20Schema%205-6.pdf)
+[Data dictionary for Germplasm Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
 
 ### Inventory Management System (IMS)
 ![IMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
 
-Read along with
-* [4 Inventory Management System - Schema 5-4.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/4%20Inventory%20Management%20System%20-%20Schema%205-4.pdf)
+[Data dictionary for Inventory Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Inventory-Schema)
 
 ## Genotypic Data Management System (GDMS)
 ![GDMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GenotypingDataManagementSystem.png)
-
-## Data Dictionary and Related Documents
-
-* [Data dictionary for Ontology Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Ontology-Schema)
-* [Data dictionary for Germplasm Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
-* [Data dictionary for Study Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Study-Schema)
-* [Data dictionary for Inventory Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Inventory-Schema)
-
-//TODO Add data dictionary pages for GDMS and other misc tables.
