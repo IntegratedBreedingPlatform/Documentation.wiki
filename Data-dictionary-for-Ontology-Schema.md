@@ -43,27 +43,33 @@ As example lets say we have a cvterm  for the variable plant height:
 The relationships this term has to other terms are obtained by running the following query:
 
 ```
-select cvtr.cvterm_relationship_id, cvtr.subject_id, cvtr.type_id as relationship_type_id,  cvt_type.name as relationship_type_name, cvtr.object_id, cvt_object.name as object_name 
+
+select 
+	cvtr.cvterm_relationship_id, 
+	cvtr.subject_id, cvt_subject.name as subject_name, 
+    cvtr.type_id as relationship_type_id,  cvt_rel_type.name as relationship_type_name, 
+    cvtr.object_id, cvt_object.name as object_name 
 
 from 
+
 	cvterm_relationship cvtr 
-    left outer join cvterm cvt_type on cvtr.type_id = cvt_type.cvterm_id 
+    left outer join cvterm cvt_rel_type on cvtr.type_id = cvt_rel_type.cvterm_id 
     left outer join cvterm cvt_subject on cvtr.subject_id = cvt_subject.cvterm_id 
     left outer join cvterm cvt_object on cvtr.object_id = cvt_object.cvterm_id 
 
-where cvtr.subject_id = 18020
+where cvtr.subject_id = 18020;
 ```
 
-Produces:
+produces following result:
 
 ```
-+------------------------+------------+----------------------+------------------------+-----------+-------------------------+
-| cvterm_relationship_id | subject_id | relationship_type_id | relationship_type_name | object_id | object_name             |
-+------------------------+------------+----------------------+------------------------+-----------+-------------------------+
-|                  18590 |      18020 |                 1220 | has scale              |      6085 | cm                      |
-|                  18310 |      18020 |                 1200 | has property           |     15020 | Plant height            |
-|                  18450 |      18020 |                 1210 | has method             |     16010 | Soil to tip at maturity |
-+------------------------+------------+----------------------+------------------------+-----------+-------------------------+
++------------------------+------------+--------------+----------------------+------------------------+-----------+-------------------------+
+| cvterm_relationship_id | subject_id | subject_name | relationship_type_id | relationship_type_name | object_id | object_name             |
++------------------------+------------+--------------+----------------------+------------------------+-----------+-------------------------+
+|                  18590 |      18020 | Plant_height |                 1220 | has scale              |      6085 | cm                      |
+|                  18310 |      18020 | Plant_height |                 1200 | has property           |     15020 | Plant height            |
+|                  18450 |      18020 | Plant_height |                 1210 | has method             |     16010 | Soil to tip at maturity |
++------------------------+------------+--------------+----------------------+------------------------+-----------+-------------------------+
 ```
 
 which reads: The variable **Plant_height** measures a **property** called "Plant Height" has **scale** "cm" and the **method** used to measure is "Soil to tip at maturity".
@@ -97,4 +103,3 @@ Synonyms of the cvterms.
 Given the structure described above, the Ontology variables are modelled as "star structure". Following diagram depicts the "star" structure for the Plant Height variable in BMS v3.x versus BMS v4.x:
 
 ![OntologyStar](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/ontology_star_before_and_after.png)
-
