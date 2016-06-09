@@ -28,27 +28,27 @@ The challenges we face in the BMS schema are :
 * our Ontology contains an 'aggregate' of concepts. CHADO has never catered for this.
 
 
-## Schema Diagrams
+# Schema Diagrams
 
 **NOTE** Right click the image and choose "Open image in new tab" or similar browser option to see full resolution image with zooming etc.
 
-### Full schema diagram
+## Full schema diagram
 ![Full Schema May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/FullSchema.png)
 
 As you can see there are many tables in the full schema so it is hard to visualise in a single diagram. Following sections show diagrams of the core sub-modules of the schema.
 
-### Ontology Management System (OMS)
+## Ontology Management System (OMS)
 ![OMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/OntologyManagementSystem.png)
 
 [Data dictionary for Ontology Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Ontology-Schema)
 
-### Study Data Management System (DMS)
+## Study Data Management System (DMS)
 
 ![DMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
 
 [Data dictionary for Study Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Study-Schema)
 
-### Genealogy Management System (GMS)
+## Genealogy Management System (GMS)
 ![GMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GeneologyManagementSystem.png)
 
 [Data dictionary for Germplasm Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
@@ -59,7 +59,7 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 [Data dictionary for List Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-List-Management-Schema)
 
-### Inventory Management System (IMS)
+## Inventory Management System (IMS)
 ![IMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
 
 [Data dictionary for Inventory Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Inventory-Schema)
