@@ -36,8 +36,8 @@ Each Lot is defined by a unique combination of ETYPE, EID, LOCID and SCALEID. Th
 | SOURCE_REC_ID (RECORDID) | The particular record where the transaction is obtained (e.g. specific LRECID in the LIST or OUNITID in the STUDY) | Long | 4 |
 | PREVIOUS_AMOUNT (PREVAMOUNT) | The previous amount if a transaction was corrected | Real | 8 |
 | PERSON_ID (PERSONID) | The ID of the requestor/donor. Links to the PERSONS table. | Long | 4 |
-| BULK_WITH | | Text|200|
-| BULK_COMPL | | Text|10 |
+| BULK_WITH | The list of stock ID that it can be bulked together (comma-separated values)  | Text|200|
+| BULK_COMPL | Indicates if bulking is completed (e.g. Y or N) | Text|10 |
 | INVENTORY_ID | An alpha numeric identifier, stock ID |Text |35 |
 
 The Transaction Table records inventory movement for each particular LOTID. Any LOTID used in the Transaction table needs to be defined in the Lot Table first. Each lot transaction has a transaction date and a quantity which can be either positive or negative. A positive quantity indicates that inventory is being put into the storage location and a negative quantity indicates that inventory is being taken from storage The field TRNSTAT indicates whether the Transaction is anticipated or confirmed. The TRNSTAT value and the sign of TRNQTY define four transaction types:
@@ -53,7 +53,7 @@ The Transaction Table records inventory movement for each particular LOTID. Any 
 
 | Column Name | Description | Type | Length (bytes) |
 |----|----|----|----|
-|id | | Integer| 4|
+|id | Unique stock transaction identification number | Integer| 4|
 |listdata_project_id | | Integer|4 |
 |trnid | |Integer | 4|
 |recordid| |Integer |4 |
