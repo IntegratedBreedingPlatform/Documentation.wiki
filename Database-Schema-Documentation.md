@@ -53,6 +53,15 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 [Data dictionary for Germplasm Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-GMS-Schema)
 
+## Germplasm List Management Module
+
+![List Management Module](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/ListManagement.png)
+
+[Data dictionary for List Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-List-Management-Schema)
+
+* [3a List Management Module - Overview and Schema ](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/3a%20List%20Management%20Module%20-%20Overview%20and%20Schema%205-5.pdf)
+* [3b List Management Module - List Names - Schema 5-6.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/3b%20List%20Management%20Module%20-%20List%20Names%20-%20Schema%205-6.pdf)
+
 ### Inventory Management System (IMS)
 ![IMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
 
@@ -60,10 +69,3 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 ## Genotypic Data Management System (GDMS)
 ![GDMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GenotypingDataManagementSystem.png)
-
-## Germplasm List Management Module
-
-![List Management Module](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/ListManagement.png)
-
-* [3a List Management Module - Overview and Schema ](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/3a%20List%20Management%20Module%20-%20Overview%20and%20Schema%205-5.pdf)
-* [3b List Management Module - List Names - Schema 5-6.pdf](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/3b%20List%20Management%20Module%20-%20List%20Names%20-%20Schema%205-6.pdf)
