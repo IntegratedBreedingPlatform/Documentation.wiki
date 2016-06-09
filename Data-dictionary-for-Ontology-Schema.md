@@ -3,8 +3,6 @@
 BMS ontology schema is based on the [Controlled Vocabulary Model of Chado](http://gmod.org/wiki/Chado_CV_Module).
 A controlled vocabulary (cv) or ontology is composed of cv terms (AKA terms, classes, types, universals - relations and properties) and the relationships between them.
 
-### The Ontology Star
-
 ### cv Table
 
 | Column Name | Description | Type | Size (bytes) |
@@ -94,4 +92,9 @@ Synonyms of the cvterms.
 |type_id | Foreign key to the cvterm that defines the type of synonym.| Integer|4 |
 
 
+### The Ontology Star
+
+Given the structure described above, the Ontology variables are modelled as "star structure". Following diagram depicts the "star" structure for the Plant Height variable in BMS v3.x versus BMS v4.x:
+
+![OntologyStar](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/ontology_star_before_and_after.png)
 
