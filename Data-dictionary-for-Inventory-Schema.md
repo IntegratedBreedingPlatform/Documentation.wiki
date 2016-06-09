@@ -10,7 +10,7 @@ The ICIS Inventory Management System is designed to manage inventory information
 | LOT_ID (LOTID) | The unique ID for each inventory lot | Integer | 4 |
 | USER_ID (USERID) | ID of the user defining the current Lot. Links to the USERS table | Integer | 4 |
 | ENTITY_TYPE (ETYPE) | This is the name of the table which contains the primary identification of the entities. For Example GERMPLSM if the entities are seed stocks. | Text | 15 |
-| ENTITY_ID (EID) | Entity identification number belonging to the Lot. Eg GID for seed inventory. This field links to the table identified in ETYPE. | Long | 4 |
+| ENTITY_ID (EID) | Entity identification number belonging to the Lot. Eg GID for seed inventory. This field links to the table identified in ETYPE. | Integer | 4 |
 | LOCATION_ID (LOCID) | Location identification number links to the LOCATION table in the IMS database. | Integer | 4 |
 | SCALE _ID (SCALEID) | The scale in which the quantities of the entity are measured, for example, grams, kilograms, number of cans, number of packets. Links to the SCALE table in DMS | Integer | 4 |
 | LOT_STATUS (STATUS) | Lot Status (0=Active or 1=Closed) | Integer | 4 |
