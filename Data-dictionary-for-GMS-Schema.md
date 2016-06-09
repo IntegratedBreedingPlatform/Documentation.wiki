@@ -139,3 +139,4 @@ Table of definitions of user defined fields and constants
 | FIELD_USER_ID(FUID) | ID of the user defining the field | Integer | 4 |
 | FIELD_DATE(FDATE) | Date of field definition | Integer | 4 |
 | SCALE_ID(SCALEID) | Identification number of its scale. The valid values can be stored in the SCALEDIS or SCALECON table | Integer | 4 |
+
