@@ -8,14 +8,14 @@ When a newly generated list is saved, the GMS assigns a unique identification nu
 
 | Columns - Long Name (Name) | Description | Type | Length (bytes) |
 | --- | --- | --- | ---|
-| LIST_ID (LISTID) | The unique ID for each list generated | Integer | 2 |
+| LIST_ID (LISTID) | The unique ID for each list generated | Integer | 4 |
 | LIST_NAME (LISTNAME) | Corresponding name of list | Text | 47 |
-| LIST_DATE (LISTDATE) | Date list was created | Long | 4 |
-| LIST_TYPE (LISTTYPE) | Type of list; links to LISTYPE and FCODE in the UDFLDS table | Text | 7 |
+| LIST_DATE (LISTDATE) | Date list was created | Integer | 4 |
+| LIST_TYPE (LISTTYPE) | Type of list; links to LISTYPE and FCODE in the UDFLDS table | Text | 10 |
 | LIST_USER_ID (LISTUID) | ID of user owning the list | Integer | 2 |
 | LIST_DESCRIPTION (LISTDESC) | Title or description of the list | Text | 255 |
-| LIST_HIERARCHY (LHIERARCHY) | ID of the parent list folder | Long | 4 |
-| LIST_STATUS (LSTATUS) | Status of list or folder: 0=Folder, 1=Open List, 1x = hidden, 1xx = locked, 1xxx= final, 9= Deleted | Long | 4 |
+| LIST_HIERARCHY (LHIERARCHY) | ID of the parent list folder | Integer | 4 |
+| LIST_STATUS (LSTATUS) | Status of list or folder: 0=Folder, 1=Open List, 1x = hidden, 1xx = locked, 1xxx= final, 9= Deleted | Integer | 4 |
 |SDATE| | Integer|4|
 |EDATE| | Integer|4|
 |LISTLOCN| | Integer|4|
