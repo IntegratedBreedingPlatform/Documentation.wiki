@@ -160,7 +160,7 @@ Business and technology are constantly changing. Architecture must accommodate c
 
 With the above in mind, our current **high-level** reference architecture is depicted below. Note there are no absolutes in software and undoubtedly this architecture will evolve. 
  
-![Reference Architecture Overview] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/bms_referencestate_tiers.png)
+![Reference Architecture Overview] (http://www.gliffy.com/go/publish/image/10693507/L.png)
 
 The architecture above is designed to accommodate three main tasks during a breeding cycle. These includes:
 
