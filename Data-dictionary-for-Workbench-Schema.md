@@ -1,5 +1,7 @@
 ### Introduction
 
+Database of the Workbench (portal) application. Key modules are: programs, user, menu system and related configuration.
+
 ### migration_identity_map
 Used by the Migrator tool to map the identities of entities between BMS V3 and BMS V4 schemas.
 
@@ -129,8 +131,27 @@ Unused - deprecated for V4, removed for V5
 Table to map Workbench User Id, Project Id and the Id of the same user in the respective Crop Database Schema
 Combination of Workbench User Id and Project Id is unique
 
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| ibdb_user_id | The Primary Key id of the user record in the crop_db.users table (e.g. if the Program described by project_id is maize, then this id will point to the user in ibdbv2_maize_merged) | INT | 11 |
+| ibdb_user_map_id | Primary Key : internal use only | INT | 10 |
+| project_id | A Foreign Key to the Primary Key of the workbench_project table (should really be named 'Program_id') | INT | 10 |
+| workbench_user_id | a Foreign Key to the user.is column to represent the user | INT | 11 |
+
+
 ### workbench_project
 Program storage for the BMS. Each record links to program records in an individual Crop Database Schema. This table is misnamed and needs to be more correctly named 'workbench_program'.
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| project_id | Primary Key : internal use only | INT | 10 |
+| user_id | Foreign Key to the user.id table to denote creator and owner of the Program | INT | 10 |
+| project_name | Name of the program, will appear on the dashboard | VARCHAR | 255 |
+| start_date | The creation date of the program | DATE |
+| project_uuid | The unique Business Key used to identify the Program in the crop database. This key is found in  ibdbv2_crop_merged.project.program_uuid ibdbv2_crop_merged.listnms.program_uuid| VARCHAR | 36 |
+| crop_type | the string representation of the crop, as outlined in workbench_crop.crop_name | VARCHAR | 32 |
+| last_open_date |  the last date that this program was opened by anyone (used for program activity)| TIMESTAMP | |
 
 ### workbench_project_activity
 Stores activity records for the Program
@@ -141,11 +162,25 @@ Stores filepath and backup filename for BMS Backup files
 ### workbench_project_user_info
 Tracks last open date of a Program, per User. Used in a very limited way in the BMS, will be removed for V5.
 
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| last_open_date | last time the program was opened (this is a duplicate of the workbench_project data) | TIMESTAMP |
+| project_id | Foreign Key to the workbench_project.id table.column (stores Programs) | INT | 10 |
+| user_id | Foriegn Key to the workbench user.id column | INT | 11 |
+| user_info_id | Primary Key : internal use only | INT | 10 |
+
 ### workbench_project_user_mysql_account
 Unused - deprecated for V4, removed for V5
 
 ### workbench_project_user_role
 Project member mapping - however role_id is redundant, to be removed for V5
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| project_user_id | Primary Key : internal use only | INT | 10 |
+| project_id | Program id (FK to Primiary Key workbench_project table) | INT | 10 |
+| user_id | key to the workbench user. id column | INT | 11 |
+| role_id | the Role used for the now redundant Workflow Templates for Conventional and MAB workflows, etc) | INT | 10 |
 
 ### workbench_project_workflow_step
 Unused - deprecated for V4, removed for V5
@@ -163,17 +198,55 @@ Unused - deprecated for V4, removed for V5
 ### workbench_setting
 Stores the installation directory for the BMS. Only ever contains one record. Likely to be removed for V5.
 
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| installation_directory | String based representation of the installation directory - currently defaulted by the installer to C:\BMS4\ | VARCHAR | 255 |
+| setting_id | Primary Key : internal use only | INT | 10 |
+
 ### workbench_sidebar_category
 Stores the categories appearing in the BMS side menu.
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| sidebar_category_id | Primary Key : internal use only | INT | 11 |
+| sidebar_category_label | A Sentence Case representation of the label that appears on the screen. Currently transformed to all capitals in the menu bar | VARCHAR | 255 |
+| sidebar_category_name | Internal string based key to represent the menu-group item | VARCHAR | 255 |
 
 ### workbench_sidebar_category_link
 Stores links that reside in each category in the side menu for the BMS
 
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| sidebar_category_link_id | Primary Key : internal use only | INT | 11 |
+| tool_name | string based key to represent the tool displayed in the menu-group | VARCHAR | 128 |
+| sidebar_category_id | FK to the Workbench_sidebar_category.id record, grouping this record under that major menu heading | INT | 11 |
+| sidebar_link_name | A string based key for the name | VARCHAR | 255 |
+| sidebar_link_title | String based term to be displayed on screen | VARCHAR | 255 |
+
 ## workbench_tool
 Tools that operate within the workbench portal application view.
 
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| tool_id | Primary Key : internal use only | INT | 10 |
+| name | String based key representation of the tool | VARCHAR | 128 |
+| group_name | string_underscore fomatted key for identification of this record | VARCHAR | 128 |
+| title | Sentence case based representation that appears in the menu | VARCHAR | 255 |
+| version | Maven based build/release version | VARCHAR | 16 |
+| tool_type | Describes the type of technology the tool is built in | ENUM('WEB','WEB_WITH_LOGIN','NATIVE','WORKBENCH','ADMIN') |
+| path | URL to the tool for opening | TEXT |
+| parameter | parameters for the tool - currently unused by presents | VARCHAR | 255 |
+| user_tool | Unsure, all set to zero at present | TINYINT | 1 |
+
 ### workbench_tool_config
 Allows for name-value pair based configuration for a User Added Tool incorporated to the BMS suite. Screen currently non-operational.
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| config_id | Primary Key : internal use only> | INT | 10 |
+| tool_id | Foreign Key to workbench_user.tool.id | INT | 10 |
+| config_key | configuration parameter : name | VARCHAR | 255 |
+| config_value | Cconfiguration parameter : value | VARCHAR | 255 |
 
 ### workbench_tool_input
 Unused - deprecated for V4, removed for V5
@@ -187,6 +260,13 @@ Unused - deprecated for V4, removed for V5
 ### workbench_user_info
 Tracks user login count and token reset details
 
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| user_id | Primary Key : internal use only | INT | 11 |
+| login_count | Number of times unsuccessfully logged in | INT | 11 |
+| reset_token | Token recorded to denote permission to change the password | VARCHAR | 255 |
+| reset_expiry_date | Datetime at which he alarm switches off. | DATETIME |
+
 ### workbench_workflow_step
 Unused - deprecated for V4, removed for V5
 
@@ -198,13 +278,3 @@ Unused - deprecated for V4, removed for V5
 
 ### workbench_workflow_template_step
 Unused - deprecated for V4, removed for V5
-
-
-
-
-
-
-
-
-
-
