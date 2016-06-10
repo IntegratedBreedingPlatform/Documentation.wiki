@@ -1,38 +1,8 @@
-### Introduction
+## Introduction
 
-Database of the Workbench (portal) application. Key modules are: programs, user, menu system and related configuration.
+Database of the Workbench (portal) application. Key modules are: programs, user, menu system, migration and related configuration.
 
-### migration_identity_map
-Used by the Migrator tool to map the identities of entities between BMS V3 and BMS V4 schemas.
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| id | |INT | 11 |
-| crop_name | |VARCHAR | 200 |
-| program_name | |VARCHAR | 200 |
-| entity_name | |VARCHAR | 200 |
-| dual_database_id | |INT | 11 |
-| merged_database_id | |INT | 11 |
-
-
-### migration_report 
-Stores user presentable progress messages regarding the migration of a Program DB Schema in to BMS V4
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| reportKey | | VARCHAR | 45 |
-| sectionKey | | VARCHAR | 45 |
-| messageNumber | | INT | 11 |
-| message | | VARCHAR | 512 |
-
-### migration_status 
-Stores success/failure status of the individual migration steps for a program
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| componentKey || VARCHAR | 45 |
-| stageKey | |VARCHAR | 45 |
-| status | | VARCHAR | 45 |
+## User Management
 
 ### persons 
 Refer to [Persons table description in ibdbv2 schema for extra information](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/8c2%20Administration%20-%20People%20-%20Schema%205-6.pdf).
@@ -57,6 +27,34 @@ Refer to [Persons table description in ibdbv2 schema for extra information](http
 | pstatus | Person's status - links to udflds | INT | 11 | NO |
 | pnotes | Notes | VARCHAR | 255 | NO |
 | contact | Contact information for the Person | VARCHAR | 255 | NO |
+
+### users
+Please also refer to [users table ibdbv2] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/8a%20%20Administration%20-%20Users%20and%20Access%20-%20Overview%20and%20Schema%205-4.pdf).
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| adate | Date of creation of the record YYYYMMDD | INT | 11 | YES |
+| cdate | Date the userID was closed YYYYMMDD | INT | 11 | NO |
+| instalid | Number of the ICIS installation to which the user belongs. Zero if the user has access to all local dbs| INT | 11 | NO |
+| personid | Foreign Key to the persons .id column - 1:1 mapping | INT | 11 | YES |
+| uaccess | User Access (coded, please see original docs) | INT | 11 | NO |
+| uname | username : used to login | VARCHAR | 30 | YES |
+| upswd | password : BCrypt encrypted | VARCHAR | 60 | YES |
+| userid | Primary Key and Unique identifier | INT | 11 | YES |
+| ustatus | User Status - Unassigned = 0 | INT | 11 | NO |
+| utype | User Type (coded, please see original docs) | INT | 11 | NO |
+
+### users_roles
+Table mapping users to the three simple roles recognised by the BMS Spring Secrity framework (ADMIN, BREEDER, TECHNICIAN)
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| id | Primary Key : internal use only | INT | 11 |
+| userid | foreign key to users.id to represent a user in the system | INT | 11 |
+| role | a String representation of the role, choose from 'ADMIN', 'TECHNICIAN', 'BREEDER' | VARCHAR | 30 |
+
+
+## Configuration Related
 
 ### schema_version
 Schema version, a timestamp string representation, used by the installer for upgrades. Only ever contains a single record
@@ -89,31 +87,6 @@ Storage house for all settings that we save during screen parameter generation i
 | configuration | XML representation of the settings | TEXT |
 | is_default | boolean option to select as default for this tool (0=false, 1=true) | TINYINT | 1 |
 
-### users
-Please also refer to [users table ibdbv2] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/8a%20%20Administration%20-%20Users%20and%20Access%20-%20Overview%20and%20Schema%205-4.pdf).
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| adate | Date of creation of the record YYYYMMDD | INT | 11 | YES |
-| cdate | Date the userID was closed YYYYMMDD | INT | 11 | NO |
-| instalid | Number of the ICIS installation to which the user belongs. Zero if the user has access to all local dbs| INT | 11 | NO |
-| personid | Foreign Key to the persons .id column - 1:1 mapping | INT | 11 | YES |
-| uaccess | User Access (coded, please see original docs) | INT | 11 | NO |
-| uname | username : used to login | VARCHAR | 30 | YES |
-| upswd | password : BCrypt encrypted | VARCHAR | 60 | YES |
-| userid | Primary Key and Unique identifier | INT | 11 | YES |
-| ustatus | User Status - Unassigned = 0 | INT | 11 | NO |
-| utype | User Type (coded, please see original docs) | INT | 11 | NO |
-
-### users_roles
-Table mapping users to the three simple roles recognised by the BMS Spring Secrity framework (ADMIN, BREEDER, TECHNICIAN)
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| id | Primary Key : internal use only | INT | 11 |
-| userid | foreign key to users.id to represent a user in the system | INT | 11 |
-| role | a String representation of the role, choose from 'ADMIN', 'TECHNICIAN', 'BREEDER' | VARCHAR | 30 |
-
 ### workbench_crop
 Catalogue for the Crop Databases available for this installation
 
@@ -124,21 +97,8 @@ Catalogue for the Crop Databases available for this installation
 | schema_version | Same as the BMS product version | VARCHAR | 32 |
 
 
-### workbench_dataset
-Unused - deprecated for V4, removed for V5
 
-### workbench_ibdb_user_map
-Table to map Workbench User Id, Project Id and the Id of the same user in the respective Crop Database Schema
-Combination of Workbench User Id and Project Id is unique
-
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| ibdb_user_id | The Primary Key id of the user record in the crop_db.users table (e.g. if the Program described by project_id is maize, then this id will point to the user in ibdbv2_maize_merged) | INT | 11 |
-| ibdb_user_map_id | Primary Key : internal use only | INT | 10 |
-| project_id | A Foreign Key to the Primary Key of the workbench_project table (should really be named 'Program_id') | INT | 10 |
-| workbench_user_id | a Foreign Key to the user.is column to represent the user | INT | 11 |
-
+## Program Related
 
 ### workbench_project
 Program storage for the BMS. Each record links to program records in an individual Crop Database Schema. This table is misnamed and needs to be more correctly named 'workbench_program'.
@@ -153,12 +113,6 @@ Program storage for the BMS. Each record links to program records in an individu
 | crop_type | the string representation of the crop, as outlined in workbench_crop.crop_name | VARCHAR | 32 |
 | last_open_date |  the last date that this program was opened by anyone (used for program activity)| TIMESTAMP | |
 
-### workbench_project_activity
-Stores activity records for the Program
-
-### workbench_project_backup
-Stores filepath and backup filename for BMS Backup files
-
 ### workbench_project_user_info
 Tracks last open date of a Program, per User. Used in a very limited way in the BMS, will be removed for V5.
 
@@ -169,8 +123,33 @@ Tracks last open date of a Program, per User. Used in a very limited way in the 
 | user_id | Foriegn Key to the workbench user.id column | INT | 11 |
 | user_info_id | Primary Key : internal use only | INT | 10 |
 
-### workbench_project_user_mysql_account
-Unused - deprecated for V4, removed for V5
+### workbench_user_info
+Tracks user login count and token reset details
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| user_id | Primary Key : internal use only | INT | 11 |
+| login_count | Number of times unsuccessfully logged in | INT | 11 |
+| reset_token | Token recorded to denote permission to change the password | VARCHAR | 255 |
+| reset_expiry_date | Datetime at which he alarm switches off. | DATETIME |
+
+### workbench_ibdb_user_map
+Table to map Workbench User Id, Project Id and the Id of the same user in the respective Crop Database Schema
+Combination of Workbench User Id and Project Id is unique
+
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| ibdb_user_id | The Primary Key id of the user record in the crop_db.users table (e.g. if the Program described by project_id is maize, then this id will point to the user in ibdbv2_maize_merged) | INT | 11 |
+| ibdb_user_map_id | Primary Key : internal use only | INT | 10 |
+| project_id | A Foreign Key to the Primary Key of the workbench_project table (should really be named 'Program_id') | INT | 10 |
+| workbench_user_id | a Foreign Key to the user.is column to represent the user | INT | 11 |
+
+### workbench_project_activity
+Stores activity records for the Program
+
+### workbench_project_backup
+Stores filepath and backup filename for BMS Backup files
 
 ### workbench_project_user_role
 Project member mapping - however role_id is redundant, to be removed for V5
@@ -182,18 +161,9 @@ Project member mapping - however role_id is redundant, to be removed for V5
 | user_id | key to the workbench user. id column | INT | 11 |
 | role_id | the Role used for the now redundant Workflow Templates for Conventional and MAB workflows, etc) | INT | 10 |
 
-### workbench_project_workflow_step
-Unused - deprecated for V4, removed for V5
-
-
-### workbench_role
-Unused - deprecated for V4, removed for V5
 
 ### workbench_runtime_data
 Tracks last logged in user. Single user focussed, used in a very limited way in the BMS, will be removed for V5.
-
-### workbench_security_question
-Unused - deprecated for V4, removed for V5
 
 ### workbench_setting
 Stores the installation directory for the BMS. Only ever contains one record. Likely to be removed for V5.
@@ -202,6 +172,8 @@ Stores the installation directory for the BMS. Only ever contains one record. Li
 | --- | --- | --- | --- |
 | installation_directory | String based representation of the installation directory - currently defaulted by the installer to C:\BMS4\ | VARCHAR | 255 |
 | setting_id | Primary Key : internal use only | INT | 10 |
+
+## Menu System Related
 
 ### workbench_sidebar_category
 Stores the categories appearing in the BMS side menu.
@@ -248,24 +220,43 @@ Allows for name-value pair based configuration for a User Added Tool incorporate
 | config_key | configuration parameter : name | VARCHAR | 255 |
 | config_value | Cconfiguration parameter : value | VARCHAR | 255 |
 
-### workbench_tool_input
-Unused - deprecated for V4, removed for V5
 
-### workbench_tool_output
-Unused - deprecated for V4, removed for V5
+## Migration Related
 
-### workbench_tool_transform
-Unused - deprecated for V4, removed for V5
-
-### workbench_user_info
-Tracks user login count and token reset details
+### migration_identity_map
+Used by the Migrator tool to map the identities of entities between BMS V3 and BMS V4 schemas.
 
 | Column Name | Description | Type | Length (bytes) |
 | --- | --- | --- | --- |
-| user_id | Primary Key : internal use only | INT | 11 |
-| login_count | Number of times unsuccessfully logged in | INT | 11 |
-| reset_token | Token recorded to denote permission to change the password | VARCHAR | 255 |
-| reset_expiry_date | Datetime at which he alarm switches off. | DATETIME |
+| id | |INT | 11 |
+| crop_name | |VARCHAR | 200 |
+| program_name | |VARCHAR | 200 |
+| entity_name | |VARCHAR | 200 |
+| dual_database_id | |INT | 11 |
+| merged_database_id | |INT | 11 |
+
+
+### migration_report 
+Stores user presentable progress messages regarding the migration of a Program DB Schema in to BMS V4
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| reportKey | | VARCHAR | 45 |
+| sectionKey | | VARCHAR | 45 |
+| messageNumber | | INT | 11 |
+| message | | VARCHAR | 512 |
+
+### migration_status 
+Stores success/failure status of the individual migration steps for a program
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| componentKey || VARCHAR | 45 |
+| stageKey | |VARCHAR | 45 |
+| status | | VARCHAR | 45 |
+
+
+## Other Deprecated Tables
 
 ### workbench_workflow_step
 Unused - deprecated for V4, removed for V5
@@ -277,4 +268,28 @@ Unused - deprecated for V4, removed for V5
 Unused - deprecated for V4, removed for V5
 
 ### workbench_workflow_template_step
+Unused - deprecated for V4, removed for V5
+
+### workbench_project_workflow_step
+Unused - deprecated for V4, removed for V5
+
+### workbench_project_user_mysql_account
+Unused - deprecated for V4, removed for V5
+
+### workbench_role
+Unused - deprecated for V4, removed for V5
+
+### workbench_dataset
+Unused - deprecated for V4, removed for V5
+
+### workbench_security_question
+Unused - deprecated for V4, removed for V5
+
+### workbench_tool_input
+Unused - deprecated for V4, removed for V5
+
+### workbench_tool_output
+Unused - deprecated for V4, removed for V5
+
+### workbench_tool_transform
 Unused - deprecated for V4, removed for V5
