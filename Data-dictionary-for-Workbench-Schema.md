@@ -54,7 +54,7 @@ Table mapping users to the three simple roles recognised by the BMS Spring Secri
 | role | a String representation of the role, choose from 'ADMIN', 'TECHNICIAN', 'BREEDER' | VARCHAR | 30 |
 
 
-## Configuration Related
+## Configuration
 
 ### schema_version
 Schema version, a timestamp string representation, used by the installer for upgrades. Only ever contains a single record
@@ -97,8 +97,7 @@ Catalogue for the Crop Databases available for this installation
 | schema_version | Same as the BMS product version | VARCHAR | 32 |
 
 
-
-## Program Related
+## Breeding Program
 
 ### workbench_project
 Program storage for the BMS. Each record links to program records in an individual Crop Database Schema. This table is misnamed and needs to be more correctly named 'workbench_program'.
@@ -173,7 +172,7 @@ Stores the installation directory for the BMS. Only ever contains one record. Li
 | installation_directory | String based representation of the installation directory - currently defaulted by the installer to C:\BMS4\ | VARCHAR | 255 |
 | setting_id | Primary Key : internal use only | INT | 10 |
 
-## Menu System Related
+## Menu System
 
 ### workbench_sidebar_category
 Stores the categories appearing in the BMS side menu.
@@ -221,7 +220,7 @@ Allows for name-value pair based configuration for a User Added Tool incorporate
 | config_value | Cconfiguration parameter : value | VARCHAR | 255 |
 
 
-## Migration Related
+## v3 to v4 Migration
 
 ### migration_identity_map
 Used by the Migrator tool to map the identities of entities between BMS V3 and BMS V4 schemas.
@@ -256,7 +255,7 @@ Stores success/failure status of the individual migration steps for a program
 | status | | VARCHAR | 45 |
 
 
-## Other Deprecated Tables
+## Deprecated Tables
 
 ### workbench_workflow_step
 Unused - deprecated for V4, removed for V5
