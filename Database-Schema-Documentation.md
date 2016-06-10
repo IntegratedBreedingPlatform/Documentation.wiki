@@ -66,3 +66,9 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 ## Genotypic Data Management System (GDMS)
 ![GDMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GenotypingDataManagementSystem.png)
+
+## Workbench
+
+![Workbench Schema](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/Workbench.png)
+
+[Data dictionary for Workbench Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Workbench-Schema)
