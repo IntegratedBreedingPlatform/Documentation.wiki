@@ -2,6 +2,7 @@
 
 ### migration_identity_map
 Used by the Migrator tool to map the identities of entities between BMS V3 and BMS V4 schemas.
+
 | Column Name | Description | Type | Length (bytes) |
 | --- | --- | --- | --- |
 | id | |INT | 11 |
@@ -14,6 +15,7 @@ Used by the Migrator tool to map the identities of entities between BMS V3 and B
 
 ### migration_report 
 Stores user presentable progress messages regarding the migration of a Program DB Schema in to BMS V4
+
 | Column Name | Description | Type | Length (bytes) |
 | --- | --- | --- | --- |
 | reportKey | | VARCHAR | 45 |
@@ -63,6 +65,7 @@ Schema version, a timestamp string representation, used by the installer for upg
  
 ### standard_preset
 Jasper report options for the Fieldbook
+
 | Column Name | Description | Type | Length (bytes) |
 | --- | --- | --- | --- |
 | standard_preset_id | primary key for the table - only used internally | INT | 11 |
