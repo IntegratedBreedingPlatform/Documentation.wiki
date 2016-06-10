@@ -151,6 +151,8 @@ See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatfor
 
 # Reference State
 
+A reference architecture is a future state that we wish to move the current architecture towards.   
+
 Business and technology are constantly changing. Architecture must accommodate change have the ability to respond to a constantly changing business and technological environment. There are a couple of patterns that we can use to help accommodate change. This include:
 * Reduce intercomponent dependencies
 * Leverage industry standards technologies (Hibernate, Spring, Tomcat) and protocols (REST and SOAP)
