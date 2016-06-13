@@ -142,6 +142,21 @@ The following are libraries which are used by the BMS:
 ## Key Entities
 ## Key Workflows
 
+## Key Class Diagrams
+
+Below are a couple of class diagrams that provide a flavour for some key classes:
+
+### Fieldbook
+
+![Key Workbook Related Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Workbook.jpg) 
+
+### BMSAPI
+
+![Ontology BMSAPI Ontology Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Ontology.jpg) 
+
+
+![Ontology BMSAPI Study Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Study.jpg) 
+
 ### Open/Create Trial
 
 ### Germplasm Search
