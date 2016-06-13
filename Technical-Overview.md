@@ -149,7 +149,7 @@ Below are a couple of class diagrams that provide a flavour for some key classes
 ### Fieldbook
 
 ![Key Workbook Related Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Workbook.jpg) 
-
+<a href="https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Workbook.jpg" target="_blank">Open Workbook Related</a>
 ### BMSAPI
 
 ![Ontology BMSAPI Ontology Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Ontology.jpg) 
