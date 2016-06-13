@@ -149,14 +149,17 @@ Below are a couple of class diagrams that provide a flavour for some key classes
 ### Fieldbook
 
 ![Key Workbook Related Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Workbook.jpg) 
-<a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Workbook.jpg" target="_blank">Workbook Diagram in Original Size.</a>
+<a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Workbook.jpg" target="_blank">Workbook Diagram Original Size.</a>
+
 ### BMSAPI
 
+#### Ontology Related Classes
 ![Ontology BMSAPI Ontology Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Ontology.jpg) 
 <a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Ontology.jpg" target="_blank">Ontology Classes Original Size.</a>
 
+#### Study Related Classes
 ![Ontology BMSAPI Study Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Study.jpg) 
-<a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Study.jpg" target="_blank">Ontology Classes Study Size.</a>
+<a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Study.jpg" target="_blank">Study Classes Original Size.</a>
 
 ### Open/Create Trial
 
