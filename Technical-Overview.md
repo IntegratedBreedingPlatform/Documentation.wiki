@@ -75,7 +75,9 @@ BMS uses MySQL as its data store. BMS uses InnoDB as its MySQL storage engine. I
 * [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
 
 # Architecture
-According to Martin Fowler “Software architecture is a shared understanding of the system design. This understanding includes how the system is divided into components and how the components interact through interfaces. These components are usually composed of smaller components, but the architecture only includes the components and interfaces that are understood by all the developers.”
+According to Martin Fowler, software architecture is the important stuff—whatever that is; this refers to the fact that software architects should concern themselves with those decisions that have high impact on the system and its stakeholders. 
+
+He also believes that “Software architecture is a shared understanding of the system design. This understanding includes how the system is divided into components and how the components interact through interfaces. These components are usually composed of smaller components, but the architecture only includes the components and interfaces that are understood by all the developers.”. He also believes any key important 
 
 ## Current Architecture Overview
 
