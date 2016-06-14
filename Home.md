@@ -1,4 +1,6 @@
 Welcome to the BMS Documentation wiki!
+## Overview and background for Architectural Review participants
+* [Overview and background](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Background-for-summit)
 
 ## Technical Overview
 * [Technical Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Overview)
