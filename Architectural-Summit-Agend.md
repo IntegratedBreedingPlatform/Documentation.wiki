@@ -1,4 +1,5 @@
-#  Tuesday (Morning)
+#Tuesday 
+##Morning
 
 1.1) Introduction
    - Why are we here?
@@ -13,7 +14,7 @@
 
 1.4) BMS Basic Demo
 
-#  Tuesday (Afternoon)
+##Afternoon
 
 2.1) Current BMS High level Architecture Overview
     - Tech stacks
@@ -22,7 +23,8 @@
     - Core Domain Objects (Diagram)
 2.2) Goal Reference Architecture
 
-#  Wednesday (Morning)
+#Wednesday 
+##Morning
 
 3.1) Feedback & comments from last session
 
@@ -32,14 +34,16 @@
     - Input
 
 
-#  Wednesday (Afternoon)
+
+##Afternoon
 
 4.1) Use Cases: Germplasm Search
     - Demo
     - Workflow & profile
     - Input
 
-#  Thursday (Morning)
+#Thursday 
+##Morning
 
 5.1) Feedback & comments from last session
 
@@ -49,7 +53,7 @@
     - Input
 
 
-#  Thursday (Afternoon)
+##Afternoon
 
 6.1) Brainstorm
     - Search
@@ -58,7 +62,8 @@
     - Manage UX with large data sets
 
 
-#  Friday (Morning)
+#  Friday
+##Morning
 
 7.1) Feedback & comments from last session
 
