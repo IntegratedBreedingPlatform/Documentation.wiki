@@ -1,4 +1,4 @@
-# Brief History
+## Brief History
 
 The BMS was born out of an initiative of the CGIAR Generation Challenge Program which recognized the need for updated information management tools to support plant breeding in the public sector. A key driver was the desire to expand support for genetic markers and marker assisted breeding processes. As a starting point, the BMS adopted the schema of the International Crop Information System (ICIS).  This schema had two principal components: a Genealogy Management System (GMS) and the Data Management System (DMS).  The BMS also adopted a key architectural feature of ICIS: the two database model with a ‘local’ and ‘central’ database.  These two databases had identical schemas but the ‘central’ db was write only and contained historical data.  The ‘local’ db was read-write and housed all of the local program data. This allowed for periodic ‘synchronization’ of multi-site breeding programs for which the sites did not have internet connections. Synchronization was accomplished via the ‘sneaker net’ wherein a data manager would copy local data onto a storage device and physically transport it to the other sites and update each central db with local data from the other installations.
 
@@ -10,7 +10,7 @@ During the course of attempting to deploy the BMS at CIMMYT and other larger ins
 
 Given the stability and performance issues faced by the BMS, the board of directors along with key stakeholders wants to know if these problems are just growing pains that can be addressed incrementally through improvements to the existing system or if there are fundamental problems with the architecture of the system that will prevent us from achieving our goals.  The board’s request for input from outside experts on this question resulted in the organizing of the BMS architectural review.
 
-# Vision of IBP for BMS
+## Vision of IBP for BMS
 
 From the proposal: “The BMS aims to increase the effectiveness and efficiency of up to 500 plant breeding programs serving smallholder farmers in Sub-Saharan Africa (SSA) and South Asia (SA), with spillovers in other regions of the developing world. Modernization of information management and adoption of best practice in plant breeding programs will significantly enhance crop variety development resulting in greater genetic gains for crop yield and quality, equating to tens of millions of dollars in economic benefits for a range of essential food security crops, with attendant improvement in livelihoods for smallholder farm families and the landless poor who are dependent upon these food crops.”
 
@@ -18,7 +18,7 @@ From the proposal: “The BMS aims to increase the effectiveness and efficiency 
 
 Among the organizations with breeding programs serving smallholder farmers in SSA and SA are a number of CG centers including CIMMYT, ICRISAT, CIAT, and IITA.  To effectively support the breeding efforts at these larger institutions requires that the BMS transition from its desktop, single-user, stand-alone roots to being an enterprise application.  This has turned out to be a much more challenging transition than we originally (naively) imagined…
 
-# Adoption of BMS at CIMMYT
+## Adoption of BMS at CIMMYT
 
 In 2014, CIMMYT decided to adopt the BMS. This entails meeting a number of requirements:
 
@@ -41,7 +41,7 @@ A number of issues have been encountered as we try to meet CIMMYT’s requiremen
 
 The key question we need to answer is whether there are fundamental aspects of the architecture that will need to be changed to be able to support the enterprise level requirements of CIMMYT.
 
-*Unimplemented functionality that will be needed
+##Unimplemented functionality that will be needed
 
 In addition to the need for delivering currently implemented functionality at the enterprise level, there are missing functionalities that will need to be implemented as soon as possible.  One important driver for implementing missing functionality is to support the integration of genotypic and phenotypic data for the GOBII project.  Also, there are several high-throughput phenotyping initiatives that would like to use the BMS as a platform for delivering summary data to plant breeders.
 
