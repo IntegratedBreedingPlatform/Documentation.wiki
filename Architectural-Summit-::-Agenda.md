@@ -29,18 +29,18 @@
 3.1) Feedback & comments from last session
 
 3.2) Use Cases: Large trial (200 locations, 50 entries, 3 repetitions)
-*     - Demo
-*     - Workflow & profile
-*     - Input
+*       Demo
+*       Workflow & profile
+*       Input
 
 
 
 ##Afternoon
 
 4.1) Use Cases: Germplasm Search
-*     - Demo
-*     - Workflow & profile
-*     - Input
+*       Demo
+*       Workflow & profile
+*       Input
 
 #Thursday 
 ##Morning
@@ -48,9 +48,9 @@
 5.1) Feedback & comments from last session
 
 5.2) Use Cases: TBD
-*     - Demo
-*     - Workflow & profile
-*     - Input
+*       Demo
+*       Workflow & profile
+*       Input
 
 
 ##Afternoon
