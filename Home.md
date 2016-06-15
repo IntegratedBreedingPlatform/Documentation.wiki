@@ -17,6 +17,7 @@ Welcome to the BMS Documentation wiki!
 * [Coding Standards](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Coding-Standards)
 * [Continuous Integration](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Continuous-Integration)
 * [Code Quality Analysis](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Quality-Analysis)
+* [Release Process](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Release-process.-Bumping-the-version)
 * [Getting Help](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Getting-Help)
 
 ## QA Documentation
