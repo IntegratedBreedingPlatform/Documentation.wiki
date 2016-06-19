@@ -141,8 +141,11 @@ The following are libraries which are used by the BMS:
 * [R](http://www.r-project.org/)
 * [Flapjack](http://ics.hutton.ac.uk/flapjack/)
 
-## Key Entities
 ## Key Workflows
+
+See [https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Key-Workflows]
+
+## Key Entities
 
 ## Key Class Diagrams
 
@@ -162,10 +165,6 @@ Below are a couple of class diagrams that provide a flavour for some key classes
 #### Study Related Classes
 ![Ontology BMSAPI Study Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Study.jpg) 
 <a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Study.jpg" target="_blank">Study Classes Original Size.</a>
-
-### Open/Create Trial
-
-### Germplasm Search
 
 # Database Schema
 See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation) page.
