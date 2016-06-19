@@ -143,7 +143,7 @@ The following are libraries which are used by the BMS:
 
 ## Key Workflows
 
-See [https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Key-Workflows]
+See [Key Workflows](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Key-Workflows) page.
 
 ## Key Entities
 
