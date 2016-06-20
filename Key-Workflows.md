@@ -88,5 +88,8 @@ Key steps of database interaction:
 * Pedigree Generation Took - **1853 ms i.e. 73% percent of the total processing time.**
 
 ## Recommendation 
-Optimise Pedigree String retrieval be storing the pedigree string 
-
+1. Optimise Pedigree String retrieval be storing the pedigree string
+    - Lazy generation of pedigree string.
+    - Batch processor to update pedigree string when Pedigree string is invalidated.
+2. Possible database optimisations by moving the selection history out of the germplasm table.
+3. Alternative approaches to storing ancestry tree
