@@ -80,3 +80,13 @@ Key steps of database interaction:
 # Germplasm Search
 
 ![Germplasm Search Sequnce Diagram](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgR2VybXBsYXNtIFNlYXJjaAoKcGFydGljaXBhbnQgVXNlcgAEDQAmCQAoBlJlc3VsdHNDb21wb25lbnQAFhZEYXRhTWFuYWcANRhRdWVyeQBsDVBlZGlncmVlIFNlcnZpY2UAgQkNQ3JvcCBEYXRhYmFzZQoKVXNlci0-KwB8HzogZG8AgV0GKACBZAcgAHIFICkKCgCBNx8AUQwAgUELOiBjb3VudACCMgZGb3IAgkIJAEYKAIFvCy0-KwCBKw06IENvdW50IACCPQYAgQYGCgCBTQ0tLT4tAGIWVG90YWwgTnVtYmVyIG9mIGFwcGxpY2FibGUgUm93cwBqFgBCDACCCxgAOSBub3RlIGxlZnQgb2YAg2wgOiAKNTAgbXMKZW5kIAA0BW92ZXIgAII0OkdldCBQYWdlIE9uZSBvZgCCMggoYXBwbHkAhT8JAIUMBykAgm0YAIRnDjogcwCDLhEAgjULAIUUBQCDKBIAhDMGZACEewcgdXNpbmcgTmFtZSwgSW52ZW50b3J5LCBNR0lEIG1lbWJlcnMAgz8bAIEBBwCBVQUxAIEIByByAIZTBiBmb3JtIHRoZQBkCQCBDBAAhAsZADsVAINgOgA5FgCDYS8zOACDfBRhbHQgRm9yIGVhAIFwCSBnZW5lcmF0ZSBwAIgBCHN0cmluZwCHCCMAiCsQOiBHADYXIGZvciBldmVyeQBvCGZvdW5kAIEMBVJlY3Vyc2l2ZSBUcmVlIEZldGNoaW5nIAoAiQoQAIdGElRyYXZlcnNlIGcAilMJdHJlZSB0bwCBPRoAh2gRAIE0EgAjNGVuZACBHxIAh2UkAIIrCGQAin8LAEkKAIdYLzEsODUzAId3EwCKVyAtPi1VcwCFQQtvZgCLMggAjHEHCgoK&s=roundgreen)
+
+## Key Stats
+* Total Germplasm Search took **2513 ms**
+* Count Query took - **50 ms**
+* Search for germplasm took - **38 ms**
+* Pedigree Generation Took - **1853 ms i.e. 73% percent of the total processing time.**
+
+## Recommendation 
+Optimise Pedigree String retrieval be storing the pedigree string 
+
