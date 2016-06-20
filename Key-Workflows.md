@@ -79,7 +79,7 @@ Key steps of database interaction:
 
 ![Advance Nursery Sequence Diagram] (https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQWR2YW5jaW5nIFNlcXVlbmNlCgoACgpDb250cm9sbGVyLT4rTmFtaW5nU2VydmljZTogYQA1BWVOdXJzZXJ5CgARDS0-AB8OCm5vdGUgcmlnaHQgb2YgAD0NCiAgICBnZXQAgQEJU291cgAQByhwbGFudGVkIEdlcm1wbGFzbSkAKAduZXJhdGUADglMaXN0CmVuZCAAZAUAfRArUnVsZXNFbmdpbmU6IHJ1bgALBShuYW1lKQoAEQstPlJ1bGVMaXN0OlJ1bGU6UnVuAB4HAIE7BW92ZXIgABoIClJvb3ROYW1lClNlcGFyYXRvcgpQcmVmaXgKQ291bnQKU3VmZml4ClVuaXF1ZU5hbWUoREIgY2hlY2spAIEhCQB4BUxpc3QAdAYAgRsIbmV3IG5hbQAZBgCBEwkAgnIOABsJAIJNDwCBFgp1biA6IH43MDBtcwAIBXdpdGggAIEJBgCBAgYgOiA4NSBzZWMKUkVHSVNUUlkgUkVRVUlSRUQAgRgKCgoKCgoKCgo&s=rose)
 
-Advancing is hampered *only* by the unique name checking for Germplasm as is required in most systems. These candidate names should first be 'allocated' from a Name Registry that can discern for a batch of records up front as to whether a range of names are unique.
+Advancing is hampered **only** by the unique name checking for Germplasm as is required in most systems. These candidate names should first be 'allocated' from a Name Registry that can discern for a batch of records up front as to whether a range of names are unique.
 
 # Germplasm Search
 
