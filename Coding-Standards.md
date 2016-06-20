@@ -37,6 +37,10 @@ JSHint and JSCS validation could also be used in _Eclipse_ using plugins (jshint
 ### Recommended Reading
 * [JavaScript: The Good Parts by Douglas Crockford](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1)
 
+### Raising the bar
+* The good example is Ontology. It is written in `angular`, uses `gulp` for the build and `jasmine` for tests. It has 100% test coverage (and you can see the happy kitty when they pass ^_^)
+![hundredPercentTestCoverage](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/HappyJSRaindowKitty.png)
+
 ## CSS
 * CSS must be valid
 * Use meaningful class names. Don't use cryptic names that someone couldn't understand without an explanation.
