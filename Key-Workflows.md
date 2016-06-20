@@ -24,7 +24,7 @@ Key steps of database interaction:
 	  3 inserts into project (3 datasets)
 	161 inserts into projectprops (We only have one extra attribute STUDY_INSTITUTE = CIMMYT in settings tab)
 
-	3 inserts (cvterm id, name, definition definintion) for property name and 1 insert for attribute value, e.g. study name is stored with:
+	3 inserts (cvterm id, name, definition definintion) for property name and 1 insert for property value, e.g. study name is stored with:
 
 		insert into projectprop (project_id, rank, type_id, value) values (25007, 2, 1805, 'STUDY_NAME')					<-- 1805 = Study Detail
 		insert into projectprop (project_id, rank, type_id, value) values (25007, 2, 1060, 'Study - assigned (DBCV)')		<-- 1060 = Variable description
