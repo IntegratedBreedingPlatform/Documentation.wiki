@@ -83,10 +83,15 @@ Key steps of database interaction:
 
 For trial with 200 locations (each with one location attribute and one condition), 25 traits, 3 reps, 50 germplasm entries. One environment containing complete measurements = 150 x 25 = 3750 phenotypes.
 
+**Backend**
+
 * Average time spent on the backend : **37,577ms** (WorkbookBuilder). Breakdown of time spent:
    * TODO
+
+**UI**
 * Average time to render the page : **1.9 minutes**. Most of this time is spent in rendering the measurement data table UI.
 * After configuring **deferRender** property of data table, the time taken reduces down to **15 seconds**
+
 
 
 # Import Export Measurements
