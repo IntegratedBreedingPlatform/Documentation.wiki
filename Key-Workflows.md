@@ -86,7 +86,7 @@ For trial with 200 locations (each with one location attribute and one condition
 * Average time spent on the backend : **37,577ms** (WorkbookBuilder). Breakdown of time spent:
    * TODO
 * Average time to render the page : **1.9 minutes**. Most of this time is spent in rendering the measurement data table UI.
-* After configuring **deferRender* property of data table, the time taken reduces down to **15 seconds**
+* After configuring **deferRender** property of data table, the time taken reduces down to **15 seconds**
 
 
 # Import Export Measurements
