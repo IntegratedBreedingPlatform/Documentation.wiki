@@ -3,7 +3,7 @@
 
 ## Query Stats
 
-Core query stats for creating 200 Locations, with each environment having 1 environment property LOCATION_ABBR one environment condition SITE_SOIL_PH, 50 Germplasm entries, 3 replication, 25 Traits. No measurements.
+Core query stats for creating a trial with 50 Germplasm entries, 3 replication, 25 Traits, 200 Locations where each environment having 1 environment property LOCATION_ABBR one environment condition SITE_SOIL_PH. No measurements as we can not create measurements before first save.
 
 * Number of selects : 215,720  (214,026 of them are: select @@session.tx_read_only. Eliminated by adding useLocalSessionState=true in MySQL driver connection properties). So 1694 selects from BMS. 722 prepare select statements, 1448 execute selects.
 * Number of inserts : 151,934 (includes prepare statements)
