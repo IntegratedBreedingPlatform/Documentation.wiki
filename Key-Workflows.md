@@ -72,8 +72,24 @@ Key steps of database interaction:
 
 ![Timing Markers for Create Mega Trial](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/trial_creation_jamon_markers_average_of_12_megatrial_creation.png)
 
+## Profiling observations
+
+For trial with 200 locations (each with one location attribute and one condition), 25 traits, 3 reps, 50 germplasm entries. No phenotypes as there is no way to add phenotypes before first save.
+
+* Average time (of creating 12 mega trials) taken at the backend was **26,943ms**. Most of the time is spent in inserts related to observation units and their design related properties as it can be seen in query stats above.
+
 
 # Open Trial
+
+## Profiling observations
+
+For trial with 200 locations (each with one location attribute and one condition), 25 traits, 3 reps, 50 germplasm entries. One environment containing complete measurements = 150 x 25 = 3750 phenotypes.
+
+* Average time spent on the backend : **37,577ms** (WorkbookBuilder). Breakdown of time spent:
+   * TODO
+* Average time to render the page : **1.9 minutes**. Most of this time is spent in rendering the measurement data table.
+* After adding **deferRender: true* setting the time taken reduces to **15 seconds**
+
 
 # Import Export Measurements
 
