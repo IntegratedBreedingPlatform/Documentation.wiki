@@ -166,6 +166,11 @@ Below are a couple of class diagrams that provide a flavour for some key classes
 ![Ontology BMSAPI Study Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Study.jpg) 
 <a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Study.jpg" target="_blank">Study Classes Original Size.</a>
 
+# Transaction Management in the BMS
+![BMS Transaction Management Overview](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMS%20Transactions.jpeg) 
+<a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMS%20Transactions.jpeg" target="_blank">BMS Transaction Management Overview Original Size.</a>
+
+![High Level Overview of Tx in the BMS](https://www.gliffy.com/go/publish/image/10797521/L.png)
 # Database Schema
 See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation) page.
 
