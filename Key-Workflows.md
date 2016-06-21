@@ -74,9 +74,7 @@ Key steps of database interaction:
 
 ## Profiling observations
 
-For trial with 200 locations (each with one location attribute and one condition), 25 traits, 3 reps, 50 germplasm entries. No phenotypes as there is no way to add phenotypes before first save.
-
-* Average time (of creating 12 mega trials) taken at the backend was **26,943ms**. Most of the time is spent in inserts related to observation units and their design related properties as it can be seen in query stats above.
+* Average time (of creating 12 mega trials) spent at the backend was **26,943ms**. Most of the time is spent in inserts related to observation units and their design related properties as it can be seen in query stats above.
 
 
 # Open Trial
