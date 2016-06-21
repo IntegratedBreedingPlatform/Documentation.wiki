@@ -88,6 +88,123 @@ The BMS is littered with transformations, suggesting that we have
 * semi-generic structures that need filtering and refining
 The Breeding Method codes are found in the Methods tables, but the keys that identify these codes are varied and stored in the Ontology. Switching between ids, names and codes for Breeding Method at the plot level is costing us dearly in performance pitfalls in the code.
 
+## Open Trial Query Improvements
+
+Open trial performance can be further optimised by writing a complex query. Below is a query that retrieves all measurement related information for a very large trial in a couple of seconds.
+
+	set @sql = NULL;
+
+	SELECT 
+	    GROUP_CONCAT(DISTINCT 
+			CONCAT(
+				'Max(IF(cvterm_variable.name = ''',
+	            cvt.name,
+	            ''', ph.value, NULL)) AS ',
+	            cvt.name
+			)
+		 ) INTO @sql 
+	FROM
+	    projectprop pp
+	        INNER JOIN
+	    cvterm cvt ON cvt.name = pp.value
+	WHERE
+	    type_id = 1808
+	        AND project_id = (SELECT 
+	            p.project_id
+	        FROM
+	            project_relationship pr
+	                INNER JOIN
+	            project p ON p.project_id = pr.subject_project_id
+	        WHERE
+	            pr.object_project_id = 2007
+	                AND name LIKE '%PLOTDATA');
+	          
+
+	SET @sql = CONCAT('SELECT 
+	    nde.nd_experiment_id,
+	    gl.description AS TRIAL_INSTANCE,
+	    (SELECT 
+	            iispcvt.definition
+	        FROM
+	            stockprop isp
+	                INNER JOIN
+	            cvterm ispcvt ON ispcvt.cvterm_id = isp.type_id
+	                INNER JOIN
+	            cvterm iispcvt ON iispcvt.cvterm_id = isp.value
+	        WHERE
+	            isp.stock_id = s.stock_id
+	                AND ispcvt.name = ''ENTRY_TYPE'') ENTRY_TYPE,
+	    s.dbxref_id AS GID,
+	    s.name DESIGNATION,
+	    s.uniquename ENTRY_NO,
+	    (SELECT 
+	            isp.value
+	        FROM
+	            stockprop isp
+	                INNER JOIN
+	            cvterm ispcvt1 ON ispcvt1.cvterm_id = isp.type_id
+	        WHERE
+	            isp.stock_id = s.stock_id
+	                AND ispcvt1.name = ''SEED_SOURCE'') SEED_SOURCE,
+	    (SELECT 
+	            ndep.value
+	        FROM
+	            nd_experimentprop ndep
+	                INNER JOIN
+	            cvterm ispcvt ON ispcvt.cvterm_id = ndep.type_id
+	        WHERE
+	            ndep.nd_experiment_id = ep.nd_experiment_id
+	                AND ispcvt.name = ''REP_NO'') REP_NO,
+	    (SELECT 
+	            ndep.value
+	        FROM
+	            nd_experimentprop ndep
+	                INNER JOIN
+	            cvterm ispcvt ON ispcvt.cvterm_id = ndep.type_id
+	        WHERE
+	            ndep.nd_experiment_id = ep.nd_experiment_id
+	                AND ispcvt.name = ''PLOT_NO'') PLOT_NO,',@sql,
+
+	 '               FROM
+	    Project p
+	        INNER JOIN
+	    project_relationship pr ON p.project_id = pr.subject_project_id
+	        INNER JOIN
+	    nd_experiment_project ep ON pr.subject_project_id = ep.project_id
+	        INNER JOIN
+	    nd_experiment nde ON nde.nd_experiment_id = ep.nd_experiment_id
+	        INNER JOIN
+	    nd_geolocation gl ON nde.nd_geolocation_id = gl.nd_geolocation_id
+	        INNER JOIN
+	    nd_experiment_stock es ON ep.nd_experiment_id = es.nd_experiment_id
+	        INNER JOIN
+	    Stock s ON s.stock_id = es.stock_id
+	                LEFT JOIN
+	    nd_experiment_phenotype neph ON neph.nd_experiment_id = nde.nd_experiment_id
+	            LEFT JOIN
+	    phenotype ph ON neph.phenotype_id = ph.phenotype_id
+	           LEFT JOIN
+	    cvterm cvterm_variable ON cvterm_variable.cvterm_id = ph.observable_id   
+	  
+	WHERE
+	    p.project_id = (Select p.project_id from project_relationship pr
+	INNER JOIN project p on p.project_id = pr.subject_project_id
+	where (pr.object_project_id = 2007 and name LIKE ''%PLOTDATA''))
+	GROUP BY nde.nd_experiment_id, TRIAL_INSTANCE, ENTRY_TYPE, SEED_SOURCE, REP_NO, PLOT_NO
+		
+	');
+	                
+
+	PREPARE stmt FROM @sql;
+	EXECUTE stmt;
+	DEALLOCATE PREPARE stmt;
+	 
+	# SHOW VARIABLES;
+	#
+
+Obviously, this query can be further optimised but provides a flavour of what's possible by optimising our query.
+
+
 # Advance
 
 ![Advance Nursery Sequence Diagram] (https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQWR2YW5jaW5nIFNlcXVlbmNlCgoACgpDb250cm9sbGVyLT4rTmFtaW5nU2VydmljZTogYQA1BWVOdXJzZXJ5CgARDS0-AB8OCm5vdGUgcmlnaHQgb2YgAD0NCiAgICBnZXQAgQEJU291cgAQByhwbGFudGVkIEdlcm1wbGFzbSkAKAduZXJhdGUADglMaXN0CmVuZCAAZAUAfRArUnVsZXNFbmdpbmU6IHJ1bgALBShuYW1lKQoAEQstPlJ1bGVMaXN0OlJ1bGU6UnVuAB4HAIE7BW92ZXIgABoIClJvb3ROYW1lClNlcGFyYXRvcgpQcmVmaXgKQ291bnQKU3VmZml4ClVuaXF1ZU5hbWUoREIgY2hlY2spAIEhCQB4BUxpc3QAdAYAgRsIbmV3IG5hbQAZBgCBEwkAgnIOABsJAIJNDwCBFgp1biA6IH43MDBtcwAIBXdpdGggAIEJBgCBAgYgOiA4NSBzZWMKUkVHSVNUUlkgUkVRVUlSRUQAgRgKCgoKCgoKCgo&s=rose)
