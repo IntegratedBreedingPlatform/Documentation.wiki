@@ -85,14 +85,22 @@ For trial with 200 locations (each with one location attribute and one condition
 
 **Backend**
 
-* Average time spent on the backend : **37,577ms** (WorkbookBuilder). Breakdown of time spent:
-   * TODO
+* Average time spent on the backend : **38,505ms** (WorkbookBuilder). Breakdown of time spent:
+   * **14,429ms** (~37%) spent in processing to handle "special" variables that represent Breeding Methods. 
+   * Large remaining portion spent on retrieving observation units (nd_experiment) germplasm (stock) and related join tables and generic properties tables. Query volume is directly proportional to number of observation units with multiple extra rows per unit as meta data in props table.
 
 **UI**
 * Average time to render the page : **1.9 minutes**. Most of this time is spent in rendering the measurement data table UI.
 * After configuring **deferRender** property of data table, the time taken reduces down to **15 seconds**
 
+## Recommendations for discussion
 
+* Fix the modelling of Breeding Methods as ontology variables.
+* Do not load information about all observation units, traits and phenotypes on screen. Currently this is being done to display the entire measurements table on screen which is a major contributor to performance issues with large trials.
+  * Limit the number of observation units displayed. 
+  * Consider server side pagination. Sorting by traits with server side pagination is going to be extremely complicated with current schema structure.
+  * Only show certain number of observations and associated phenotypes on screen. Beyond a fixed limit, use excel export to see all data. Depends on how the breeders actually want to interact with and use the whole trial data.
+  * Consider a completely different way of visualising the measurement table data. 
 
 # Import Export Measurements
 
