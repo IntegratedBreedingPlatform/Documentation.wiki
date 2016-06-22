@@ -36,7 +36,7 @@ Key categories of database inserts:
 		insert into projectprop (project_id, rank, type_id, value) values (25007, 2, 1070, '8005')							<-- 1070 = Standardvariableid
 		insert into projectprop (project_id, rank, type_id, value) values (25007, 2, 8005, 'Mega Trial 764')				<-- 8005 = STUDY_NAME
 
-3) Create observation unit/plots (nd_experiment and phenotype) records. **MAJOR HOTSPOT**
+3) Create observation unit (plots) and related information records. **MAJOR HOTSPOT**
 
 	200 inserts for the SITE_SOIL_PH value for each environment condition
 		insert into phenotype (assay_id, attr_id, cvalue_id, name, observable_id, uniquename, value, phenotype_id) values (NULL, NULL, NULL, '8270', 8270, NULL, '6', 500)  <-- 8270 = SITE_SOIL_PH
