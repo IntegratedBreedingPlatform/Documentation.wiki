@@ -89,6 +89,7 @@ Query stats:
   *  65 selects from `nd_experiment_phenotype` (join table to get to plot's phenotypes) batch of 500 phenotype units at a time.
   *  65 selects from `nd_experiment_stock` (join table to get plot's germplasm info) batch of 500 as well.
   * 200 selects from `nd_geolocationprop`  - this can be easily reduced by adding batch loading.
+  *  88 selects to `cvterm` and related tables.
   * Other minor queries for stock, stockprop, project, projectprop, user etc. tables
 
 ## JAMon Timing markers
