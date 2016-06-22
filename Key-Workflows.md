@@ -85,9 +85,9 @@ Query stats:
 * Total select queries executed: 1241. Of these 527 are preparing the select statements and 617 of them are actual execution of selects. 43 other queries e.g connection pool test queries (Select 1).
 * Of the 617 selects:
   *  68 selects from `nd_experiment` batched for 500 rows at a time to load 30000 observation units.
-  *  65 selects from `nd_experimentprop` table to load the experiment properties (design coordinates). Batched for 500 experiments per query.
+  *  65 selects from `nd_experimentprop` table to load the experiment properties (design coordinates). Batched for 500 experiments per query. There are a total of 60000 props for our mega trial.
   *  65 selects from `nd_experiment_phenotype` (join table to get to plot's phenotypes) batch of 500 phenotype units at a time.
-  *  65 selects from `nd_experiment_stock` (join table to get plot's germplasm info) batch of 500 as well.
+  *  65 selects from `nd_experiment_stock` (join table to get plot's germplasm info) batch of 500 as well. There are a total of 30000 records in this table for our mega trial.
   * 200 selects from `nd_geolocationprop`  - this can be easily reduced by adding batch loading.
   *  88 selects to `cvterm` and related tables.
   * Other minor queries for stock, stockprop, project, projectprop, user etc. tables
