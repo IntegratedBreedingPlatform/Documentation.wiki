@@ -1,7 +1,7 @@
 # Create Trial
 ![Open Trial Sequence Diagram](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQ3JlYXRlIFRyaWFsIFdvcmtmbG93CgpVc2VySW50ZXJmYWNlLT4rACEGACEFQ29udHJvbGxlcjoAMQ0Kbm90ZSByaWdodCBvZgBSBwAhEUluaXQgc2Vzc2lvbiBvYmplY3QgXG4gVXNlclNlbGVjdGlvbgoAWRUtLT4tAIEKDTogRGlzcGxheSBJbnB1dCBTY3JlZW4AgSoSSW1wb3J0R2VybXBsYXNtTGlzdACBOAwAcQYgABcJIExpc3QAgT4PACMgdG9yZSBpbgCBOCEAbh0AgUYbAIIVBmVkAIEWBgCDDRFNYW5hZ2VTZXR0aW5ncwCDFQxBZGQgRW52aXJvbm1lbnQgVmFyaWFibGUgKG4gdGltZXMpAIMoDwAxGgCBPCkAdhgAgyYbYWRkZWQgdgCBFgcAgS8yAIFXCUNvbmRpdGlvbgCBWQgAWoEGZQCCeAtjAIEaCQCBcQUAgx4wVHJhaXRzAIIrgRUAgRUGAIgrEkV4cERlc2lnbgCILwxHZW5lcmF0ZSBFeHBlcmltZW50YWwgACIGAIg8DwArFQCGSykAaxMAiDAbbWVhc3VyZQCGKAV0AIR3FgCJdRdTdWJtaXQgY29sAIclB3QAik8FaW5mb3JtYQCJUwUAiX0lAIgkKQCJfihTdWNjZXNzIHNpZ25hbACJbzFGaW5hbCBTYXZlAIkgHz4rRGF0YWJhc2VQZXJzaXN0ZW5jZVNlcnZpY2VzOiAADgcKAAobLT4tAIsOHwBTB2FuY2UgcwCBUgZmdWwAeSAAgXMfAI1eD09wZW4AjVkRUmVkaXJlY3QgdG8gb3BlbiB0aGUgYwCOOAUAg2MHCg&s=roundgreen)
 
-**NOTE** following observations were made on BMS running on MAC OSX machine with 8GB RAM, 2.4 GHz Intel i7 machine with Mock (in memory randomizer) design engine as opposed to the VSNi Windows design engine. Stats will vary on different platforms. Stats will vary significantly when using VSNi BreedingView design engine. 
+**NOTE** following observations were made on BMS running on MAC OSX machine with 8GB RAM, 2.4 GHz Intel i7 machine with Mock (in memory randomizer) design engine as opposed to the VSNi Windows design engine. Stats will vary on different platforms. Stats will vary significantly when using VSNi BreedingView design engine. Work in progress to profile with Windows environment and VSNi design engine.
 
 ## Profiling observations
 
