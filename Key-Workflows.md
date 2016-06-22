@@ -79,6 +79,9 @@ Key steps of database interaction:
 
 # Open Trial
 
+## JAMon Timing markers
+![OpenTrialJamonStats](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/OpenMegaTrial_AverageOf_5_Attempts_MoreDetailed.png)
+
 ## Profiling observations
 
 For trial with 200 locations (each with one location attribute and one condition), 25 traits, 3 reps, 50 germplasm entries. One environment containing complete measurements = 150 x 25 = 3750 phenotypes.
