@@ -111,7 +111,7 @@ For trial with 200 locations (each with one location attribute and one condition
 
 ## Recommendations for discussion
 
-* Fix the modelling of Breeding Methods as ontology variables.
+* Fix the modelling of Breeding Methods as ontology variables (after fixing this average backend time drops to ~25 Sec).
 * Do not load information about all observation units, traits and phenotypes on screen. Currently this is being done to display the entire measurements table on screen which is a major contributor to performance issues with large trials.
   * Limit the number of observation units displayed. 
   * Consider server side pagination. Sorting by traits with server side pagination is going to be extremely complicated with current schema structure.
