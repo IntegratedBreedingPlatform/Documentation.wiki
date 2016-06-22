@@ -3,17 +3,18 @@
 
 ## Profiling observations
 
-* Average time (of creating 12 mega trials) spent at the backend was **26,943ms**. Most of the time is spent in inserts related to observation units and their design related properties as it can be seen in query stats below.
+Defining **Mega Trial** as trial with 50 Germplasm entries, 3 replications, 25 Traits, 200 Locations with each location having one location property LOCATION_ABBR and one condition SITE_SOIL_PH. No measurements as we can not create measurements before first save.
+
+The average time (of creating 12 mega trials) spent at the backend was **26,943ms**. Most of the time is spent in inserts related to observation units (`nd_experiment` table) and their design related properties (`nd_experimentprop` table). See the query stats below for details.
 
 ## Query Stats
 
-Core query stats for creating a trial with 50 Germplasm entries, 3 replications, 25 Traits, 200 Locations with each location having one location property LOCATION_ABBR and one condition SITE_SOIL_PH. No measurements as we can not create measurements before first save.
+Core query stats for creating mega trial:
 
 * Number of selects : 215,720  (214,026 of them are: select @@session.tx_read_only. Eliminated by adding useLocalSessionState=true in MySQL driver connection properties). So 1694 selects from BMS. 722 prepare select statements, 1448 execute selects.
 * Number of inserts : 151,934 (includes prepare statements)
 
-
-Key steps of database interaction:
+Key categories of database inserts:
 
 1) Create trial environment/instance/location (nd_geolocation/nd_geolocationprop) records. 4 inserts per environment as below. **Total 800 inserts**.
 
