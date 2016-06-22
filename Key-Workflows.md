@@ -1,6 +1,10 @@
 # Create Trial
 ![Open Trial Sequence Diagram](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQ3JlYXRlIFRyaWFsIFdvcmtmbG93CgpVc2VySW50ZXJmYWNlLT4rACEGACEFQ29udHJvbGxlcjoAMQ0Kbm90ZSByaWdodCBvZgBSBwAhEUluaXQgc2Vzc2lvbiBvYmplY3QgXG4gVXNlclNlbGVjdGlvbgoAWRUtLT4tAIEKDTogRGlzcGxheSBJbnB1dCBTY3JlZW4AgSoSSW1wb3J0R2VybXBsYXNtTGlzdACBOAwAcQYgABcJIExpc3QAgT4PACMgdG9yZSBpbgCBOCEAbh0AgUYbAIIVBmVkAIEWBgCDDRFNYW5hZ2VTZXR0aW5ncwCDFQxBZGQgRW52aXJvbm1lbnQgVmFyaWFibGUgKG4gdGltZXMpAIMoDwAxGgCBPCkAdhgAgyYbYWRkZWQgdgCBFgcAgS8yAIFXCUNvbmRpdGlvbgCBWQgAWoEGZQCCeAtjAIEaCQCBcQUAgx4wVHJhaXRzAIIrgRUAgRUGAIgrEkV4cERlc2lnbgCILwxHZW5lcmF0ZSBFeHBlcmltZW50YWwgACIGAIg8DwArFQCGSykAaxMAiDAbbWVhc3VyZQCGKAV0AIR3FgCJdRdTdWJtaXQgY29sAIclB3QAik8FaW5mb3JtYQCJUwUAiX0lAIgkKQCJfihTdWNjZXNzIHNpZ25hbACJbzFGaW5hbCBTYXZlAIkgHz4rRGF0YWJhc2VQZXJzaXN0ZW5jZVNlcnZpY2VzOiAADgcKAAobLT4tAIsOHwBTB2FuY2UgcwCBUgZmdWwAeSAAgXMfAI1eD09wZW4AjVkRUmVkaXJlY3QgdG8gb3BlbiB0aGUgYwCOOAUAg2MHCg&s=roundgreen)
 
+## Profiling observations
+
+* Average time (of creating 12 mega trials) spent at the backend was **26,943ms**. Most of the time is spent in inserts related to observation units and their design related properties as it can be seen in query stats below.
+
 ## Query Stats
 
 Core query stats for creating a trial with 50 Germplasm entries, 3 replications, 25 Traits, 200 Locations with each location having one location property LOCATION_ABBR and one condition SITE_SOIL_PH. No measurements as we can not create measurements before first save.
@@ -71,10 +75,6 @@ Key steps of database interaction:
 ## JAMon Timing markers
 
 ![Timing Markers for Create Mega Trial](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/trial_creation_jamon_markers_average_of_12_megatrial_creation.png)
-
-## Profiling observations
-
-* Average time (of creating 12 mega trials) spent at the backend was **26,943ms**. Most of the time is spent in inserts related to observation units and their design related properties as it can be seen in query stats above.
 
 
 # Open Trial
