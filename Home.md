@@ -5,6 +5,8 @@ Welcome to the BMS Documentation wiki!
 ## Technical Overview
 * [Technical Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Overview)
 * [Database Schema Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation)
+* [Powerpoint presentation providing an overview of translating user space field book to the DB model] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/BMS%20DMS.pptx)
+* [Word document providing a detailed description of translating user space field book to the DB model](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/Phenotyping%20Data%20Management%20System%20V3%20-%20Overview.docx)
 
 ## Development Processes Documentation
 * [Development Process Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Development-Process-Overview)
