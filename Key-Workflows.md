@@ -7,8 +7,8 @@ Defining **Mega Trial** as trial with 50 Germplasm entries, 3 replications, 25 T
 
 There are two major areas where most of the backend time is spent:
 
-* Experimental design: Takes an average of **38,552 ms** for generating randomised complete blocak design for 200 environments. Currently, the VSNi BVDesign engine windows process is invoked for each environment in loop.
-* Insert Trial Data Records: Average time spent at the backend for saving to database, was **26,943ms**. Most of the time is spent in inserts related to observation units (`nd_experiment` table) and their design related properties (`nd_experimentprop` table). See the query stats below for details.
+* Experimental design: Takes an average of **38,552 ms** for generating randomized complete block design for 200 environments. BMS spawns VSNI BVDesign engine Windows executable in loop for each environment which is indeed time consuming. Design per location might be a limitation of the VSNI engine, we are not entirely certain.
+* Insert Trial Data Records: Average time spent at the backend for saving trial data to database, was **26,943ms**. Most of the time is spent in inserts related to observation units (`nd_experiment` table) and their design related properties (`nd_experimentprop` table). See the query stats below for details.
 
 ## Query Stats
 
