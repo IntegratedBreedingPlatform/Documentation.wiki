@@ -1,13 +1,14 @@
 # Create Trial
 ![Open Trial Sequence Diagram](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQ3JlYXRlIFRyaWFsIFdvcmtmbG93CgpVc2VySW50ZXJmYWNlLT4rACEGACEFQ29udHJvbGxlcjoAMQ0Kbm90ZSByaWdodCBvZgBSBwAhEUluaXQgc2Vzc2lvbiBvYmplY3QgXG4gVXNlclNlbGVjdGlvbgoAWRUtLT4tAIEKDTogRGlzcGxheSBJbnB1dCBTY3JlZW4AgSoSSW1wb3J0R2VybXBsYXNtTGlzdACBOAwAcQYgABcJIExpc3QAgT4PACMgdG9yZSBpbgCBOCEAbh0AgUYbAIIVBmVkAIEWBgCDDRFNYW5hZ2VTZXR0aW5ncwCDFQxBZGQgRW52aXJvbm1lbnQgVmFyaWFibGUgKG4gdGltZXMpAIMoDwAxGgCBPCkAdhgAgyYbYWRkZWQgdgCBFgcAgS8yAIFXCUNvbmRpdGlvbgCBWQgAWoEGZQCCeAtjAIEaCQCBcQUAgx4wVHJhaXRzAIIrgRUAgRUGAIgrEkV4cERlc2lnbgCILwxHZW5lcmF0ZSBFeHBlcmltZW50YWwgACIGAIg8DwArFQCGSykAaxMAiDAbbWVhc3VyZQCGKAV0AIR3FgCJdRdTdWJtaXQgY29sAIclB3QAik8FaW5mb3JtYQCJUwUAiX0lAIgkKQCJfihTdWNjZXNzIHNpZ25hbACJbzFGaW5hbCBTYXZlAIkgHz4rRGF0YWJhc2VQZXJzaXN0ZW5jZVNlcnZpY2VzOiAADgcKAAobLT4tAIsOHwBTB2FuY2UgcwCBUgZmdWwAeSAAgXMfAI1eD09wZW4AjVkRUmVkaXJlY3QgdG8gb3BlbiB0aGUgYwCOOAUAg2MHCg&s=roundgreen)
 
-**NOTE** following observations were made on BMS running on MAC OSX machine with 8GB RAM, 2.4 GHz Intel i7 machine with Mock (in memory randomizer) design engine as opposed to the VSNi Windows design engine. Stats will vary on different platforms. Stats will vary significantly when using VSNi BreedingView design engine. Work in progress to profile with Windows environment and VSNi design engine.
-
 ## Profiling observations
 
 Defining **Mega Trial** as trial with 50 Germplasm entries, 3 replications, 25 Traits, 200 Locations with each location having one location property LOCATION_ABBR and one condition SITE_SOIL_PH. No measurements as we can not create measurements before first save.
 
-The average time (of creating 12 mega trials) spent at the backend was **26,943ms**. Most of the time is spent in inserts related to observation units (`nd_experiment` table) and their design related properties (`nd_experimentprop` table). See the query stats below for details.
+There are two major areas where most of the backend time is spent:
+
+* Experimental design: Takes an average of **38,552 ms** for generating randomised complete blocak design for 200 environments. Currently, the VSNi BVDesign engine windows process is invoked for each environment in loop.
+* Insert Trial Data Records: Average time spent at the backend for saving to database, was **26,943ms**. Most of the time is spent in inserts related to observation units (`nd_experiment` table) and their design related properties (`nd_experimentprop` table). See the query stats below for details.
 
 ## Query Stats
 
@@ -77,6 +78,9 @@ Key categories of database inserts:
 
 ## JAMon Timing markers
 
+* On Windows environment with VSNi BVDesign engine:
+![JamonMarkersWindowsWithBVDesign](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/google_cloud_windows_server_timings_1_mega_trial.png)
+* On Mac OSX with mocked design engine (hence the design generation part shows low timings)
 ![Timing Markers for Create Mega Trial](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/trial_creation_jamon_markers_average_of_12_megatrial_creation.png)
 
 
