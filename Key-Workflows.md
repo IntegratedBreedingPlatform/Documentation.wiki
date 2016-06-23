@@ -78,9 +78,9 @@ Key categories of database inserts:
 
 ## JAMon Timing markers
 
-* On Windows environment with VSNi BVDesign engine:
+* On Windows environment (Quad Core 16GB RAM on Google Cloud) with VSNi BVDesign engine:
 ![JamonMarkersWindowsWithBVDesign](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/google_cloud_windows_server_timings_1_mega_trial.png)
-* On Mac OSX with mocked design engine (hence the design generation part shows low timings)
+* On Mac OSX (2.4 GHz, 8GB RAM) with mocked design engine (hence the design generation part shows low timings)
 ![Timing Markers for Create Mega Trial](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/trial_creation_jamon_markers_average_of_12_megatrial_creation.png)
 
 
