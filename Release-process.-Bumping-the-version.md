@@ -8,7 +8,7 @@
 * Run the build.
 * Go to git and check that the tag was created.
 
-![](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/TaggingBumpingVersion.png)
+![](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/TaggingBumpingVersion1.png)
 
 ## Step 2. Bumping the version
 
