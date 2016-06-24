@@ -141,7 +141,9 @@ The Breeding Method codes are found in the Methods tables, but the keys that ide
 
 Open trial performance can be further optimised by writing a complex query. Below is a query that retrieves all measurement related information for a very large trial in a couple of seconds.
 
-	set @sql = NULL;
+        SET SESSION group_concat_max_len = 1000000;
+	
+        set @sql = NULL;
 
 	SELECT 
 	    GROUP_CONCAT(DISTINCT 
