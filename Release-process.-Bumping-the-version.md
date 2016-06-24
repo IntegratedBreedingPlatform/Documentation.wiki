@@ -19,6 +19,10 @@
 * Go to git and check that the version was changed in pom files and committed to master.
 
 ## Step 3. Deploying to UAT server
+* Go to [Jenkins](http://ci.leafnode.io/jenkins/).
+* Search for the build named **BMS-Flexi-Windows-Deploy**.
+* Run the build with parameters, enter Amazon UAT server credentials.
+* Make sure the build has passed. Resolve any problems. Open the link to the application on the UAT server, login, check that everything is ok.
 
 ## Step 4. Delivering zip files
 
