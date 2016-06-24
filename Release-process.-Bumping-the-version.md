@@ -27,7 +27,7 @@
 * Run the build.
 * Go to the run build -> Allocate node: Start -> Workspace
 * Download 2 zip files (e.g. _4.0.0.BETA.12-cimmyt.zip_ and _4.0.0.BETA.12-release.zip_)
-* Unpack the zip locally, check the revision to make sure that it is the right one.
+* Unpack the zip locally, check the revision version number to make sure that it is the right one.
 * Open CyberDuck to access amazon server. Connect to Amazon S3 server.
 * Go to the folder **Leafnode/installerdata/[version_number]**. Copy https links to the zips with right click.
 * Go to the confluence page - [https://leafnode.atlassian.net/wiki/display/GCP/BMS+Installer+Version+Tracking](https://leafnode.atlassian.net/wiki/display/GCP/BMS+Installer+Version+Tracking)
