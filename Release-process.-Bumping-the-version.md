@@ -10,29 +10,29 @@
 
 ![](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/TaggingBumpingVersion1.png)
 
-## Step 2. Bumping the version
+## Step 2a. Deploying to UAT server
+* Go to [Jenkins](http://ci.leafnode.io/jenkins/).
+* Search for the build named **BMS-Flexi-Windows-Deploy**.
+* Run the build with parameters, enter Amazon UAT server credentials.
+* Make sure the build has passed. Resolve any problems. Open the link to the application on the UAT server, login, check that everything is ok.
+
+## Step 2b. Delivering zip files
+
+* Go to [Jenkins](http://ci.leafnode.io/jenkins/).
+* Search for the build named **BMS-CREATE-ZIP**.
+* Build with parameters twice (for release and cimmyt profiles).
+* Go to the ran build -> Pipeline Steps -> Allocate node: Start -> Workspace
+* Download 2 zip files (e.g. _4.0.0.BETA.12-cimmyt.zip_ and _4.0.0.BETA.12-release.zip_)
+* Unpack the zip locally as well as key WAR files inside. Open MANIFEST.MF and compare the git revision number against what is expected.
+* Open CyberDuck to access amazon server. Connect to Amazon S3 server.
+* Go to the folder **Leafnode/installerdata/[version_number]**. Copy https links to the zips with right click.
+* Go to the confluence page - [https://leafnode.atlassian.net/wiki/display/GCP/BMS+Installer+Version+Tracking](https://leafnode.atlassian.net/wiki/display/GCP/BMS+Installer+Version+Tracking)
+* Add the info about the new version as per template. Add the https links to the files.
+
+## Step 3. Bumping the version
 
 * Go to [Jenkins](http://ci.leafnode.io/jenkins/). 
 * Search for the build named **BMS-BUMP-VERSION-NUMBER**.
 * Select Build with Parameters and input the **oldVersion** and **newVersion** parameters. For example, _4.0.0.BETA.12_ and _4.0.0.BETA.13_.
 * Run the build.
 * Go to git and check that the version was changed in pom files and committed to master.
-
-## Step 3. Deploying to UAT server
-* Go to [Jenkins](http://ci.leafnode.io/jenkins/).
-* Search for the build named **BMS-Flexi-Windows-Deploy**.
-* Run the build with parameters, enter Amazon UAT server credentials.
-* Make sure the build has passed. Resolve any problems. Open the link to the application on the UAT server, login, check that everything is ok.
-
-## Step 4. Delivering zip files
-
-* Go to [Jenkins](http://ci.leafnode.io/jenkins/).
-* Search for the build named **BMS-CREATE-ZIP**.
-* Run the build.
-* Go to the run build -> Allocate node: Start -> Workspace
-* Download 2 zip files (e.g. _4.0.0.BETA.12-cimmyt.zip_ and _4.0.0.BETA.12-release.zip_)
-* Unpack the zip locally, check the revision version number to make sure that it is the right one.
-* Open CyberDuck to access amazon server. Connect to Amazon S3 server.
-* Go to the folder **Leafnode/installerdata/[version_number]**. Copy https links to the zips with right click.
-* Go to the confluence page - [https://leafnode.atlassian.net/wiki/display/GCP/BMS+Installer+Version+Tracking](https://leafnode.atlassian.net/wiki/display/GCP/BMS+Installer+Version+Tracking)
-* Add the info about the new version as per template. Add the https links to the files.
