@@ -1,22 +1,14 @@
 # Release process
 
-## Step 1. Tagging the previous version which was released to the client
-
-* Go to [Jenkins](http://ci.leafnode.io/jenkins/). 
-* Search for the build named **BMS-TAG-RELEASE**.
-* Select Build with Parameters and input the version which you want to tag (version released to the client). For example, _4.0.0.BETA.12_.
-* Run the build.
-* Go to git and check that the tag was created.
-
 ![](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/TaggingBumpingVersion1.png)
 
-## Step 2a. Deploying to UAT server
+## Step 1. Deploying to UAT server
 * Go to [Jenkins](http://ci.leafnode.io/jenkins/).
 * Search for the build named **BMS-Flexi-Windows-Deploy**.
 * Run the build with parameters, enter Amazon UAT server credentials.
 * Make sure the build has passed. Resolve any problems. Open the link to the application on the UAT server, login, check that everything is ok.
 
-## Step 2b. Delivering zip files
+## Step 2. Delivering zip files
 
 * Go to [Jenkins](http://ci.leafnode.io/jenkins/).
 * Search for the build named **BMS-CREATE-ZIP**.
@@ -29,7 +21,16 @@
 * Go to the confluence page - [https://leafnode.atlassian.net/wiki/display/GCP/BMS+Installer+Version+Tracking](https://leafnode.atlassian.net/wiki/display/GCP/BMS+Installer+Version+Tracking)
 * Add the info about the new version as per template. Add the https links to the files.
 
-## Step 3. Bumping the version
+# Post-Release process
+## Step 1. Tagging the previous version which was released to the client
+
+* Go to [Jenkins](http://ci.leafnode.io/jenkins/). 
+* Search for the build named **BMS-TAG-RELEASE**.
+* Select Build with Parameters and input the version which you want to tag (version released to the client). For example, _4.0.0.BETA.12_.
+* Run the build.
+* Go to git and check that the tag was created.
+
+## Step 2. Bumping the version
 
 * Go to [Jenkins](http://ci.leafnode.io/jenkins/). 
 * Search for the build named **BMS-BUMP-VERSION-NUMBER**.
