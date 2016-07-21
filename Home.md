@@ -34,3 +34,4 @@ Welcome to the BMS Documentation wiki!
 
 ## Installation an Deployment
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
+* [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
