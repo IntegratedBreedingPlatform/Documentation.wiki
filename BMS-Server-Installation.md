@@ -19,23 +19,23 @@ Single server installation requires a Windows based machine. In order to be perf
 * Run the executable. This installer will install the BMS into the C:\\BMS4 directory and we recommend for now to accept this default.
 * Choose the crops you would like to administer. For CIMMYT, wheat will be first selected. Maize is an option as well. Do not install crops you do not need, as this will consume extra computer resource. Extra crops can be installed later.
 
-Akhil Mehra > BMS Server Installation > Screen 1.PNG
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Screen%201.png)
 
 * The installer will ask you to disable a firewall for port 48080 even if you already have. Ignore if the prompt and press OK if the port is available.
 
-Akhil Mehra > BMS Server Installation > CaptureMySQLOK.PNG
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/CaptureMySQLOK.png)
 
 * The installer will install DB schema and software.
 
-Akhil Mehra > BMS Server Installation > CreateWheat.PNG
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/CreateWheat.png)
 
 * The installer will ask if you want to start the BMS - **DO NOT SELECT THIS CHECKBOX!** The Tomcat Web Server should be now running as a service. This is a redundant option we will remove from the installer.
 
-Akhil Mehra > BMS Server Installation > DoNotClick.PNG
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/DoNotClick.png)
 
 * Check that the service is running
 
-Akhil Mehra > BMS Server Installation > TomcatService.PNG
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Tomcat%20Service%20Configuration.png)
 
 * Access the BMS here to establish it is running - [http://localhost:48080/ibpworkbench/main/](http://localhost:48080/ibpworkbench/main/)
 
@@ -44,7 +44,7 @@ Akhil Mehra > BMS Server Installation > OpenBrowser.PNG
 ##BMS Memory Settings 
 Post installation navigate to the **BMSTomcatw.exe** file. This file can be found at **C:\BMS4\infrastructure\tomcat\bin\**. Please double click on the **BMSTomcatw.exe**. Note this is a wrapper around the **BMS Tomcat** service created and can be used to further configure the service.
 
-Akhil Mehra > BMS Server Installation > Tomcat Service Configuration.PNG 
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/OpenBrowser.png)
 
 We need configure Java heap size. To do this please navigate to Java tab and increase the **maximum memory pool size** from 4096 to **8192**.
 
@@ -76,7 +76,7 @@ If you do choose the multi server installation please leave the the MySQL instal
 
 Post installation navigate to the **BMSTomcatw.exe** file. This file can be found at **C:\BMS4\infrastructure\tomcat\bin\**. Please double click on the **BMSTomcatw.exe**. Note this is a wrapper around the **BMS Tomcat** service created and can be used to further configure the service.
 
-Akhil Mehra > BMS Server Installation > Tomcat Service Configuration.PNG 
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Tomcat%20Service%20Configuration.png)G 
 
 We need configure Java heap size. To do this please navigate to Java tab and increase the **maximum memory pool size** from 4096 to 16384.
 
