@@ -20,49 +20,52 @@ These records should have the program UUID that refers to the program they belon
 
 Each dataset is most efficiently identified by a suffix to the Dataset name. The system looks for :
 
-•	Study Dataset : identified always by Id
-•	Trial Dataset : suffix “–ENVIRONMENT”
-•	Measurement Dataset : suffix “-PLOTDATA”
+* Study Dataset : identified always by Id
+* Trial Dataset : suffix “–ENVIRONMENT”
+* Measurement Dataset : suffix “-PLOTDATA”
 
 If these suffices are not found, then the BMS will travel to DB to fetch the Dataset Type, and will look for the following values
 
-•	Trial Dataset : cvterm_id = 10080
-•	Measurement Dataset : cvterm_id = 10090
-*** means dataset is also recognised as 10070, but not in the opening of a Nursery/Trial for edit
+* Trial Dataset : cvterm_id = **10080**
+* Measurement Dataset : cvterm_id = **10090**
+
+NOTE: the means dataset is also recognised as **10070**, but not in the opening of a Nursery/Trial for edit
 
 If possible, using the name identification successfully will improve performance. The system is, however OK to search for dataset type in the projectprop table.
 
 If neither of these methods are successful, then the BMS will return an exception to the user.
 
-How Datasets Are Created 
-(we can only imagine this is what the Software expects in return)
+## How Datasets Are Created 
+### (we can only imagine this is what the Software expects in return)
 
 The datasets are essentially group of variables prepared in such a way for analysis
 
 You can see the screenshot below describes which variables get stored in the DB and which dataset these variables are housed.
 
- 
+> variables.png
 
 *** note and apologies that CT_C is noted here as a Condition, when it is in fact a Trait. Example only.
 
-
 Here we have examples of all three datasets that the Nursery Manager stores – you will be able to see the added variables and the default variables in the dataset defined by the projectprop table for a particular project.
 
-Example Datasets
+## Example Datasets
 
-Projects
+### Projects
 
- 
+> projects.png 
 
-Study (basic) Dataset
+### Study (basic) Dataset
 
 See in highlight that values for this dataset are stored directly in the projectprop table
 
-projectprop_id	project_id	type_id	value	rank
-26197	25035	1060	Study type - assigned (type)	1
-26198	25035	1070	8070	1
-26199	25035	8070	10000	1
-26196	25035	1805	STUDY_TYPE	1
+| projectprop_id  | project_id | type_id | value | rank |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 26197  | 25035  | 1060  | Study type - assigned (type)  | 1  |
+| 26198  | 25035  | 1070  | 8070  | 1  |
+| 26199  | 25035  | 8070  | 0  | 1  |
+| 26196  | 25035  | 1805  | STUDY_TYPE  | 1  |
+	
+	
 26166	25035	1805	STUDY_BM_CODE	2
 26168	25035	1070	8251	2
 26167	25035	1060	Breeding method applied to all plots in a study (CODE)	2
