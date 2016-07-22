@@ -39,12 +39,12 @@ Single server installation requires a Windows based machine. In order to be perf
 
 * Access the BMS here to establish it is running - [http://localhost:48080/ibpworkbench/main/](http://localhost:48080/ibpworkbench/main/)
 
-Akhil Mehra > BMS Server Installation > OpenBrowser.PNG
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/OpenBrowser.png)
 
 ##BMS Memory Settings 
 Post installation navigate to the **BMSTomcatw.exe** file. This file can be found at **C:\BMS4\infrastructure\tomcat\bin\**. Please double click on the **BMSTomcatw.exe**. Note this is a wrapper around the **BMS Tomcat** service created and can be used to further configure the service.
 
-![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/OpenBrowser.png)
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Tomcat%20Service%20Configuration.png)
 
 We need configure Java heap size. To do this please navigate to Java tab and increase the **maximum memory pool size** from 4096 to **8192**.
 
