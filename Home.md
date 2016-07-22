@@ -38,3 +38,12 @@ Welcome to the BMS Documentation wiki!
 * [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
 * [Upgrading BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Upgrading-BMS-Server-Installations)
 * [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist)
+
+## BMS Configuration
+* Properties-Based Configuration for the BMS (pending)
+* BMS Database Configuration for Rules-Based Naming (pending)
+* Customizing Column Headings (pending)
+
+## Technical Documentation for BMS Applications
+* Pedigree generation in the BMS (pending)
+* Requirements for opening a Nursery or Trial in the BMS (pending)
