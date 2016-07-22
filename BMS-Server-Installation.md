@@ -76,7 +76,7 @@ If you do choose the multi server installation please leave the the MySQL instal
 
 Post installation navigate to the **BMSTomcatw.exe** file. This file can be found at **C:\BMS4\infrastructure\tomcat\bin\**. Please double click on the **BMSTomcatw.exe**. Note this is a wrapper around the **BMS Tomcat** service created and can be used to further configure the service.
 
-![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Tomcat%20Service%20Configuration.png)G 
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Tomcat%20Service%20Configuration.png) 
 
 We need configure Java heap size. To do this please navigate to Java tab and increase the **maximum memory pool size** from 4096 to 16384.
 
