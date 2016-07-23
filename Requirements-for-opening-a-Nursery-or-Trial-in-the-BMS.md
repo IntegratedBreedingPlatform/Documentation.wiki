@@ -43,7 +43,7 @@ The datasets are essentially group of variables prepared in such a way for analy
 
 You can see the screenshot below describes which variables get stored in the DB and which dataset these variables are housed.
 
-> variable.png
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/946cd24f0197e23d09ea383fe08045a9f9665f9c/variables.png)
 
 \*\*\* note and apologies that CT\_C is noted here as a Condition, when it is in fact a Trait. Example only.
 
@@ -53,7 +53,7 @@ Here we have examples of all three datasets that the Nursery Manager stores – 
 
 ### Projects
 
-> project.png
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/946cd24f0197e23d09ea383fe08045a9f9665f9c/projects.png)
 
 ### Study (basic) Dataset
 
