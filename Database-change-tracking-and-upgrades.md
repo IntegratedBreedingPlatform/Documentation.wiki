@@ -31,12 +31,6 @@ We have chosen to use BMS v 4.0.0.BETA6 as a baseline version and start developi
 
 Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Following sections covers some key aspects in this regard for various stakeholders.
 
-## Current implementation structure
-* Files are located within the Middleware project, inside src/main/resources/liquibase.
-* This folder contains two subdirectories and two main changelog files, one of each type for workbench and crop related changes.
-* Each subdirectory is meant to store changelog files for its type; i.e., *workbench_changelog* contains changelog files meant for the workbench database. Changes are split per release version using the version name as the file name, so you can expect files named *4_0_0_BETA_9.xml*, *4_0_0_BETA_12.xml* inside.
-* The main changelog files in src/main/resources/liquibase maintains a list of the individual, per-release changelog files as imports. If a new changelog file needs to be added due to preparation for a new release, this file *needs* to be listed within the main changelog file as well.
-
 ## How to enable Liquibase?
 
 Liquibase is not enabled by default as a best practice for production environment safety. Enabling Liquibase auto update for production environments is violation of the intended use of the software. There are separate instructions below on how database changes should be applied to production environments.
@@ -94,6 +88,12 @@ done
  - Never put organization specific data/changes in the product change logs. They should remain manual scripts. Example : CIMMYT specific data/inserts.
 * Author and identifiers must be assigned to ensure uniqueness within a changelog.
 * If you are using a separate complete BMS environment for testing / verification purposes, make sure that you re-deploy all WAR files if a Liquibase change has been made to avoid checksum errors during startup.
+
+### Current implementation structure
+* Files are located within the Middleware project, inside src/main/resources/liquibase.
+* This folder contains two subdirectories and two main changelog files, one of each type for workbench and crop related changes.
+* Each subdirectory is meant to store changelog files for its type; i.e., *workbench_changelog* contains changelog files meant for the workbench database. Changes are split per release version using the version name as the file name, so you can expect files named *4_0_0_BETA_9.xml*, *4_0_0_BETA_12.xml* inside.
+* The main changelog files in src/main/resources/liquibase maintains a list of the individual, per-release changelog files as imports. If a new changelog file needs to be added due to preparation for a new release, this file *needs* to be listed within the main changelog file as well.
 
 ## Testers
 
