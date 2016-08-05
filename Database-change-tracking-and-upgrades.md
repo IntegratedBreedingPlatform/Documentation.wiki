@@ -60,11 +60,8 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 **For Production Deployments**
 * Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
 * Ensure `-Dspring.profiles.active=development` is never applied to production environments. Dangerous. Not following this is a like a violation of software terms of use.
-
-**Generating SQL script for production environments**
-
+* Generating SQL script for production environments:
 This is Work in progress. But here is how it will look like (Liuux)
-
 ```
 TOMCAT_HOME=/Users/naymesh/servers/tomcat
 
