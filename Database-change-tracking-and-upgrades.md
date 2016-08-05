@@ -47,6 +47,7 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 ![EnablingLiquibaseOnWindows.png](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/EnablingLiquibaseOnWindows.png)
 
 * Restart the *BMSTomcat* service using the Windows services manager.
+![BMSTomcatService](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMSTomcatService.png)
 
 **For Mac OSX Linux and Development Environments**
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate automatic upgrades (application of changesets) on startup. 
