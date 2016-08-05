@@ -52,10 +52,12 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 * When running on external Tomcat, add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` in `setenv.sh` for Linux. Add  `JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` in `setenv.bat` for Windows.
 
 **For Production Deployments**
-* Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
-* Ensure `-Dspring.profiles.active=development` is never applied to production environments. Dangerous. Not following this is a like a violation of software terms of use.
-* Generating SQL script for production environments:
-This is Work in progress. But here is how it will look like (Liuux)
+* Take a complete backup of all your BMS databases before any change is applied.
+* Shut down BMS if it is running.
+* Ensure `-Dspring.profiles.active=development` is never applied to production environments. Not following this is a violation of intended use of software.
+* Process for production deploys is to generate a "diff" SQL script using Liquibase command line tools and apply the generated SQL manually to each BMS database. To generate the diff script:
+
+*NOTE This script is a work in progress. But here is how it will look like (Liuux)*
 ```
 TOMCAT_HOME=/Users/naymesh/servers/tomcat
 
@@ -73,6 +75,8 @@ mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" |
 
 done
 ```
+
+Windows equivalent still to be developed.
 
 ## Developers
 
