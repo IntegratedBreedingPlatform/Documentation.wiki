@@ -48,7 +48,7 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 * Locate and run `C\BMS4\infrastructure\tomcat\bin\BMSTomcatw.exe`. 
 * Under the *Java* tab there should be a Java Options section. Append `-Dspring.profiles.active=development` at the end of existing parameters already present, in a new line. See the example screenshot below:
 
-![EnablingLiquibaseOnWindows.png](Documentation/images/EnablingLiquibaseOnWindows.png)
+![EnablingLiquibaseOnWindows.png](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/EnablingLiquibaseOnWindows.png)
 
 * Restart the *BMSTomcat* service using the Windows services manager.
 
