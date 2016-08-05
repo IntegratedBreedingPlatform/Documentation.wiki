@@ -37,6 +37,52 @@ Adopting a new tool such as Liquibase is not only a learning exercise but a cult
 * Each subdirectory is meant to store changelog files for its type; i.e., *workbench_changelog* contains changelog files meant for the workbench database. Changes are split per release version using the version name as the file name, so you can expect files named *4_0_0_BETA_9.xml*, *4_0_0_BETA_12.xml* inside.
 * The main changelog files in src/main/resources/liquibase maintains a list of the individual, per-release changelog files as imports. If a new changelog file needs to be added due to preparation for a new release, this file *needs* to be listed within the main changelog file as well.
 
+## How to enable Liquibase?
+
+Liquibase is not enabled by default as a best practice for production environment safety. Enabling Liquibase auto update for production environments is violation of the intended use of the software. There are separate instructions below on how database changes should be applied to production environments.
+
+In all other deploys such as those used for UAT, QA testing, staging, development etc. enabling Liquibase is highly recommended so that database changes are applied automatically. Following instructions show how to enable Liquibase for all such *non-production* deployments of BMS: 
+
+**For Windows Installations of BMS**
+
+* Locate and run `C\BMS4\infrastructure\tomcat\bin\BMSTomcatw.exe`. 
+* Under the *Java* tab there should be a Java Options section. Append `-Dspring.profiles.active=development` at the end of existing parameters already present, in a new line. See the example screenshot below:
+
+![EnablingLiquibaseOnWindows.png](Documentation/images/EnablingLiquibaseOnWindows.png)
+
+* Restart the *BMSTomcat* service using the Windows services manager.
+
+**For Mac OSX Linux and Development Environments**
+* Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate automatic upgrades (application of changesets) on startup. 
+* In Tomcat launch configuration in case of running from within Eclipse. Run -> Run Configurations and choose your Tomcat run configuration. Click the Arguments tab and add `-Dspring.profiles.active=development` at the end of VM arguments. 
+* When running on external Tomcat, add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` in `setenv.sh` for Linux. Add  `JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` in `setenv.bat` for Windows.
+
+**For Production Deployments**
+* Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
+* Ensure `-Dspring.profiles.active=development` is never applied to production environments. Dangerous. Not following this is a like a violation of software terms of use.
+
+**Generating SQL script for production environments**
+
+This is Work in progress. But here is how it will look like (Liuux)
+
+```
+TOMCAT_HOME=/Users/naymesh/servers/tomcat
+
+mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" | while read DB_NAME; do
+
+   	eval "java -jar $TOMCAT_HOME/webapps/ibpworkbench/WEB-INF/lib/liquibase-core-3.5.0.jar \
+   		--classpath=$TOMCAT_HOME/webapps/ibpworkbench.war \
+   		--driver=com.mysql.jdbc.Driver \
+   		--changeLogFile=liquibase/crop_master.xml \
+   		--url='jdbc:mysql://localhost:3306/$DB_NAME' \
+   		--logLevel=debug \
+   		--username=root \
+   		--password= \
+   		updateSQL"
+
+done
+```
+
 ## Developers
 
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to learn core concepts - such as [changelog](http://www.liquibase.org/documentation/databasechangelog.html), [changeset](http://www.liquibase.org/documentation/changeset.html), [precondition](http://www.liquibase.org/documentation/changeset.html) - and how Liquibase works in detail.
@@ -49,18 +95,13 @@ Adopting a new tool such as Liquibase is not only a learning exercise but a cult
  - Pay special attention to what should be set as the action on precondition failure.
  - Never update changelog of a version that is considered "released" to clients. Liquibase will detect if changes are made to previous versions of changelogs and throw error and prevent statrup if this happens.
  - Never put organization specific data/changes in the product change logs. They should remain manual scripts. Example : CIMMYT specific data/inserts.
-* Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate automatic upgrades (application of changesets) on startup. 
- - In Tomcat launch configuration in case of running from within Eclipse. Run -> Run Configurations and choose your Tomcat run configuration. Click the Arguments tab and add `-Dspring.profiles.active=development` at the end of VM arguments. 
- - When running on external Tomcat, add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` in `setenv.sh` for Linux. Add  `JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` in `setenv.bat` for Windows.
-* Auto updates are disabled for production environments as a best practice.
 * Author and identifiers must be assigned to ensure uniqueness within a changelog.
 * If you are using a separate complete BMS environment for testing / verification purposes, make sure that you re-deploy all WAR files if a Liquibase change has been made to avoid checksum errors during startup.
 
 ## Testers
 
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand at high level the concepts and how Liquibase works. 
-* Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate auto upgrades on application startup.
- - Run `BMS_HOME/infrastructure/tomcat/bin/BMSTomcatw.exe`. Under the Java tab there should be a Java Options tab. Add/append `-Dspring.profiles.active=development`. Restart BMSTomcat service. See [this StackOverflow post](http://stackoverflow.com/questions/6225682/passing-jvm-arguments-to-tomcat-when-running-as-a-service) if you need more context/screenshots.
+
 * When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions. Example of log output when Liquibase does its work successfully on startup looks like:
 ```
 INFO 5/05/16 5:04 PM: liquibase: Successfully acquired change log lock
@@ -96,31 +137,7 @@ INFO 5/05/16 5:04 PM: liquibase: classpath:liquibase/crop_master.xml: classpath:
 INFO 5/05/16 5:04 PM: liquibase: Successfully released change log lock
 ```
 
-## Production releases
-* Learn how changelog SQL is generated using the `updateSQL` command and provide a script to run the generated script manually against all BMS databases.
-* Ensure `-Dspring.profiles.active=development` is never applied to production environments. Dangerous. Not following this is a like a violation of software terms of use.
 
-## Generating SQL script for production environments
-
-This is Work in progress. But here is how it will look like (Liuux)
-
-```
-TOMCAT_HOME=/Users/naymesh/servers/tomcat
-
-mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" | while read DB_NAME; do
-
-   	eval "java -jar $TOMCAT_HOME/webapps/ibpworkbench/WEB-INF/lib/liquibase-core-3.5.0.jar \
-   		--classpath=$TOMCAT_HOME/webapps/ibpworkbench.war \
-   		--driver=com.mysql.jdbc.Driver \
-   		--changeLogFile=liquibase/crop_master.xml \
-   		--url='jdbc:mysql://localhost:3306/$DB_NAME' \
-   		--logLevel=debug \
-   		--username=root \
-   		--password= \
-   		updateSQL"
-
-done
-```
 
 ## Data managers
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works.
