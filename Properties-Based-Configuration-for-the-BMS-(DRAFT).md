@@ -1,6 +1,15 @@
-# Introduction
+## Introduction
 Properties-based configuration is useful when configuration is set once during implementation and then never adjusted. In this way, the penalty of database queries is avoided in selecting the same data over and over. Some parts of this configuration related to rules will move to database table based configuration in future releases.
 
 The files are provided as part of the code deliverable and will reside in each module of the BMS resident in the Tomcat webapps directory
 
 These configuration settings are presented by module in a tabular format, with the following structure:
+
+| Configuration Item  | Details | Default Setting | CIMMYT Settings |
+| ------------- | ------------- | ------------- | ------------- |
+| Element subject to configuration  | Background information  | Settings that are applied in a default installation of the BMS  | Settings to be applied to CIMMYTs installation of the BMS  |
+
+**Please Note:**
+* the abbreviation **SNC** stands for **Should Not Change**.
+* this document includes details for the CIMMYT configuration, as it is the first BMS installation to undergo significant customization; we anticipate that this document may be copied and used to collect configuration details for future customized installations.
+* To **change from Release to CIMMYT configuration**, please change the values for the properties from default values to CIMMYT config values. To **change from CIMMYT configuration back to Release**, the CIMMYT config values need to be changed to default values. The changes need to be made in crossing.properties file for Fieldbook and Crossing Manager. The details of these files are provided in this document below under Fieldbook Config and Crossing Manager Config section.
