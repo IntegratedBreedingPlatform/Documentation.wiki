@@ -40,7 +40,7 @@ Welcome to the BMS Documentation wiki!
 * [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist)
 
 ## BMS Configuration
-* Properties-Based Configuration for the BMS (pending)
+* [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS-(DRAFT))(DRAFT)
 * BMS Database Configuration for Rules-Based Naming (pending)
 * Customizing Column Headings (pending)
 
