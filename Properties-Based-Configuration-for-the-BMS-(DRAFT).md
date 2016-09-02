@@ -36,3 +36,4 @@ C:\\BMS4\infrastructure\tomcat\webapps\Middleware\classes\middleware.properties
 | db.username | | Root | |
 | db.password | | | |
 | db.workbench.name | | **(SNC)** workbench | |
+
