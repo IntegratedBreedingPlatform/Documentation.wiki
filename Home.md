@@ -38,8 +38,7 @@ Welcome to the BMS Documentation wiki!
 * [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
 * [Upgrading BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Upgrading-BMS-Server-Installations)
 * [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist)
-* [Viewing BMS processes in JVisualVM on Windows ]
-## BMS Configuration
+* [Viewing BMS processes in JVisualVM on Windows ] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
 * [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS-(DRAFT)) (DRAFT)
 * BMS Database Configuration for Rules-Based Naming (pending)
 * Customizing Column Headings (pending)
