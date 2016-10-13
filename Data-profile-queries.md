@@ -56,9 +56,11 @@ SELECT table_schema AS db,
 ```
 
 
-TODO add other stats queries from https://ibplatform.atlassian.net/browse/IBP-738
 
 # Stats Queries
+These can also be found at 
+* https://github.com/IntegratedBreedingPlatform/Incubator/blob/master/Database%20Profiling%20Queries/crop_agnostic_ibp_database_stats_with_export.sql
+* https://github.com/IntegratedBreedingPlatform/Incubator/blob/master/Database%20Profiling%20Queries/crop_based_ibp_database_stats_with_export.sql
 ```
 ## Please first run mysqlcheck on the entire database. DO NOT SKIP this step. In order to run the mysqlcheck please do the following.
 ## Open up a command prompt. Navigate to C:\BMS4\infrastructure\mysql\bin
