@@ -37,3 +37,11 @@ select count(ndep.nd_experiment_id) as experiment_count, ndep.project_id as data
     
     group by ndep.project_id order by experiment_count desc;
 ```
+
+# Row count of each table in a crop database
+
+```
+SELECT table_name, table_rows
+  FROM INFORMATION_SCHEMA.TABLES
+     WHERE TABLE_SCHEMA = "ibdbv2_maize_merged";
+``` 
