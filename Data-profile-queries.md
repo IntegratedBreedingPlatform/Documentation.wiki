@@ -54,3 +54,6 @@ SELECT table_schema AS db,
    FROM  information_schema.TABLES 
      GROUP BY table_schema;
 ```
+
+
+TODO add other stats queries from https://ibplatform.atlassian.net/browse/IBP-738
