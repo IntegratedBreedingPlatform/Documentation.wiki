@@ -38,7 +38,7 @@ select count(ndep.nd_experiment_id) as experiment_count, ndep.project_id as data
     group by ndep.project_id order by experiment_count desc;
 ```
 
-# Row count of each table in a crop database
+# Row count of all tables
 
 ```
 SELECT table_name, table_rows
@@ -46,8 +46,8 @@ SELECT table_name, table_rows
      WHERE TABLE_SCHEMA = "ibdbv2_maize_merged";
 ``` 
 
-# Get size of database
+# Size of database
 
 ```
 SELECT table_schema AS db, ROUND(SUM(data_length + index_length) / 1024 / 1024, 2) AS size_mb FROM  information_schema.TABLES GROUP BY table_schema;
-``
+```
