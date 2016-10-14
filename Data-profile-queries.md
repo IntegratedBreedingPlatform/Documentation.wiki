@@ -40,6 +40,8 @@ select count(ndep.nd_experiment_id) as experiment_count, ndep.project_id as data
 
 # Row count of all tables
 
+NOTE: Replace ibdbv2_maize_merged with the crop database you want the row counts for. Example below is for ibdbv2_maize_merged.
+
 ```
 SELECT table_name, table_rows
   FROM INFORMATION_SCHEMA.TABLES
