@@ -8,7 +8,7 @@ REM monitor the JVM using visual VM. Visual VM cannot monitor tomcat when starte
 REM Please set the correct path to your JDK installation. Make sure the JDK path does not have spaces in it.
 REM set JAVA_HOME=C:\Java\jdk1.7.0_72
 set "JAVA_OPTS=%JAVA_OPTS% -verbosegc -server -Xms12024m -Xmx12048m -XX:PermSize=256m -XX:MaxPermSize=512m"
-set "CATALINA_OPTS=%CATALINA_OPTS% -javaagent:C:\BMS4\infrastructure\tomcat\webapps\ibpworkbench\WEB-INF\lib\spring-instrument-3.2.11.RELEASE.jar"
+set "CATALINA_OPTS=%CATALINA_OPTS% -javaagent:%CATALINA_HOME%\webapps\ibpworkbench\WEB-INF\lib\spring-instrument-3.2.11.RELEASE.jar"
 ```
 * Now navigate to the BMS directory.
 * Run the following command. Note no traling slashes after tomcat. This causes and error when starting up tomcat.
