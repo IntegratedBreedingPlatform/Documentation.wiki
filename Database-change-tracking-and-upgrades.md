@@ -52,7 +52,7 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 * In Tomcat launch configuration in case of running from within Eclipse. Run -> Run Configurations and choose your Tomcat run configuration. Click the Arguments tab and add `-Dspring.profiles.active=development` at the end of VM arguments. 
 * When running on external Tomcat, add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` in `setenv.sh` for Linux. Add  `JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` in `setenv.bat` for Windows.
 
-**For Production Deployments**
+## Manual Production Database Upgrade
 * Take a complete backup of all your BMS databases before any change is applied.
 * Shut down BMS if it is running.
 * Ensure `-Dspring.profiles.active=development` is never applied to production environments. Not following this is a violation of intended use of software.
