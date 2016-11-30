@@ -1,15 +1,22 @@
 Welcome to the BMS Documentation wiki!
+
+## Getting Started with the BMS
+* Checklist for Installing, configuring, and customizing the BMS (pending)
+
 ## Installation and Deployment
-* [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
 * [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
 * [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
-* [Upgrading BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Upgrading-BMS-Server-Installations)
+* [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
 * [Viewing BMS processes in JVisualVM on Windows ] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
 * [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist)
+* [Upgrading BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Upgrading-BMS-Server-Installations)
 
 ## BMS Configuration
 * [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS-(DRAFT)) (DRAFT)
-* BMS Database Configuration for Rules-Based Naming (pending)
+* BMS Database Configuration for Rules-Based Naming of Crosses and Advanced Lines (pending)
+* Customizing Cross Name prefixes (pending)
+* Customizing Seed Source Strings (pending)
+* Customizing Coded Name generation (pending)
 * Customizing Column Headings (pending)
 
 ## Overview and background for Architectural Review participants
