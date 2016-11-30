@@ -1,7 +1,7 @@
 Welcome to the BMS Documentation wiki!
 
 ## Getting Started with the BMS
-* Checklist for Installing, configuring, and customizing the BMS (pending)
+* [Checklist for Installing, configuring, and customizing the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Checklist-for-Getting-Started-with-the-BMS)(in progress)
 
 ## Installation and Deployment
 * [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
