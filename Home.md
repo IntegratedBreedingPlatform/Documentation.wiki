@@ -1,4 +1,17 @@
 Welcome to the BMS Documentation wiki!
+## Installation and Deployment
+* [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
+* [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
+* [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
+* [Upgrading BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Upgrading-BMS-Server-Installations)
+* [Viewing BMS processes in JVisualVM on Windows ] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
+* [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist)
+
+## BMS Configuration
+* [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS-(DRAFT)) (DRAFT)
+* BMS Database Configuration for Rules-Based Naming (pending)
+* Customizing Column Headings (pending)
+
 ## Overview and background for Architectural Review participants
 * [Overview and background](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Breeding-Management-System-(BMS)-Architecture-Review-Summit:-Background-and-Overview)
 
@@ -23,27 +36,12 @@ Welcome to the BMS Documentation wiki!
 * [Getting Help](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Getting-Help)
 
 ## QA Documentation
-
-
 * [QA Responsibilities](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-responsibilities)
 * [New Feature or Bug Ticket Testing Process](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/New-Feature-or-Bug-Ticket-Testing-Process)
 * [QA Checklist for a Release](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Checklist-for-a-Release)
 * [Client Support](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Client-Support)
 * [Global-User-Acceptance-Criteria](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Global-User-Acceptance-Criteria)
 * [QA Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Tools)
-
-## Installation and Deployment
-* [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
-* [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
-* [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
-* [Upgrading BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Upgrading-BMS-Server-Installations)
-* [Viewing BMS processes in JVisualVM on Windows ] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
-* [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist)
-
-## BMS Configuration
-* [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS-(DRAFT)) (DRAFT)
-* BMS Database Configuration for Rules-Based Naming (pending)
-* Customizing Column Headings (pending)
 
 ## Technical Documentation for BMS Applications
 * Pedigree generation in the BMS (pending)
