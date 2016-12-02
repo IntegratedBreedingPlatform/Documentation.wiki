@@ -47,8 +47,8 @@ This is the heart of the BMS configuration as controlled through file-based prop
 * Backup/Restore
 * BMS Version
 * Tomcat redirect
-* Enable/disable account creation from the login screen
-* Add a text message to the login screen
+* Enable/disable account creation from the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
+* Add a text message to the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Email for Forgotten Password
 * Email for Ask Support
 
