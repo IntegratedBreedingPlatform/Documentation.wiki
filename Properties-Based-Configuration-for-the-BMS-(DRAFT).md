@@ -39,10 +39,70 @@ C:\\BMS4\infrastructure\tomcat\webapps\Middleware\classes\middleware.properties
 | db.password | | | |
 | db.workbench.name | | **(SNC)** workbench | |
 
+## Workbench Config
+### Purpose
+This is the heart of the BMS configuration as controlled through file-based properties. In this file we configure: 
+* BreedingView
+* Server vs Desktop mode
+* Backup/Restore
+* BMS Version
+* Tomcat redirect
+* Email for Forgotten Password
+* Email for Ask Support
+
+### File
+This configuration file is located at:
+C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
+
+### Details
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
+| bv.web.url |  | **(SNC)** [http://localhost:48080/IBPWebService/](http://localhost:48080/IBPWebService/) |
+| central.password |  |  |
+| central.user |  | Root |
+| germplasm.browser.default.url |  | [http://localhost:48080/GermplasmStudyBrowser/main/germplasm](http://localhost:48080/GermplasmStudyBrowser/main/germplasm) |
+| local.password |  | (UNUSED) |
+| local.user |  | (UNUSED) |
+| web.api.url |  | **(SNC)** [http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary](http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary) |
+| workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
+| workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
+| workbench.version | Set by scripts and installers during build | (depends on version installed) |
+| workbench.is.server.app |  | True |
+| workbench.is.backup.and.restore.enabled |  | True |
+| tomcat.manager.url |  | **(SNC)** http://localhost:48080/manager/text |
+| tomcat.manager.username |  | **(SNC)** tomcat |
+| tomcat.manager.password |  | **(SNC)** tomcat |
+| workbench.installation_dir | Important for saving files | C:\\BMS4 |
+
+**SMTP Settings for Forgot password functionality – (CAREFUL – consult IBP)**
+
+| Configuration Item  | Details | Default Setting |
+| :--- | :--- | :--- |
+| mail.server.host |  | smtp.mandrillapp.com |
+| mail.server.port |  | 587 |
+| mail.server.protocol |  | SMTP |
+| mail.server.username |  | bms-leafnode-test@outlook.ph |
+| mail.server.sender.email |  | bms-leafnode-test@outlook.ph |
+| mail.server.password |  | iBJX2hG-VIPYrXEz-Cgm3w |
+| reset.expiry.hours |  | 24 |
+
+**SMTP Settings for Ask Support functionality – (SNC)**
+
+| Configuration Item  | Details | Default Setting |
+| :--- | :--- | :--- |
+| support.mail.server.host |  | ibp.imgx.ca |
+| support.mail.server.port |  | 25 |
+| support.mail.server.protocol |  | SMTP |
+| support.mail.server.username |  | ibp@integratedbreeding.net |
+| support.mail.server.sender.email |  | ibp@integratedbreeding.net |
+| support.mail.server.password |  | wTrREwbNeHTQ |
 
 ## Fieldbook Config
 ### Purpose
-Configuration for **Pedigree Generation, StockID generation, Seed Source/Origin String generation**.
+In this file we configure:
+* Pedigree Generation
+* StockID generation
+* Seed Source/Origin String generation
 
 ### File
 This configuration file is located at:
@@ -91,7 +151,8 @@ The BMS supports default origin formats for both nurseries and trials, as well a
 
 ## Crossing Manager Config
 ### Purpose
-Configuration for **Crossing**.
+In this file we configure:
+* Crossing
 
 ### File
 This configuration file is located at:
@@ -104,54 +165,3 @@ C:\\BMS4\infrastructure\tomcat\webapps\BreedingManager\classes\crossing.properti
 | wheat.generation.level | generation levels are numeric and unlimited | 0 |  |
 | default.generation.level | generation levels are numeric and unlimited | 1 |  |
 | stockid.rules |  | **(SNC)** IDENTIFIER,NOTATION,SEPARATOR |  |
-
-## Workbench Config
-### Purpose
-This is the heart of the BMS configuration as controlled through file-based properties. In this file we configure **BreedingView, Server vs Desktop mode, Backup/Restore, BMS Version, Tomcat redirect, Email for Forgotten Password, Email for Ask Support**.
-
-### File
-This configuration file is located at:
-C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
-
-### Details
-| Configuration Item  | Details | Default Setting |
-| :---                | :---    | :---            |
-| bv.web.url |  | **(SNC)** [http://localhost:48080/IBPWebService/](http://localhost:48080/IBPWebService/) |
-| central.password |  |  |
-| central.user |  | Root |
-| germplasm.browser.default.url |  | [http://localhost:48080/GermplasmStudyBrowser/main/germplasm](http://localhost:48080/GermplasmStudyBrowser/main/germplasm) |
-| local.password |  | (UNUSED) |
-| local.user |  | (UNUSED) |
-| web.api.url |  | **(SNC)** [http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary](http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary) |
-| workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
-| workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
-| workbench.version | Set by scripts and installers during build | (depends on version installed) |
-| workbench.is.server.app |  | True |
-| workbench.is.backup.and.restore.enabled |  | True |
-| tomcat.manager.url |  | **(SNC)** http://localhost:48080/manager/text |
-| tomcat.manager.username |  | **(SNC)** tomcat |
-| tomcat.manager.password |  | **(SNC)** tomcat |
-| workbench.installation_dir | Important for saving files | C:\\BMS4 |
-
-**SMTP Settings for Forgot password functionality – (CAREFUL – consult IBP)**
-
-| Configuration Item  | Details | Default Setting |
-| :--- | :--- | :--- |
-| mail.server.host |  | smtp.mandrillapp.com |
-| mail.server.port |  | 587 |
-| mail.server.protocol |  | SMTP |
-| mail.server.username |  | bms-leafnode-test@outlook.ph |
-| mail.server.sender.email |  | bms-leafnode-test@outlook.ph |
-| mail.server.password |  | iBJX2hG-VIPYrXEz-Cgm3w |
-| reset.expiry.hours |  | 24 |
-
-**SMTP Settings for Ask Support functionality – (SNC)**
-
-| Configuration Item  | Details | Default Setting |
-| :--- | :--- | :--- |
-| support.mail.server.host |  | ibp.imgx.ca |
-| support.mail.server.port |  | 25 |
-| support.mail.server.protocol |  | SMTP |
-| support.mail.server.username |  | ibp@integratedbreeding.net |
-| support.mail.server.sender.email |  | ibp@integratedbreeding.net |
-| support.mail.server.password |  | wTrREwbNeHTQ |
