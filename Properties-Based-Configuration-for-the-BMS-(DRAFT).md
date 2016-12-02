@@ -74,6 +74,13 @@ C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
 | tomcat.manager.password |  | **(SNC)** tomcat |
 | workbench.installation_dir | Important for saving files | C:\\BMS4 |
 
+** Settings to customize the Login Screen**
+
+| Configuration Item  | Details | Default Setting |
+| :--- | :--- | :--- |
+| workbench.enable.create.account | Sets whether the login screen includes a link to allow users to create their own BMS accounts | false |
+| footer.message | Sets a text message to appear on the login screen | |
+
 **SMTP Settings for Forgot password functionality – (CAREFUL – consult IBP)**
 
 | Configuration Item  | Details | Default Setting |
