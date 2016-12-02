@@ -61,7 +61,6 @@ C:\\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties
 | germplasm.origin.trials.default |  | [NAME]:[LOCATION]:[SEASON]:[PLOTNO] |  |
 | germplasm.origin.trials.wheat |  | n/a | [NAME]:[LOCATION]:[SEASON]:[PLOTNO] |
 | germplasm.origin.trials.maize |  | n/a | [NAME]:[LOCATION]:[SEASON]:[PLOTNO] |
-|  |  |  |  |
 
 ### Additional Notes on StockID and Seed Source Generation
 **StockIDs**
@@ -89,3 +88,69 @@ This is because a single \ character is a special programming construct to mean 
 **Example:** [LOCATION]\\[PLOTNO] is used when a single backslash character is expected to be generated between location and plot number.
 
 The BMS supports default origin formats for both nurseries and trials, as well as distinct formats for the Wheat and Maize crops for CIMMYT in nurseries and trials.
+
+## Crossing Manager Config
+### Purpose
+Configuration for **Crossing**.
+
+### File
+This configuration file is located at:
+C:\\BMS4\infrastructure\tomcat\webapps\BreedingManager\classes\crossing.properties
+
+### Details
+| Configuration Item  | Details | Default Setting | CIMMYT Settings |
+| :---                | :---    | :---            | :---            |
+| pedigree.profile |  | Default | cimmyt |
+| wheat.generation.level | generation levels are numeric and unlimited | 0 |  |
+| default.generation.level | generation levels are numeric and unlimited | 1 |  |
+| stockid.rules |  | **(SNC)** IDENTIFIER,NOTATION,SEPARATOR |  |
+
+## Workbench Config
+### Purpose
+This is the heart of the BMS configuration as controlled through file-based properties. In this file we configure **BreedingView, Server vs Desktop mode, Backup/Restore, BMS Version, Tomcat redirect, Email for Forgotten Password, Email for Ask Support**.
+
+### File
+This configuration file is located at:
+C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
+
+### Details
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
+| bv.web.url |  | **(SNC)** http://localhost:48080/IBPWebService/ |
+| central.password |  |  |
+| central.user |  | Root |
+| germplasm.browser.default.url |  | http://localhost:48080/GermplasmStudyBrowser/main/germplasm |
+| local.password |  | (UNUSED) |
+| local.user |  | (UNUSED) |
+| web.api.url |  | **(SNC)** http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary |
+| workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
+| workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
+| workbench.version | Set by scripts and installers during build | (depends on version installed) |
+| workbench.is.server.app |  | True |
+| workbench.is.backup.and.restore.enabled |  | True |
+| tomcat.manager.url |  | **(SNC)** http://localhost:48080/manager/text |
+| tomcat.manager.username |  | **(SNC)** tomcat |
+| tomcat.manager.password |  | **(SNC)** tomcat |
+| workbench.installation_dir | Important for saving files | C:\\BMS4 |
+
+**SMTP Settings for Forgot password functionality – (CAREFUL – consult IBP)**
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
+| mail.server.host |  | smtp.mandrillapp.com |
+| mail.server.port |  | 587 |
+| mail.server.protocol |  | SMTP |
+| mail.server.username |  | bms-leafnode-test@outlook.ph |
+| mail.server.sender.email |  | bms-leafnode-test@outlook.ph |
+| mail.server.password |  | iBJX2hG-VIPYrXEz-Cgm3w |
+| reset.expiry.hours |  | 24 |
+
+**SMTP Settings for Ask Support functionality – (SNC)**
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
+
+| support.mail.server.host |  | ibp.imgx.ca |
+| support.mail.server.port |  | 25 |
+| support.mail.server.protocol |  | SMTP |
+| support.mail.server.username |  | ibp@integratedbreeding.net |
+| support.mail.server.sender.email |  | ibp@integratedbreeding.net |
+| support.mail.server.password |  | wTrREwbNeHTQ |
