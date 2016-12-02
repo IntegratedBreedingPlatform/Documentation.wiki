@@ -47,6 +47,8 @@ This is the heart of the BMS configuration as controlled through file-based prop
 * Backup/Restore
 * BMS Version
 * Tomcat redirect
+* Enable/disable account creation from the login screen
+* Add a text message to the login screen
 * Email for Forgotten Password
 * Email for Ask Support
 
@@ -74,7 +76,7 @@ C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
 | tomcat.manager.password |  | **(SNC)** tomcat |
 | workbench.installation_dir | Important for saving files | C:\\BMS4 |
 
-** Settings to customize the Login Screen**
+**Settings to customize the Login Screen**
 
 | Configuration Item  | Details | Default Setting |
 | :--- | :--- | :--- |
