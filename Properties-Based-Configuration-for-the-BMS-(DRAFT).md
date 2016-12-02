@@ -116,13 +116,13 @@ C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
 ### Details
 | Configuration Item  | Details | Default Setting |
 | :---                | :---    | :---            |
-| bv.web.url |  | **(SNC)** http://localhost:48080/IBPWebService/ |
+| bv.web.url |  | **(SNC)** [http://localhost:48080/IBPWebService/](http://localhost:48080/IBPWebService/) |
 | central.password |  |  |
 | central.user |  | Root |
-| germplasm.browser.default.url |  | http://localhost:48080/GermplasmStudyBrowser/main/germplasm |
+| germplasm.browser.default.url |  | [http://localhost:48080/GermplasmStudyBrowser/main/germplasm](http://localhost:48080/GermplasmStudyBrowser/main/germplasm) |
 | local.password |  | (UNUSED) |
 | local.user |  | (UNUSED) |
-| web.api.url |  | **(SNC)** http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary |
+| web.api.url |  | **(SNC)** [http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary](http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary) |
 | workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
 | workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
 | workbench.version | Set by scripts and installers during build | (depends on version installed) |
@@ -134,8 +134,9 @@ C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
 | workbench.installation_dir | Important for saving files | C:\\BMS4 |
 
 **SMTP Settings for Forgot password functionality – (CAREFUL – consult IBP)**
+
 | Configuration Item  | Details | Default Setting |
-| :---                | :---    | :---            |
+| :--- | :--- | :--- |
 | mail.server.host |  | smtp.mandrillapp.com |
 | mail.server.port |  | 587 |
 | mail.server.protocol |  | SMTP |
@@ -145,9 +146,9 @@ C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
 | reset.expiry.hours |  | 24 |
 
 **SMTP Settings for Ask Support functionality – (SNC)**
-| Configuration Item  | Details | Default Setting |
-| :---                | :---    | :---            |
 
+| Configuration Item  | Details | Default Setting |
+| :--- | :--- | :--- |
 | support.mail.server.host |  | ibp.imgx.ca |
 | support.mail.server.port |  | 25 |
 | support.mail.server.protocol |  | SMTP |
