@@ -9,13 +9,16 @@ This page will provide a checklist of steps for installing and deploying the BMS
 * [Upgrading BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Upgrading-BMS-Server-Installations)
 
 ## BMS Configuration
-* **REVIEW AND UPDATE. Add sections for enable/disable account creation, customizing login screen, restricting access to modules** [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS-(DRAFT)) (DRAFT)
-* BMS Database Configuration for Rules-Based Naming of Crosses and Advanced Lines (pending)
+* [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS) 
+
+## BMS Customization
+* How to Customize the Login screen: enable users to create accounts, add a custom logo or text 
+* Overview of Name Generation in the BMS (BMS Database Configuration for Rules-Based Naming of Crosses and Advanced Lines - PENDING)
 * Default Methods Table Configuration (pending)
 * Instructions for Configuring the Methods Table (pending) 
 * Reference for Process Codes Used in Name Generation (pending)
-* Details for How Variables are Used in Seed Source Generation (pending)
-* Customizing Cross Name prefixes (pending)
-* Customizing Seed Source Strings (pending)
-* Customizing Coded Name generation (pending)
-* Customizing Column Headings (pending)
+* How to Customize Seed Source format (pending)
+* How to Customize Cross Name prefixes (pending)
+* How to Customize Seed Source Strings (pending)
+* How to Customize Coded Name generation (pending)
+* How to Customize Column Headings (pending)
