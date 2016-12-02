@@ -1,17 +1,27 @@
-To customize the account creation link:
+The BMS offers the ability to customize the login screen in several ways:
 
-go to the folder where tomcat is installed
-go to \webapps\ibpworkbench\WEB-INF
-open classes\workbench.properties 
-set the property workbench.enable.create.account to true or false for enabling or disabling the account creation link
-To customize the text:
+* Set whether or not the login screen offers a link for users to create their own BMS accounts
+* Add a short text message
+* Add a logo or other image.
 
-go to the folder where tomcat is installed
-go to \webapps\ibpworkbench\WEB-INF
-open classes\workbench.properties 
-Update the value of the property footer.message to change the message in the notification area
-To customize the logo:
+Instructions for each customization are provided below.
 
-go to the folder where tomcat is installed
-go to \webapps\ibpworkbench\WEB-INF
-in static\images\institute, put an image with the name logo.png
+## To set whether or not the account creation link appears:
+
+1. go to the folder where tomcat is installed
+2. go to _\webapps\ibpworkbench\WEB-INF_
+3. open _classes\workbench.properties_
+4. set the property _workbench.enable.create.account_ to true or false for enabling or disabling the account creation link
+
+## To add custom text:
+
+1. go to the folder where tomcat is installed
+2. go to _\webapps\ibpworkbench\WEB-INF_
+3. open _classes\workbench.properties _
+4. Update the value of the property footer.message to change the message in the notification area
+
+## To add a custom logo:
+
+1. go to the folder where tomcat is installed
+2. go to _\webapps\ibpworkbench\WEB-INF_
+3. place the logo file in _static\images\institute_; this file must be named logo.png
