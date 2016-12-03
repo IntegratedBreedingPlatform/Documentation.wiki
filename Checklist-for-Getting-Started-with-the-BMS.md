@@ -20,9 +20,9 @@ These pages provide background information and instructions for how to customize
 
 * [How to Customize the BMS Login Screen](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen): enable users to create accounts, add a custom logo or text 
 * [How to Customize Column Headings](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Column-Headings) (pending)
-* [Overview of Name Generation in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Overview-of-Name-Generation-in-the-BMS) (BMS Database Configuration for Rules-Based Naming of Crosses and Advanced Lines - PENDING)
+* [Overview of Name Generation in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Overview-of-Name-Generation-in-the-BMS)
 * [Configuring the Methods Table to Customize Name Generation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Configuring-the-Methods-Table-to-Customize-Name-Generation) (pending) 
-* _Reference:_ [Process Codes Available for Use in Name Generation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation) (pending)
+* _Reference:_ [Process Codes Available for Use in Name Generation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation)
 * _Reference:_ [Default Methods Table Configuration](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Default-Methods-Table-Configuration) (pending)
 * [How to Customize the Seed Source format](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format) (pending)
 * [How to Customize Cross Name prefixes](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Cross-Name-prefixes) (pending)
