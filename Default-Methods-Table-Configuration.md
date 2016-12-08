@@ -1,4 +1,8 @@
-This table shows the default configuration of the Breeding Methods table for the BMS as of December 5, 2016. Currently, the rules for generating names when advancing germplasm in nurseries and trials use the values in the separator, prefix, count, and suffix columns. Please refer to the Catalog of Process Codes for Naming Rules page for details of the logic applied for each of the process codes used in these fields. 
+This table shows the default configuration of the Breeding Methods table for the BMS as of December 5, 2016. Currently, the rules for generating names when advancing germplasm in nurseries and trials use the values in the separator, prefix, count, and suffix columns. 
+
+Please refer to the [Process Codes Available for Use in Name Generation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation) for details of the logic applied for each of the process codes used in these fields. 
+
+Further instructions on how to edit the Methods table to customize name generation rules can be found on[ Configuring the Methods Table to Customize Name Generation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Configuring-the-Methods-Table-to-Customize-Name-Generation).
 
 | mid | mtype | mgrp | mcode | mname | mdesc | snametype | separator | prefix| count | suffix |
 |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |
