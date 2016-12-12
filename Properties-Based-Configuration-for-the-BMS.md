@@ -69,7 +69,7 @@ C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
 | workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
 | workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
 | workbench.version | Set by scripts and installers during build | (depends on version installed) |
-| workbench.is.server.app |  | True |
+| workbench.is.server.app | Indicates whether the BMS is installed on a server or on a local desktop computer | True |
 | workbench.is.backup.and.restore.enabled |  | True |
 | tomcat.manager.url |  | **(SNC)** http://localhost:48080/manager/text |
 | tomcat.manager.username |  | **(SNC)** tomcat |
