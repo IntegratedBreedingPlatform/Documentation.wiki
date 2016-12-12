@@ -64,7 +64,7 @@ Further instructions on how to edit the Methods table to customize name generati
 |211|GEN|S|CBC|CMS backcross|-|\N|\N|IB|[SEQUENCE]|\N|
 |251|MAN|S|LPN|Landrace|Acquisition only. A Landrace Accession of a self fertilised species. This population will consist of a heterogenous mixture of homogenous genotypes.|\N|:|[SEASON]|\N|\N|
 |252|MAN|G|ALL|Landrace line|Acquisition only. When the accession derives from a single plant in the Landrace Population.|\N|:|[SEASON]|\N|\N|
-|253|MAN|G|ALC|Landrace cultivar|"Acquisition only. A Landrace Cultivar Accession. Accession of a long term cultivar| not bred or maintained by modern breeding methods."|\N|:|[SEASON]|\N|\N|
+|253|MAN|G|ALC|Landrace cultivar|Acquisition only. A Landrace Cultivar Accession. Accession of a long term cultivar, not bred or maintained by modern breeding methods.|\N|:|[SEASON]|\N|\N|
 |254|MAN|G|ACP|Collection population|Acquisition only. An accession of a population of a cultivated species not from farmers fields.|\N|:|[SEASON]|\N|\N|
 |255|MAN|G|ACL|Collection line|Acquisition only. When the an accession derives from a single plant in a Collection  Population.|\N|:|[SEASON]|\N|\N|
 |256|MAN|S|AWS|Collection wild spp population|Acquisition only. An accession of a  wild species population.|\N|:|[SEASON]|\N|\N|
@@ -91,7 +91,7 @@ Further instructions on how to edit the Methods table to customize name generati
 |406|GEN|O|PHD|Half diallel cross|Each parent mated to all others, no selfs and  reciprocals not recorded, usually not in isolation and full sib families kept separate.|\N|\N|IB|[SEQUENCE]|\N|
 |407|GEN|O|PHB|Half diallel cross bulked|Each parent mated to all others, no selfs and reciprocals not recorded, usually not in isolation and all seed bulked.|\N|\N|IB|[SEQUENCE]|\N|
 |408|GEN|O|PPD|Partial diallel cross|Each parent mated to some but not all other parents in a pattern, no selfs, usually not in isolation and fullsib families kept separate.|\N|\N|IB|[SEQUENCE]|\N|
-|409|GEN|O|PPB|Partial diallelcross bulked|Each parent mated to some but not all other parents in a pattern, no selfs,| usually not in isolation and all seed bulked.|\N|\N|IB|[SEQUENCE]|\N|
+|409|GEN|O|PPB|Partial diallelcross bulked|Each parent mated to some but not all other parents in a pattern, no selfs, usually not in isolation and all seed bulked.|\N|\N|IB|[SEQUENCE]|\N|
 |410|GEN|O|PSC|Subset cross|Parents dived into sets and bulked pollen from each set used to pollenate other sets, usually not in isolation. Self fertilisation avoided, all seed bulked.|\N|\N|IB|[SEQUENCE]|\N|
 |411|GEN|O|PBC|Population backcross|Backcross to introgress a gene into a population.|\N|\N|IB|[SEQUENCE]|\N|
 |412|GEN|O|PBR|Recessive population backcross|Backcross to introgress a recessive gene into a population.|\N|\N|IB|[SEQUENCE]|\N|
@@ -122,11 +122,11 @@ Further instructions on how to edit the Methods table to customize name generati
 |551|MAN|O|BLP|Landrace population|Acquisition only. A Landrace Accession of a cross fertilised species. This population will consist of a heterogenous mixture of heterozygous genotypes.|\N|:|[SEASON]|\N|\N|
 |559|DER|O|GRP|Groups|Forming a grouped population|5|-|GP|[SEQUENCE]|\N|
 |600|DER|O|PLS|Pool|Construction of a pool in a cross fertilized species|5|-|PL|[NUMBER]|\N|
-|601|MAN|O|MPO|Seed increase open pollination|Open pollination of an unselectedset of individuals in isolation and all seed bulked. Here the aim is to maintain a population| not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
-|603|MAN|O|MFB|Seed increase full diallel cross bulked|Each parent mated to all others, including all reciprocals but not selfs, usually not in isolation and all seed bulked. Here the aim is to maintain a population| not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
+|601|MAN|O|MPO|Seed increase open pollination|Open pollination of an unselected set of individuals in isolation and all seed bulked. Here the aim is to maintain a population, not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
+|603|MAN|O|MFB|Seed increase full diallel cross bulked| Each parent mated to all others, including all reciprocals but not selfs, usually not in isolation and all seed bulked. Here the aim is to maintain a population, not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
 |605|MAN|O|MHB|Seed increase half diallel cross bulked|Each parent mated to all others, no selfs and reciprocals not recorded, usually not in isolation and all seed bulked. Here the aim is to maintain a population, not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
-|606|MAN|O|MPB|Seed increase partial diallel cross bulked|Each parent mated to some but not all other parents in a pattern, no selfs, usually not in isolation and all seed bulked. Here the aim is to maintain a population| not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
-|607|MAN|O|MSC|Seed increase subset cross|Parents divided into sets and bulked pollen from each set used to pollenate other sets, usually not in isolation. Self fertilisation avoided, all seed bulked. Here the aim is to maintain a population| not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
+|606|MAN|O|MPB|Seed increase partial diallel cross bulked|Each parent mated to some but not all other parents in a pattern, no selfs, usually not in isolation and all seed bulked. Here the aim is to maintain a population, not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
+|607|MAN|O|MSC|Seed increase subset cross|Parents divided into sets and bulked pollen from each set used to pollenate other sets, usually not in isolation. Self fertilisation avoided, all seed bulked. Here the aim is to maintain a population, not recombine a set of selected families.|\N|:|[SEASON]|\N|\N|
 |622|MAN|O|WML|Synthetic formation|Forming a synthetic CV in a cross fertilising crop|\N|:|CV|\N|\N|
 |901|MAN|C|NCI|Clone increase traditional|Propagate the clone via the normal vegetative material.|\N|:|[SEASON]|\N|\N|
 |902|MAN|C|NCT|Clone increase tissue culture|Propagate the clone via tissueculture.|\N|:|[SEASON]|\N|\N|
