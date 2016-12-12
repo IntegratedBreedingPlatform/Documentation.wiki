@@ -7,7 +7,7 @@ Further instructions on how to edit the Methods table to customize name generati
 | mid | mtype | mgrp | mcode | mname | mdesc | snametype | separator | prefix| count | suffix |
 |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |
 |1|GEN|G|UGM|Unknown generative method|Unknown generative method for storing historic pedigrees for self fertilizing species.|\N|\N|IB|[SEQUENCE]|\N|
-|4|GEN|G|BDU|"F1 backcross| cytoplasm unknown"|Cross of F1 to recurrent parent when the direction of the cross is unknown for storing historic pedigrees.|snametype|\N|IB|[SEQUENCE]|[BC]|
+|4|GEN|G|BDU|F1 backcross cytoplasm unknown|Cross of F1 to recurrent parent when the direction of the cross is unknown for storing historic pedigrees.|snametype|\N|IB|[SEQUENCE]|[BC]|
 |6|GEN|G|BRU|"F2 backcross| cytoplasm unknown"|Cross of F2 to recurrent parent when the direction of the cross is unknown for storinghistoric pedigrees.|\N|\N|IB|[SEQUENCE]|[BC]|
 |8|GEN|G|CCU|"Cross| cytoplasm  unknown"|"Cross between two plants| unknown  which is female"|\N|\N|IB|[SEQUENCE]|\N|
 |9|GEN|G|PCU|"Population cross| cytoplasm unknown"|"Cross between two populations| unknown which is female"|\N|\N|IB|[SEQUENCE]|\N|
