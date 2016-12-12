@@ -3,7 +3,7 @@ This page provides a checklist of steps for installing and deploying the BMS, an
 ## Installation and Deployment
 **Key Steps for installing and deploying the BMS on a server**
 * **REVIEW AND UPDATE** [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
-* **REVIEW AND UPDATE. Add sections for email server comm setup and BV license server comm setup** [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
+* **REVIEW AND UPDATE. Add section for BV license server comm setup** [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
 
 **Additional resources**
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
