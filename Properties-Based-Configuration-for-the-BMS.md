@@ -49,8 +49,8 @@ This is the heart of the BMS configuration as controlled through file-based prop
 * Tomcat redirect
 * Enable/disable account creation from the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Add a text message to the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
-* Email for Forgotten Password
-* Email for Ask Support
+* Email for Forgotten Password - [detailed instructions] are included in the Additional Steps for BMS 4 Server Installation (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
+* Email for Ask Support [detailed instructions] are included in the Additional Steps for BMS 4 Server Installation (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
 
 ### File
 This configuration file is located at:
