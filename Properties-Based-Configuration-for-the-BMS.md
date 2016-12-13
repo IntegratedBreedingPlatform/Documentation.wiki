@@ -44,13 +44,15 @@ C:\\BMS4\infrastructure\tomcat\webapps\Middleware\classes\middleware.properties
 This is the heart of the BMS configuration as controlled through file-based properties. In this file we configure: 
 * BreedingView
 * Server vs Desktop mode
-* Backup/Restore
+* Backup/Restore* 
 * BMS Version
 * Tomcat redirect
 * Enable/disable account creation from the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Add a text message to the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Email for Forgotten Password - [detailed instructions] are included in the Additional Steps for BMS 4 Server Installation (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
 * Email for Ask Support [detailed instructions] are included in the Additional Steps for BMS 4 Server Installation (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
+
+- **NOTE:** enabling the Backup/Restore function is **only suitable for training installations of the BMS**. Enabling this on a production server opens up the risk of the loss of production data. Check with the IBP before activating this function on your server.
 
 ### File
 This configuration file is located at:
@@ -70,7 +72,7 @@ C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
 | workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
 | workbench.version | Set by scripts and installers during build | (depends on version installed) |
 | workbench.is.server.app | Indicates whether the BMS is installed on a server or on a local desktop computer | True |
-| workbench.is.backup.and.restore.enabled |  | True |
+| workbench.is.backup.and.restore.enabled | Indicates whether the BMS installation is configured to allow backup and restore activities. | True |
 | tomcat.manager.url |  | **(SNC)** http://localhost:48080/manager/text |
 | tomcat.manager.username |  | **(SNC)** tomcat |
 | tomcat.manager.password |  | **(SNC)** tomcat |
