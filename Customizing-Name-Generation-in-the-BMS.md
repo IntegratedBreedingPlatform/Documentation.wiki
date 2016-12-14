@@ -42,6 +42,8 @@ Three commonly-used breeding methods for crosses are single cross, three-way cro
 | 102  | Three-way cross  | IB | [SEQUENCE] | T |
 | 103  | Double cross  | IX[CIMCRS] | [SEQUENCE] | D |
 
+Please refer to [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation) for a full list of the process codes available to use in naming rules.
+
 **Example 1: Single cross**
 
 The [CIMCRS] process code in the _prefix_ column is used to generate a 'cross code' that is the main part of the cross name. It pulls values from variables in the nursery, such as project, season, and location identifiers, to generate this code. The specific format that it generates can be further customized via the BMS configuration files. For more details on both the default behavior of this process code, and on how to customize it, please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Cross-Name-prefixes).
@@ -70,7 +72,7 @@ The generated cross names for this rule would be: IXP1DryLB1D, IXP1DryLB2D, IXP1
 
 Note that the literal strings can include spaces and punctuation characters as needed.
 
-**Additional Notes about Assigning Crossing Methods by Default **
+**Additional Notes about Assigning Crossing Methods by Default**
 
 If the user does not explicitly specify the breeding method to be applied when crosses are created, the BMS will base the method on the status of the parents. In this scenario, the following breeding methods may be applied:
 
@@ -81,3 +83,23 @@ If the user does not explicitly specify the breeding method to be applied when c
 * 107 Backcross
 
 Naming rules should be configured for these methods as well as any others that will be used for crosses in order for automated cross name generation to work.
+
+### Example of Customized Advanced Line Name Format
+
+A commonly-used breeding method for advanced lines is Single Plant Selection. Here is an examples of a name rule for this method and the results it generates. _**Note:** this is an abbreviated representation of the entries in the methods table. Please refer to [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Default-Methods-Table-Configuration) for a full reference._ 
+
+| mid | mname | snametype | separator | prefix | count | suffix |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 205 | Single plant Selection | 5 | - |  | [SEQUENCE] |  |
+
+Please refer to [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation) for a full list of the process codes available to use in naming rules.
+
+**Example 1: Single plant selection**
+
+Unlike cross names, the names for advanced lines take the name of the parent germplasm as the source name, then add onto it according to the rules in place for the method. Because of this, the _separator_ field is used to note what character will separate the source name from the remainder of the name (the selection history). This is often the - character, as shown in this example.
+
+The value in the _snametype_ field determines which name type is assigned to the new name for the new germplasm. In this example, the BMS will assign a name type value of 5, _Derivative Name_.
+
+Otherwise, the name rules for advanced lines work in the same way as for crosses. Process codes and/or literal strings can be inserted into the _prefix_, _count_, and _suffix_ fields to customize the way the selection history portion of the name is generated. In this example, the [SEQUENCE] process code is used to generate a a sequence number for each name generated, just as in the cross name examples shown above. 
+
+Given a parental source name of IB1T for an advanced line, the generated names for this rule would be: IB1T-1, IB1T-2, IB1T-3, etc. 
