@@ -1,0 +1,64 @@
+**NOTE:** These instructions were originally posted on the [IBP Confluence](https://ibplatform.atlassian.net/wiki/display/docs/BMS+Database+Configuration+for+Rules-Based+Naming) site. Going forward, we will maintain this document here.
+
+Name generation for advanced lines and crosses is based on rules that are currently managed in the Breeding Methods table of the BMS database. Similar to the Seed Source string generation that is described [here](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format), rules may consist of: 
+
+* process codes that will be replaced during the generation of the name
+* literal characters or strings that are inserted into the name string as they are shown in the methods table
+
+Process codes are small pieces of logic that the BMS system uses to retrieve or generate a value that is inserted into the name string. The list of process codes currently supported in the BMS is available [here](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation)
+
+The BMS ships with a [default configuration of the Breeding Methods table](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Default-Methods-Table-Configuration) that includes naming rules for selected breeding methods. This means that you can begin using automated naming features in the BMS right away if you are satisfied with the default names that are generated. 
+
+If you need to customize the naming rules formats for your crosses or advanced lines, you can do so by [modifying the configuration of the Breeding Methods table](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Configuring-the-Methods-Table-to-Customize-Name-Generation).
+
+## General Instructions for Customizing Name Rules
+
+The Methods table in the BMS database includes an extensive list of breeding methods that will be associated with germplasm that is created in the system via crossing and advancing. For both processes, the system uses fields in each breeding method record to manage the rules that are used to generate names for the new germplasm.
+
+For cross names, the relevant fields in the table are:
+
+* prefix
+* count
+* suffix 
+
+Names for advanced Lines use these fields, as well as:
+
+* snametype
+* separator
+
+If you need to change the default naming rules to align them with your institutions standards, you can modify the values in these fields by inserting a [process code](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation) and/or a literal character or string. 
+
+When generating cross names, the BMS will read the columns in the methods table from left to right, and assemble the names based on the results of the process codes and any literal strings that are included.
+
+For the names of advanced lines, the system will take the name of the parent germplasm as the source name, then add on to it by executing the naming rules as described above. For these names, the _separator_ field will determine which character is inserted between the source name and the remainder of the name format, which begins the selection history for the germplasm. The _snametype_ field will control which name type is assigned to the new name.
+
+### Examples of Customized Name Formats
+
+Three commonly-used breeding methods for crosses are single cross, three-way cross, and double cross. Here are some examples of customized name rules and the results they generate. _**Note:** this is an abbreviated representation of the entries in the methods table. Please refer to [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Default-Methods-Table-Configuration) for a full reference._ 
+
+| mid | mname | prefix | count | suffix |
+| :--- | :--- | :--- | :--- | :--- |
+| 101  | Single cross  | [CIMCRS] | [SEQUENCE] |  |
+| 102  | Three-way cross  | IB | [SEQUENCE] | T |
+| 103  | Double cross  | IX[CIMCRS] | [SEQUENCE] | D |
+
+**Example 1: Single cross**
+
+
+For example I put the following customizations in methods for single cross, three-way cross, double cross and complex cross.
+
+ 
+
+Strings in braces [ ] are process codes that cause specific programmatic actions, strings without braces are literal strings which will be inserted in the name at particular positions. Note that spaces can be part of literal strings, so to introduce a space between IX and the string produces by [CIMCRS] in the double cross code simply put a space there – IX [CIMCRS] in the prefix column.
+
+
+## Crossing Methods that Can be Assigned by the Default Algorithm
+If the user does not explicitly specify the breeding method to be applied when crosses are created, the BMS will base the method on the status of the parents. In this scenario, the following breeding methods may be applied:
+
+* 101 Single cross
+* 102 Three-way cross
+* 103 Double cross
+* 106 Complex cross
+* 107 Backcross
+
+Naming rules should be configured for these methods as well as any others that will be used for crosses in order for automated cross name generation to work.
