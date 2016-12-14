@@ -32,7 +32,7 @@ When generating cross names, the BMS will read the columns in the methods table 
 
 For the names of advanced lines, the system will take the name of the parent germplasm as the source name, then add on to it by executing the naming rules as described above. For these names, the _separator_ field will determine which character is inserted between the source name and the remainder of the name format, which begins the selection history for the germplasm. The _snametype_ field will control which name type is assigned to the new name.
 
-### Examples of Customized Name Formats
+### Examples of Customized Cross Name Formats
 
 Three commonly-used breeding methods for crosses are single cross, three-way cross, and double cross. Here are some examples of customized name rules and the results they generate. _**Note:** this is an abbreviated representation of the entries in the methods table. Please refer to [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Default-Methods-Table-Configuration) for a full reference._ 
 
@@ -44,15 +44,34 @@ Three commonly-used breeding methods for crosses are single cross, three-way cro
 
 **Example 1: Single cross**
 
+The [CIMCRS] process code in the _prefix_ column is used to generate a 'cross code' that is the main part of the cross name. It pulls values from variables in the nursery, such as project, season, and location identifiers, to generate this code. The specific format that it generates can be further customized via the BMS configuration files. For more details on both the default behavior of this process code, and on how to customize it, please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Cross-Name-prefixes).
 
-For example I put the following customizations in methods for single cross, three-way cross, double cross and complex cross.
+The [SEQUENCE] process code in the _count_ column generates a sequence number for each name generated. 
 
- 
+Assuming these values in the nursery:
 
-Strings in braces [ ] are process codes that cause specific programmatic actions, strings without braces are literal strings which will be inserted in the name at particular positions. Note that spaces can be part of literal strings, so to introduce a space between IX and the string produces by [CIMCRS] in the double cross code simply put a space there – IX [CIMCRS] in the prefix column.
+* Project Prefix = P1
+* Season = Dry
+* Location = LB
 
+The generated cross names would be: P1DryLB1, P1DryLB2, P1DryLB3, etc.
 
-## Crossing Methods that Can be Assigned by the Default Algorithm
+**Example 2: Three-way cross**
+
+In this rule, the literal string _IB_ is used instead of a process code in the _prefix_ field. The [SEQUENCE] code is again used in the _count_ column, and the literal string _T_ is used in the _suffix_ column.
+
+The generated cross names for this rule would be: IB1T, IB2T, IB3T, etc.
+
+**Example 3: Double cross**
+
+In this rule, the literal string _IX_ is used in combination with the [CIMCRS] process code in the Prefix column. The [SEQUENCE] code is once again used in the _count_ column, and the literal string _D_ is used in the _suffix_ column.
+
+The generated cross names for this rule would be: IXP1DryLB1D, IXP1DryLB2D, IXP1DryLB3D, etc. 
+
+Note that the literal strings can include spaces and punctuation characters as needed.
+
+**Additional Notes about Assigning Crossing Methods by Default **
+
 If the user does not explicitly specify the breeding method to be applied when crosses are created, the BMS will base the method on the status of the parents. In this scenario, the following breeding methods may be applied:
 
 * 101 Single cross
