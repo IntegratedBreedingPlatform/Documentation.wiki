@@ -139,6 +139,7 @@ Please see [this page](https://github.com/IntegratedBreedingPlatform/Documentati
 ### Purpose
 In this file we configure:
 * Crossing
+* Cross name prefix generation - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Cross-Name-Prefixes)
 
 ### File
 This configuration file is located at:
