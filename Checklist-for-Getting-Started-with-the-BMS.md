@@ -22,8 +22,7 @@ These pages provide background information and instructions for how to customize
 * [Customizing Column Headings](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Column-Headings) (pending)
 * [Customizing Name Generation in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Overview-of-Name-Generation-in-the-BMS)
 * [Customizing the Seed Source format](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format)
-* [Customizing Cross Name prefixes](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Cross-Name-prefixes) (pending)
-* Customizing Coded Name generation (pending)
+* [Customizing Cross Name prefixes](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Cross-Name-prefixes)
 
 **References**
 * [Process Codes Available for Use in Name Generation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation)
