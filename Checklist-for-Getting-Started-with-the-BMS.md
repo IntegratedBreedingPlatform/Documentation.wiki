@@ -18,14 +18,16 @@ This page provides a summary of the properties files that are available to confi
 ## BMS Customization
 These pages provide background information and instructions for how to customize various aspects of the BMS to suit your breeding program.
 
-* [How to Customize the BMS Login Screen](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen): enable users to create accounts, add a custom logo or text 
-* [How to Customize Column Headings](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Column-Headings) (pending)
+* [Customizing the BMS Login Screen](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen): enable users to create accounts, add a custom logo or text 
+* [Customizing Column Headings](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Column-Headings) (pending)
 * [Customizing Name Generation in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Overview-of-Name-Generation-in-the-BMS)
-* _Reference:_ [Process Codes Available for Use in Name Generation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation)
-* _Reference:_ [Default Methods Table Configuration](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Default-Methods-Table-Configuration) (pending)
-* [How to Customize the Seed Source format](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format) (pending)
-* [How to Customize Cross Name prefixes](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Cross-Name-prefixes) (pending)
-* How to Customize Coded Name generation (pending)
+* [Customizing the Seed Source format](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format) (pending)
+* [Customizing Cross Name prefixes](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Cross-Name-prefixes) (pending)
+* Customizing Coded Name generation (pending)
+
+**References**
+* [Process Codes Available for Use in Name Generation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Process-Codes-Available-for-Use-in-Name-Generation)
+* [Default Methods Table Configuration](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Default-Methods-Table-Configuration)
 
 ## Upgrading Your BMS Installation
 This page provides instructions for how to upgrade your BMS server installation.
