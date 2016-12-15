@@ -6,29 +6,43 @@ The BMS supports automated name generation for Crosses based on rules stored in 
 
 Cross name prefixes, also called cross codes, are constructed by the system as part of the cross naming process. The [CIMCRS] process code reads the format that is defined in the Crossing properties file, constructs the prefix, and inserts it into the new cross names according to the rest of the rule specified in the Breeding Methods table. 
 
+The Crossing properties file can be found at:
+
+C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\crossing.properties
+
 As with the [Seed Source format definitions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-the-Seed-Source), the format for the cross name prefix consists of placeholders that will be replaced during the generation of the string, along with literal characters that are inserted into the string as they are shown in the configuration file. Some elements of these formats rely on variables being present in the nursery or trial, as detailed below.
 
+**Example: Default Cross Name Prefix for Nurseries** 
 
-The [CIMCRS] process code was developed for CIMMYT wheat cross names are requires a second level of configuration in the Fieldbook crossing properties file:
-C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\crossing.properties where the following keys are set:
+The default format for cross name prefixes for nurseries is [PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LOCATION]. Given a nursery with the following details:
 
-# Format strings for breeders cross id nursery
-breeders.cross.id.nursery=[PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LOCATION]
+* Project Prefix = P1
+* Habitat Designation = IB
+* Season = A
+* Location = L1
 
-# Format strings for breeders cross id trail
-breeders.cross.id.trial=[PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LOCATION]
+The cross name prefix will expand to: **P1IBAL1**
 
-These settings have the following effect:
+### Placeholders Available to Use in Cross Name Prefixes
+Currently, the following placeholders are supported in the cross name prefix format string: 
 
-# [PROJECT_PREFIX] replaced by the value of PROJECT_PREFIX (cvterm id = 3001) variable if it is present in nursery settings or trial instance settings and has a non empty value. Defaulted to empty string otherwise.
+* **[PROJECT_PREFIX]** replaced by the value of PROJECT_PREFIX (cvterm id = 3001) variable if it is present in nursery settings or trial instance settings and has a non empty value. Defaulted to empty string otherwise.
+* **[HABITAT_DESIGNATION]** replaced by the value of HABITAT_DESIGNATION variable (cvtermId = 3002) variable if it is present in nursery settings or trial instance settings and has a non empty value. Defaulted to empty string otherwise.
+* **[SEASON]** replaced by the value of SEASON_VAR (cvterm id = 8371) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to current year and month in YYYYMM format otherwise.
+* **[LOCATION]** replaced by the value of LOCATION_ABBR (cvterm id = 8189) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to empty string otherwise.
 
-# [HABITAT_DESIGNATION] replaced by the value of HABITAT_DESIGNATION variable (cvtermId = 3002) variable if it is present in nursery settings or trial instance settings and has a non empty value. Defaulted to empty string otherwise.
+### Changing the Cross Name Prefix Formats
 
-# [SEASON] replaced by the value of SEASON_VAR (cvterm id = 8371) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to current year and month in YYYYMM format otherwise.
+If you need to change the default formats to match your institution's standards, you can do so by editing the format definitions in the Crossing properties file.
 
-# [LOCATION] replaced by the value of LOCATION_ABBR (cvterm id = 8189) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to empty string otherwise.
+This properties file is located at:
 
-It appears that the variables HABITAT_DESIGNATION and SEASON_VAR are CIMMYT terminology and the actual variables can have different names. For example in my test program the variables are TARGET_REGION and CROP_SEASON _CODE, with properties Target Region and Season respectively. (It may be that any variables with these properties will do).
+C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\crossing.properties (as long as the BMS is installed in the default location).
 
-I think any parts of these CIMCRS settings [PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LOCATION])
-can be omitted and I thing literal strings (seperators) can be introduces a plain text between the elements. (If a user wants a / separator the // must be entered)
+Edit this property in the file to change the way the cross name prefixes are generated:
+
+* breeders.cross.id.nursery=[PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LOCATION]
+
+You can add, remove, or rearrange the placeholders listed above to specify the elements you would like in the cross name prefix, and also their order. You can also add, remove, or change the separator characters between the elements, and add literal strings that will be inserted as-is.
+
+Once you have saved your changes to the properties file, you will need to restart the BMS before they will take effect.
