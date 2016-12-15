@@ -18,6 +18,8 @@ The default format for Seed Source strings for trials is [NAME]:[LOCATION]:[SEAS
 
 The Seed Source string will expand to: **MyTrial:L1:A:1**
 
+### Placeholders Available to Use in Seed Source Strings
+
 Currently, the following placeholders are supported in the origin format string: 
 
 * **[NAME]** replaced by the name of the nursery/trial.
@@ -32,11 +34,11 @@ All other characters included in the format string are inserted as is, with the 
 
 **Example: Default Seed Source Strings for Nurseries** 
 
-The BMS also supports the default format [NAME]:[PLOTNO] for Seed Source strings for nurseries. For a nursery named MyNursery, this would expand to MyNursery:1
+The BMS also supports the default format [NAME]:[PLOTNO] for Seed Source strings for nurseries. For a nursery named MyNursery, this would expand to **MyNursery:1**
 
 ### Changing the Default Seed Source Formats
 
-If you need to change the default formats to match your institution's standards, you can do so by editing the format definitions in the Fieldbook Properties file.
+If you need to change the default formats to match your institution's standards, you can do so by editing the format definitions in the Fieldbook properties file.
 
 This properties file is located at:
  
