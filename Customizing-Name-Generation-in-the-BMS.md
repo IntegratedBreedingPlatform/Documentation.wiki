@@ -1,5 +1,7 @@
 **NOTE:** These instructions were originally posted on the [IBP Confluence](https://ibplatform.atlassian.net/wiki/display/docs/BMS+Database+Configuration+for+Rules-Based+Naming) site. Going forward, we will maintain this document here.
 
+## Introduction
+
 Name generation for advanced lines and crosses is based on rules that are currently managed in the Breeding Methods table of the BMS database. Similar to the Seed Source string generation that is described [here](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format), rules may consist of: 
 
 * process codes that will be replaced during the generation of the name
@@ -9,7 +11,7 @@ Process codes are small pieces of logic that the BMS system uses to retrieve or 
 
 The BMS ships with a [default configuration of the Breeding Methods table](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Default-Methods-Table-Configuration) that includes naming rules for selected breeding methods. This means that you can begin using automated naming features in the BMS right away if you are satisfied with the default names that are generated. 
 
-If you need to customize the naming rules formats for your crosses or advanced lines, you can do so by [modifying the configuration of the Breeding Methods table](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Configuring-the-Methods-Table-to-Customize-Name-Generation).
+If you need to customize the naming rules formats for your crosses or advanced lines, you can do so by modifying the configuration of the Breeding Methods table, as described below.
 
 ## General Instructions for Customizing Name Rules
 
