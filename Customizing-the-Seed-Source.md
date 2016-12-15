@@ -1,7 +1,7 @@
 ## Introduction
 The BMS generates Seed Source strings based on settings defined in a [properties file](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS). The BMS ships with a default formats for this string in the Fieldbook properties file, which you can begin using right away. If you need to customize the Seed Source formats, you can do so by modifying the properties file, as described below. 
 
-### Modifying Seed Source Formats
+### How Seed Source Formats are Generated
 Seed source (also called origin or plot code) strings for newly created germplasm are created when advancing or making crosses. These strings follow the format configured in the Fieldbook properties file, which can be found at:
 
 C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties
