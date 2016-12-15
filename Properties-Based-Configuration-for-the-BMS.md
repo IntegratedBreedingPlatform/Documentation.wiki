@@ -112,8 +112,8 @@ C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
 ### Purpose
 In this file we configure:
 * Pedigree Generation
-* StockID generation
-* Seed Source/Origin String generation
+* Seed Source/Origin String generation - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format)
+* StockID generation - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format)
 
 ### File
 This configuration file is located at:
@@ -133,32 +133,7 @@ C:\\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties
 | germplasm.origin.trials.wheat |  | n/a | [NAME]:[LOCATION]:[SEASON]:[PLOTNO] |
 | germplasm.origin.trials.maize |  | n/a | [NAME]:[LOCATION]:[SEASON]:[PLOTNO] |
 
-### Additional Notes on StockID and Seed Source Generation
-**StockIDs**
-stockid.rules=IDENTIFIER,NOTATION,SEPARATOR
-
-**Seed Source**
-Germplasm origin (also interchangeably called seed source or plot code) strings for newly created germplasm e.g. are created when advancing or making crosses based on formats configured in the properties file. Some elements of these formats rely on variables being present in the nursery or trial, as detailed below.
-
-The formats consist of placeholders that will be replaced during the generation of the string, along with literal characters that are inserted into the string as they are shown in the configuration file.
-
-**Example:** the format [LOCATION][SEASON]-[NAME]-[PLOTNO] expands to AF15A-MyNursery-1
-
-Currently, the following placeholders are supported in the origin format string.
-* **[NAME]** replaced by the name of the nursery/trial.
-* **[LOCATION]** replaced by the value of LOCATION_ABBR (cvterm id = 8189) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to empty string otherwise.
-* **[SEASON]** replaced by the value of Crop_season_Code (cvterm id = 8371) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to current year and month in YYYYMM format otherwise.
-* **[PLOTNO]** replaced by the value of PLOT_NO (cvterm id = 8200) assigned to the germplasm
-* **[SELECTION_NUMBER]** replaced by a dash ("-") + the selection number (ear/plant number) IF advancing method results in selection of multiple plants/ears per plot. Nothing is applied if all plots are selected.
-
-The list of placeholders can be expanded to include other variables with a minimal amount of development.
-
-All other characters in the format string are inserted as is, with the exception of the \ character (backslash). If this is expected to be used as separator in between the placeholder components, two of those characters must be used for a single one to appear in final output.
-This is because a single \ character is a special programming construct to mean escaping for Strings in the Java programming language.
-
-**Example:** [LOCATION]\\[PLOTNO] is used when a single backslash character is expected to be generated between location and plot number.
-
-The BMS supports default origin formats for both nurseries and trials, as well as distinct formats for the Wheat and Maize crops for CIMMYT in nurseries and trials.
+Please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format) for additional details on how Seed Source and StockID strings are generated in the BMS, and on how to customize them.
 
 ## Crossing Manager Config
 ### Purpose
