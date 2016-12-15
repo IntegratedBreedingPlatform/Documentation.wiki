@@ -36,4 +36,17 @@ The BMS also supports the default format [NAME]:[PLOTNO] for Seed Source strings
 
 ### Changing the Default Seed Source Formats
 
-If you need to change the default formats to match your institution's standards, you can do so by opening the Fieldbook Properties file and making changes to the order of the elements or the separators between the elements. You can also add literal strings that will be inserted as-is. Once you have saved these changes to the properties file, you will need to restart the BMS before they will take effect.
+If you need to change the default formats to match your institution's standards, you can do so by editing the format definitions in the Fieldbook Properties file.
+
+This properties file is located at:
+ 
+C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties (as long as the BMS is installed in the default location).   
+
+Edit these two properties in the file to change the way the Seed Source strings are generated:
+
+* Nurseries: germplasm.origin.nurseries.default
+* Trials: germplasm.origin.trials.default
+
+You can add, remove, or rearrange the placeholders listed above to specify the elements you would like in the Seed Source strings, and also their order. You can also add, remove, or change the separator characters between the elements, and add literal strings that will be inserted as-is.
+
+Once you have saved your changes to the properties file, you will need to restart the BMS before they will take effect.
