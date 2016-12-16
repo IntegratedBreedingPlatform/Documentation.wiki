@@ -75,6 +75,10 @@ This configuration file is located at:
 | workbench.version | Set by scripts and installers during build | (depends on version installed) |
 | workbench.is.server.app | Indicates whether the BMS is installed on a server or on a local desktop computer | True |
 | workbench.is.backup.and.restore.enabled | Indicates whether the BMS installation is configured to allow backup and restore activities. | True |
+| workbench.import.germplasm.permissible.roles | Roles who can import Germplasm | e.g ADMIN,BREEDER |
+| bms.is.web.enabled | Used by the server to know whether Breeding View is local or remote | true |
+
+### Tomcat Settings ###
 | tomcat.manager.url |  | **(SNC)** http://localhost:48080/manager/text |
 | tomcat.manager.username |  | **(SNC)** tomcat |
 | tomcat.manager.password |  | **(SNC)** tomcat |
@@ -85,30 +89,20 @@ This configuration file is located at:
 | Configuration Item  | Details | Default Setting |
 | :--- | :--- | :--- |
 | workbench.enable.create.account | Sets whether the login screen includes a link to allow users to create their own BMS accounts | false |
+| institute.logo.path | The place where your institution logo is found | |
 | footer.message | Sets a text message to appear on the login screen | |
 
 **SMTP Settings for Forgot password functionality – (CAREFUL – consult IBP)**
 
 | Configuration Item  | Details | Default Setting |
 | :--- | :--- | :--- |
-| mail.server.host |  | smtp.mandrillapp.com |
+| mail.server.host |  |  |
 | mail.server.port |  | 587 |
 | mail.server.protocol |  | SMTP |
-| mail.server.username |  | bms-leafnode-test@outlook.ph |
-| mail.server.sender.email |  | bms-leafnode-test@outlook.ph |
-| mail.server.password |  | iBJX2hG-VIPYrXEz-Cgm3w |
+| mail.server.username |  |  |
+| mail.server.sender.email |  |  |
+| mail.server.password |  |  |
 | reset.expiry.hours |  | 24 |
-
-**SMTP Settings for Ask Support functionality – (SNC)**
-
-| Configuration Item  | Details | Default Setting |
-| :--- | :--- | :--- |
-| support.mail.server.host |  | ibp.imgx.ca |
-| support.mail.server.port |  | 25 |
-| support.mail.server.protocol |  | SMTP |
-| support.mail.server.username |  | ibp@integratedbreeding.net |
-| support.mail.server.sender.email |  | ibp@integratedbreeding.net |
-| support.mail.server.password |  | wTrREwbNeHTQ |
 
 ## Fieldbook Config
 ### Purpose
