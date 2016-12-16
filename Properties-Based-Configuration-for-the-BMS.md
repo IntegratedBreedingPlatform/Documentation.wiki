@@ -119,20 +119,17 @@ This configuration file is located at:
 ### Details
 | Configuration Item  | Details | Default Setting | CIMMYT Settings |
 | :---                | :---    | :---            | :---            |
-| pedigree.profile | | default | cimmyt |
-| wheat.generation.level | generation levels are numeric and unlimited | 0| |
-| default.generation.level | generation levels are numeric and unlimited | 1 | |
-| stockid.rules |  | **(SNC)** IDENTIFIER,NOTATION,SEPARATOR |  |
-| germplasm.origin.nurseries.default |  | [NAME]:[PLOTNO] |  |
-| germplasm.origin.nurseries.wheat |  | n/a | [LOCATION]\\[SEASON]\\[NAME]\\[PLOTNO] |
-| germplasm.origin.nurseries.maize |  | n/a | [LOCATION][SEASON]-[NAME]-[PLOTNO] |
-| germplasm.origin.trials.default |  | [NAME]:[LOCATION]:[SEASON]:[PLOTNO] |  |
-| germplasm.origin.trials.wheat |  | n/a | [NAME]:[LOCATION]:[SEASON]:[PLOTNO] |
-| germplasm.origin.trials.maize |  | n/a | [NAME]:[LOCATION]:[SEASON]:[PLOTNO] |
+| upload.directory | directory where temporary uploads are held | (SNC) |
+| url.program.locations | Should not change | ibpworkbench/content/ProgramLocations?programId= |
+| url.program.breeding.methods | Should not change | ibpworkbench/content/ProgramMethods?programId= |
+| url.germplasm.details | Should not change | ibpworkbench/maingpsb/germplasm- |
+| design.runner | Allows configuration of the Design Engine | BVDesignRunner or MockDesignRunner |
+| naming.rules | Rules used in the Rules Engine | RootNameGenerator,Separator,Prefix,Count,Suffix |
+| preset.design.enabled.crops | Comma separated list of crop names (case sensitive) to enable preset experimental design template options for. | wheat |
+| delete.old.format.temp | set this to the location of the Excel file to use |  |
+| dataset.import.maximum.row.limit | The maximum number of rows that the dataset importer can process | 10000 |
+| workbench.installation_dir | Workbench Installation Directory | C:\\BMS4 |
 
-Please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format) for additional details on how Seed Source and StockID strings are generated in the BMS, and on how to customize them.
-
-For more information on how germplasm names are generated for Crosses and Advanced lines, please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Name-Generation-in-the-BMS).
 
 ## Crossing Manager Config
 ### Purpose
