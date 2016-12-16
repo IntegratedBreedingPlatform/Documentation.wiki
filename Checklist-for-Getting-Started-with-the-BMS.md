@@ -19,7 +19,7 @@ This page provides a summary of the properties files that are available to confi
 These pages provide background information and instructions for how to customize various aspects of the BMS to suit your breeding program.
 
 * [Customizing the BMS Login Screen](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen): enable users to create accounts, add a custom logo or text 
-* [Customizing Column Headings](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Column-Headings) (pending)
+* [Customizing Column Headings](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Column-Headings)
 * [Customizing Name Generation in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Overview-of-Name-Generation-in-the-BMS)
 * [Customizing the Seed Source format](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format)
 * [Customizing Cross Name prefixes](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-Cross-Name-prefixes)
