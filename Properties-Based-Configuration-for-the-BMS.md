@@ -145,6 +145,23 @@ This configuration file is located at:
 [INSTALL_DIR]\infrastructure\tomcat\webapps\BreedingManager\classes\crossing.properties
 (default INSTALL_DIR = C:\\BMS4\)
 
+### Notes on Germplasm Origin String formatting
+
+* Formats for the germplasm origin (also interchangeably called seed source or plot code) strings for newly created germplasm e.g. when advancing.
+* Currently following place holders are supported in the origin format string.
+
+*     [NAME] replaced by the name of the nursery/trial.
+* [LOCATION] replaced by the value of LOCATION_ABBR (cvterm id = 8189) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to empty string otherwise.
+*   [SEASON] replaced by the value of SEASON_VAR (cvterm id = 8371) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to current year and month in YYYYMM format otherwise.
+*   [PLOTNO] replaced by the value of PLOT_NO (cvterm id = 8200) assigned to the germplasm
+* [SELECTION_NUMBER] replaced by a dash ("-") + the selection number (ear/plant number) IF advancing method results in selection of multiple plants/ears per plot. Nothing is applied if all plots are selected.
+
+All other characters in the format string are kept as is.
+
+ **PLEASE NOTE**: If the \ character (backslash) is expected to be used as separator in between the place holder components, two of those characters must be used for a single one to appear in final output.
+* e.g. [LOCATION]\\[PLOTNO] when a single backslash character is expected to be generated between location and plot number.
+* This is because a single \ character is a special programming construct to mean escaping for Strings in Java programming language.
+
 ### Details
 | Configuration Item  | Details | Default Setting | CIMMYT Settings |
 | :---                | :---    | :---            | :---            |
@@ -152,5 +169,14 @@ This configuration file is located at:
 | wheat.generation.level | generation levels are numeric and unlimited | 0 |  |
 | default.generation.level | generation levels are numeric and unlimited | 1 |  |
 | stockid.rules |  | **(SNC)** IDENTIFIER,NOTATION,SEPARATOR |  |
+| hybrid.breeding.methods | # Comma separated list of breeding method ids (mid in methods table) that are considered Hybrid methods. | |
+| germplasm.origin.nurseries.default | # Nurseries for all crops except wheat and maize (see below) will use the following default formats | |
+| germplasm.origin.nurseries.wheat | # Format strings for Maize nurseries. These are usually customized at CIMMYT. Kept the same as defaults elsewhere. | |
+| germplasm.origin.nurseries.maize| # Format strings for Wheat nurseries. These are usually customized at CIMMYT. Kept the same as defaults elsewhere. |  |
+| germplasm.origin.trials.default | # Trials for all crops except wheat and maize (see below) will use the following default formats: |  |
+| germplasm.origin.trials.wheat | # Format strings for Maize trials. These are usually customized at CIMMYT. Kept the same as defaults elsewhere. |  |
+| germplasm.origin.trials.maize | # Format strings for Wheat trials. These are usually customized at CIMMYT. Kept the same as defaults elsewhere. |  |
+| breeders.cross.id.nursery | # Format strings for breeders cross id nursery |  |
+| breeders.cross.id.trial | # Format strings for breeders cross id trail |  |
 
 For more information on how germplasm names are generated for Crosses and Advanced lines, please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Name-Generation-in-the-BMS).
