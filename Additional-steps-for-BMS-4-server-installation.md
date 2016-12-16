@@ -99,17 +99,6 @@ Test-NetConnection -InformationLevel detailed -ComputerName portquiz.net -Port 4
 ![]
 (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/SMTP-port_closed.png)
 
-## Update Breeding View License
-BMS 4 beta 6 installer carries the expiring license for running the trial designs via Manage Trials.  When this installer is used, pls. replace the license file. 
-
-Steps:
-
-1. Go to this folder
-1. C:\BMS4\tools\breeding_view\bin
-
-Replace with a new license file _breedingview.lic_ with current Expiry. Contact support if you need a copy of the current licence.
-
-
 ## Update Microsoft Runtime Libraries when Resolvable Incomplete Block design via Manage Trial is failing
 
 Breeding View is a 32-bit app built using Visual Studio 2008 and so it requires the runtime libraries x86 version for 2008 SP1.  BMS runs the package from the Breeding View when generating trial designs.  When choosing Resolvable Incomplete Block design from Manage Trials is giving an error (pls. see image & JIRA below), pls. download the file and follow the installation steps to update the Microsoft runtime libraries on the server.
