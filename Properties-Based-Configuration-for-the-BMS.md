@@ -50,7 +50,7 @@ This is the heart of the BMS configuration as controlled through file-based prop
 * Enable/disable account creation from the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Add a text message to the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Email for Forgotten Password - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation) are included in **Additional Steps for BMS 4 Server Installation** 
-* Email for Ask Support [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation) are included in **Additional Steps for BMS 4 Server Installation** 
+* Email for Ask Support - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation) are included in **Additional Steps for BMS 4 Server Installation** 
 
 - **NOTE:** enabling the Backup/Restore function is **only suitable for training installations of the BMS**. Enabling this on a production server opens up the risk of the loss of production data. Check with the IBP before activating this function on your server.
 
@@ -135,6 +135,8 @@ C:\\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties
 
 Please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format) for additional details on how Seed Source and StockID strings are generated in the BMS, and on how to customize them.
 
+For more information on how germplasm names are generated for Crosses and Advanced lines, please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Name-Generation-in-the-BMS).
+
 ## Crossing Manager Config
 ### Purpose
 In this file we configure:
@@ -152,3 +154,5 @@ C:\\BMS4\infrastructure\tomcat\webapps\BreedingManager\classes\crossing.properti
 | wheat.generation.level | generation levels are numeric and unlimited | 0 |  |
 | default.generation.level | generation levels are numeric and unlimited | 1 |  |
 | stockid.rules |  | **(SNC)** IDENTIFIER,NOTATION,SEPARATOR |  |
+
+For more information on how germplasm names are generated for Crosses and Advanced lines, please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Name-Generation-in-the-BMS).
