@@ -28,7 +28,8 @@ Database connection properties. Only change if the database is resident on a dif
 
 ### File
 This configuration file is located at:
-C:\\BMS4\infrastructure\tomcat\webapps\Middleware\classes\middleware.properties
+[INSTALL_DIR]\infrastructure\tomcat\webapps\Middleware\classes\middleware.properties
+(default INSTALL_DIR = C:\\BMS4\)
 
 ### Details
 | Configuration Item  | Details | Default Setting | CIMMYT Settings |
@@ -56,7 +57,8 @@ This is the heart of the BMS configuration as controlled through file-based prop
 
 ### File
 This configuration file is located at:
-C:\\BMS4\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
+[INSTALL_DIR]\infrastructure\tomcat\webapps\IBPWorkbench\classes\workbench.properties
+(default INSTALL_DIR = C:\\BMS4\)
 
 ### Details
 | Configuration Item  | Details | Default Setting |
@@ -117,7 +119,8 @@ In this file we configure:
 
 ### File
 This configuration file is located at:
-C:\\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties
+[INSTALL_DIR]\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties
+(default INSTALL_DIR = C:\\BMS4\)
 
 ### Details
 | Configuration Item  | Details | Default Setting | CIMMYT Settings |
@@ -145,7 +148,8 @@ In this file we configure:
 
 ### File
 This configuration file is located at:
-C:\\BMS4\infrastructure\tomcat\webapps\BreedingManager\classes\crossing.properties
+[INSTALL_DIR]\infrastructure\tomcat\webapps\BreedingManager\classes\crossing.properties
+(default INSTALL_DIR = C:\\BMS4\)
 
 ### Details
 | Configuration Item  | Details | Default Setting | CIMMYT Settings |
