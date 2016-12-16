@@ -3,7 +3,7 @@ This page provides a checklist of steps for installing and deploying the BMS, an
 ## Installation and Deployment
 **Key Steps for installing and deploying the BMS on a server**
 * **REVIEW AND UPDATE** [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
-* **REVIEW AND UPDATE. Add section for BV license server comm setup** [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
+* **REVIEW AND UPDATE** [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
 
 **Working with the Breeding View Tools**
 * [Setting up the License for Breeding View Design and Analysis Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools) (pending)
