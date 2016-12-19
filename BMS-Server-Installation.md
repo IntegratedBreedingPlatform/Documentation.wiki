@@ -42,22 +42,9 @@ Post installation navigate to the **BMSTomcatw.exe** file. This file can be foun
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Tomcat%20Service%20Configuration.png)
 
-We need configure Java heap size. To do this please navigate to Java tab and increase the **maximum memory pool size** from 4096 to **8192**.
+We need configure Java heap size. To do this please navigate to Java tab and increase the **maximum memory pool size** from 4096 to **6192**.
 
-We are giving the BMS 8GB of ram. Thats all for the BMS application side of things. Easy :)
-
-## Optimize MySQL
-A standard MySQL installation is poorly configured. We must configure MySQL ini file post installation. Use https://tools.percona.com/ to configure MySql server according to you sever specifications. This is a good starting point for MySQL setting. Once done please replace your my.ini file (C:\BMS4\infrastructure\mysql) with the configuration provided. Be careful and make sure you do not overwrite and critical setting such as **datadir** and the **port** used. 
-Please note you will need to append extra setting which are listed below.
-
-`innodb_lock_wait_timeout=10000`
-`transaction_isolation = READ-COMMITTED`
-`innodb_flush_log_at_trx_commit=2`
-`innodb_locks_unsafe_for_binlog = 1`
-
-Once you have configured your my.ini file please restart mysql. Please also download and install MySQL Tuner https://github.com/pmachapman/mysqltuner/. Please note you will need to optimise MySQL on a regular basis.
-
-Restart the BMS and profit.
+We are giving the BMS 6GB of RAM. Your decision to set the Java Heap Size must be based on machine specifications. Do not use ALL available RAM for the Java Heap, or other process will be impacted.
 
 # Multi Server Installation
 We recommend installing BMS on multiple servers. Install the BMS application on one server and MySQL database on a different one. 
@@ -84,20 +71,6 @@ We are giving the BMS 16GB of ram. Thats all for the BMS application side of thi
 * **OS** - Windows. Linux works similarly but we are challenged in functionality for a complete Linux deploy.
 * **Hardware** - At least 16GB or memory with SSD based storage. Note on virtualized hardware we are looking for as many IOPS as possible. Looking for at least 20000 IOPS from the storage device. You can use FIO to measure IOPS on your current hardware. 
 
-### Post Installation Steps
-A standard MySQL installation is poorly configured. We must configure MySQL ini file post installation. Use https://tools.percona.com/ to configure MySql server according to you sever specifications. This is a good starting point for MySql setting. Once done please replace you my.ini file (C:\BMS 4\infrastructure\mysql) with the configuration provided. 
-
-Please note you will need to append additional setting which are listed below.
-
-`innodb_lock_wait_timeout=10000`
-`transaction_isolation = READ-COMMITTED`
-`innodb_flush_log_at_trx_commit=2`
-`innodb_locks_unsafe_for_binlog = 1`
-
-Note I am assuming that the MySQL server is only being used for BMS. If you are using a shared MySQL we will leave it up to the DBA to come up with the right configuration settings for your needs.
-
-Restart the server and copy over all database created on the local MySQL installed by the BMS.
-
 Create a database.properties file which has the following details. Please note the crop database need to have the same connection details as the workbench database. 
 
 `db.host=${db.host}`
@@ -110,13 +83,7 @@ Now navigate to the following classes and copy the newly created database.proper
 
 `C:\BMS 4\infrastructure\tomcat\bmsapi\WEB-INF\classes`
 `C:\BMS 4\infrastructure\tomcat\BreedingManager\WEB-INF\classes`
-`C:\BMS 4\infrastructure\tomcat\DatasetImporter\WEB-INF\classes`
 `C:\BMS 4\infrastructure\tomcat\Fieldbook\WEB-INF\classes`
-`C:\BMS 4\infrastructure\tomcat\GermplasmStudyBrowser\WEB-INF\classes`
-`C:\BMS 4\infrastructure\tomcat\IBPWebService\WEB-INF\classes`
 `C:\BMS 4\infrastructure\tomcat\ibpworkbench\WEB-INF\classes`
 
-Restart MySQL and BMS and profit.
-
-### Install MySQL Tuner
-A database needs to be maintained. We recommend installing http://mysqltuner.com/ and running the application on a regular basis.
+Restart MySQL and BMS.
