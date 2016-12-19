@@ -6,18 +6,18 @@ It is imperative to optimise the BMS post installation.  This document outlines 
 * **Multi Server Installation** - In this scenario we install the BMS and MySQL on different machines. This is the preferred option for an enterprise deployment. Ensure a high speed network connection exists between the application and the DB server. 
 
 # Single Server Installation
-The BMS installation will by default install the application server and the database on the same machine, but can be installed on two machines. One machine hosts the BMS application which the other hosts the database i.e. MySQL. Install on a single server when one does not have access to two machines. This document will cover single machine installation. For dual machine installation, contact the Lafnode Team and we will work with you to refine the process.
+The BMS installation will by default install the application server and the database on the same machine, but can be installed on two machines. One machine hosts the BMS application which the other hosts the database i.e. MySQL. Install on a single server when one does not have access to two machines. This document will cover single machine installation. For dual machine installation, contact the Leafnode Team and we will work with you to refine the process.
 
 ## Hardware and OS
 Single server installation requires a Windows based machine. In order to be performant the machine must have:
-* 16GB of Ram
+* 8-16GB of Ram
 * At least 4 cores
-* SSD disk. If you are using virtualised hardware make sure the IOPS provided are at least above 15,000. The more the better. We try to look for systems above 20,000.
+* SSD disk. If you are using virtualised hardware make sure the IOPS provided are at least above 10,000. 
 
 ## Installation
 * Download the install4J installer executable provided.
 * Run the executable. This installer will install the BMS into the C:\\BMS4 directory and we recommend for now to accept this default.
-* Choose the crops you would like to administer. For CIMMYT, wheat will be first selected. Maize is an option as well. Do not install crops you do not need, as this will consume extra computer resource. Extra crops can be installed later.
+* Choose the crops you would like to administer. Do not install crops you do not need, as this will consume extra computer resource. Extra crops can be installed later.
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Screen%201.png)
 
@@ -28,10 +28,6 @@ Single server installation requires a Windows based machine. In order to be perf
 * The installer will install DB schema and software.
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/CreateWheat.png)
-
-* The installer will ask if you want to start the BMS - **DO NOT SELECT THIS CHECKBOX!** The Tomcat Web Server should be now running as a service. This is a redundant option we will remove from the installer.
-
-![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/DoNotClick.png)
 
 * Check that the service is running
 
