@@ -35,4 +35,4 @@ These pages provide background information and instructions for how to customize
 ## Upgrading Your BMS Installation
 This page provides instructions for how to upgrade your BMS server installation.
 
-* **REVIEW AND UPDATE** [Zip Package War File Upgrade for BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Zip-Package-War-File-Upgrade-For-BMS-Server-Installations)
+* **REVIEW AND UPDATE** [Zip Package War File Upgrade of BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Zip-Package-War-File-Upgrade-of-BMS-Server-Installations
