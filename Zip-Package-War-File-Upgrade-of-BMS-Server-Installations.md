@@ -28,9 +28,7 @@ Following are the tools you need for the upgrade process:
 ## Summary of Steps
 Here’s a quick summary of the process of updating your BMS web apps install. Following sections have detailed instructions.
 
-1. Download the distribution containing the BMS application WAR (Web Application Archive) files here:
-a. CIMMYT build: https://drive.google.com/file/d/0ByhbZdhHax8haXhGQW5XN25YMms/view
-b. General release build: https://drive.google.com/file/d/0ByhbZdhHax8hWno2OHN2ekVaSjA/view
+1. Download the distribution containing the BMS application WAR (Web Application Archive) files 
 2. Stop the BMS if it is already running by stopping the BMSTomcat service.
 3. Backup the current BMS application deployment folder:  C:\BMS4\infrastructure\tomcat\webapps
 4. Extract the WAR files using a zip extractor application. 
@@ -42,13 +40,9 @@ b. General release build: https://drive.google.com/file/d/0ByhbZdhHax8hWno2OHN2e
 
 List of web applications contained in the distribution package are:
 1. BreedingManager.war
-2. DatasetImporter.war
-3. Fieldbook.war
-4. GermplasmStudyBrowser.war
-5. IBPWebService.war
-6. ibpworkbench.war
-7. GDMS.war
-8. bmsapi.war
+2. Fieldbook.war
+3. ibpworkbench.war
+4. bmsapi.war
 
 WAR files are just like the compressed zip files. Extract each war file using a zip extractor tool. The result should be a folder with the same name as the WAR file. This is what we copy to the BMS4 **webapps** folder.
 
@@ -95,10 +89,6 @@ Generation of pedigree information is controlled by following configuration file
 Open the file **crossing.properties** in a text editor (i.e. notepad) to view or edit.
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/3bf05995c7b99c642fa016795514555b18f7dca9/crossing.prop.png)
- 
-### CIMMYT Pedigree Profile
-
-CIMMYT builds have a special setting for pedigree configuration, verify that the Fieldbook and Breeding Manager application have the correct setting. Make sure `**pedegree.profile=cimmyt**` is present in both Fieldbook and BreedingManager application property files.
 
 ### Default Pedigree Profile
 Make sure `**pedegree.profile=default**` is present in both Fieldbook and BreedingManager application **crossing.properties** configuration files described above.
@@ -112,18 +102,6 @@ We need to edit the file **workbench.properties** in a text editor (i.e. notepad
 `**C:\BMS4\infrastructure\tomcat\webapps\ibpworkbench\WEB-INF\classes\workbench.properties**`
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/3bf05995c7b99c642fa016795514555b18f7dca9/workbench.prop.png)
-
-Change the following property values to true or add in this line if this does not exist
-
-`workbench.is.server.app=true`
-`bms.is.web.enabled=true`
-
-## Updating BMS Database Schema
-Before applying any changes to the BMS database schema, a backup of the existing databases **must** be done using MySQL administration utility tools such as the MySQL Workbench or SQLYog. In addition to that it is recommended that the BMS MySQL data file folder located at **C:\BMS4\data** be backed up as well.
-
-Once backup is successfully done the .sql upgrade scripts provided as part of the release distribution, must be applied against appropriate BMS database in the order described.
-
-**NOTE:** There are no database changes to be applied when upgrading from 4.0.0.BETA.4 to  4.0.0.BETA.5.
 
 ## Restarting BMS
 Use the same windows service or the BMSTomcatw.exe utility described earlier, to start the BMS. Once started, launch using the Workbench URL e.g. on local machine:
