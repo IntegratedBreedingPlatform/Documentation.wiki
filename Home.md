@@ -9,7 +9,7 @@ Welcome to the BMS Documentation wiki!
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
 * [Viewing BMS processes in JVisualVM on Windows ] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
 * [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist) 
-* * [Zip Package War File Upgrade of BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Zip-Package-War-File-Upgrade-of-BMS-Server-Installations)
+* [Zip Package War File Upgrade of BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Zip-Package-War-File-Upgrade-of-BMS-Server-Installations)
 
 **Setting Up the Breeding View Tools**
 * [Setting up the License for Breeding View Design and Analysis Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools)
