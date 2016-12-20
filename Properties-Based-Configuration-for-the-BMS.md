@@ -45,13 +45,13 @@ This configuration file is located at:
 This is the heart of the BMS configuration as controlled through file-based properties. In this file we configure: 
 * BreedingView - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools) for licensing; [information](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-Locally) on how to run Breeding View in server and local installation scenarios
 * Server vs Desktop mode
-* Backup/Restore* 
+* Backup/Restore **See Note**
 * BMS Version
 * Tomcat redirect
 * Enable/disable account creation from the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Add a text message to the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
-* Email for Forgotten Password - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation) are included in **Additional Steps for BMS 4 Server Installation** 
-* Email for Ask Support - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation) are included in **Additional Steps for BMS 4 Server Installation** 
+* Email for Forgotten Password - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation)
+* Email for Ask Support - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation) 
 
 - **NOTE:** enabling the Backup/Restore function is **only suitable for training installations of the BMS**. Enabling this on a production server opens up the risk of the loss of production data. Check with the IBP before activating this function on your server.
 
