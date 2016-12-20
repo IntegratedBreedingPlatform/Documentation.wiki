@@ -41,7 +41,18 @@ Add a new Outbound rule for port 48080 similar to adding an inbound rule.
 
 These directions apply to the settings for the **Forgot Password** and **Ask Support** emails that the BMS will send to users.
 
-If you prefer to use your own SMTP, you will need to provide these details:
+### Default SMTP Settings
+Below are the default SMTP values for both Forgot Password and Ask Support widget. 
+
+* **host:** ibpmail.imgx.ca 
+* **port:** 465
+* **protocol:** SMTPS
+* **username:** (hidden)
+* **password:** (hidden)
+
+### Using Different SMTP Settings
+Clients may use their preferred server that adheres to their network policies. If you prefer to use your own SMTP server, you will need to provide these details:
+
 * SMTP Host
 * Protocol
 * Port
@@ -76,7 +87,7 @@ _**Settings for smtp**_
 Most companies and service providers block ports 25 and 465 to prevent spam. Below are some possible scenarios if a user does not receive email after requesting a password reset _(the following requires familiarity with technical terms and server interface – when in doubt please contact your IT helpdesk or request IBP support)_:
 
 * The server where BMS is installed is not connected to the internet
-* Your Windows Firewall or personal anti-virus is blocking the connection, please allow port 465 (refer to existing Windows Firewall how-to)
+* Your Windows Firewall or personal anti-virus is blocking the connection, please allow port 465 (see instructions for whitelisting ports at the top of this page.)
 * Port 465 is blocked by your service provider, please request if it can be opened 
 * Use a different port number and configure BMS to follow that 
 
