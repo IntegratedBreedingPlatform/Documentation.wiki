@@ -43,7 +43,7 @@ This configuration file is located at:
 ## Workbench Config
 ### Purpose
 This is the heart of the BMS configuration as controlled through file-based properties. In this file we configure: 
-* BreedingView
+* BreedingView - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools) for licensing; [information](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-Locally) on how to run Breeding View in server and local installation scenarios
 * Server vs Desktop mode
 * Backup/Restore* 
 * BMS Version
