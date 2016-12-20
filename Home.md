@@ -1,23 +1,27 @@
 Welcome to the BMS Documentation wiki!
 
 ## Getting Started with the BMS
-* [Checklist for Installing, configuring, and customizing the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Checklist-for-Getting-Started-with-the-BMS)(in progress)
+* [Checklist for Installing, configuring, and customizing the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Checklist-for-Getting-Started-with-the-BMS)
 
 ## Installation and Deployment
 * [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
-* [Additional Steps for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Additional-steps-for-BMS-4-server-installation)
+* [Networking for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation)
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
 * [Viewing BMS processes in JVisualVM on Windows ] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
-* [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist)
-* [Upgrading BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Upgrading-BMS-Server-Installations)
+* [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist) 
+* * [Zip Package War File Upgrade of BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Zip-Package-War-File-Upgrade-of-BMS-Server-Installations)
+
+**Setting Up the Breeding View Tools**
+* [Setting up the License for Breeding View Design and Analysis Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools)
+* [Running the Breeding View Analysis Tools on a Local Desktop](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-Locally)
 
 ## BMS Configuration
-* [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS-(DRAFT)) (DRAFT)
-* BMS Database Configuration for Rules-Based Naming of Crosses and Advanced Lines (pending)
-* Customizing Cross Name prefixes (pending)
-* Customizing Seed Source Strings (pending)
-* Customizing Coded Name generation (pending)
-* Customizing Column Headings (pending)
+* [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS) 
+* [Customizing the BMS Login Screen](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-the-BMS-Login-Screen)
+* [Customizing Terminology in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Terminology-in-the-BMS)
+* [Customizing Name Generation in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Name-Generation-in-the-BMS)
+* [Customizing the Seed Source format](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-the-Seed-Source)
+* [Customizing Cross Name prefixes](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Cross-Name-Prefixes)
 
 ## Overview and background for Architectural Review participants
 * [Overview and background](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Breeding-Management-System-(BMS)-Architecture-Review-Summit:-Background-and-Overview)
