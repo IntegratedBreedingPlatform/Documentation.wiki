@@ -7,7 +7,7 @@ This page provides a checklist of steps for installing and deploying the BMS, an
 
 **Working with the Breeding View Tools**
 * [Setting up the License for Breeding View Design and Analysis Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools) (pending)
-* [Running the Breeding View Analysis Tools on a Local Desktop](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-on-a-Local-Desktop) (pending)
+* [Running the Breeding View Analysis Tools on a Local Desktop](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-Locally)
 
 **Additional resources**
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
