@@ -2,8 +2,8 @@ This page provides a checklist of steps for installing and deploying the BMS, an
 
 ## Installation and Deployment
 **Key Steps for installing and deploying the BMS on a server**
-* **REVIEW AND UPDATE** [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
-* **REVIEW AND UPDATE** [Networking for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation)
+* [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
+* [Networking for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation)
 
 **Working with the Breeding View Tools**
 * [Setting up the License for Breeding View Design and Analysis Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools) (pending)
@@ -35,4 +35,4 @@ These pages provide background information and instructions for how to customize
 ## Upgrading Your BMS Installation
 This page provides instructions for how to upgrade your BMS server installation.
 
-* **REVIEW AND UPDATE** [Zip Package War File Upgrade of BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Zip-Package-War-File-Upgrade-of-BMS-Server-Installations
+* [Zip Package War File Upgrade of BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Zip-Package-War-File-Upgrade-of-BMS-Server-Installations)
