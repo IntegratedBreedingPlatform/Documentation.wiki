@@ -2,6 +2,8 @@ Breeding Management System API
 ==============================
 BMS API is a set of RESTful web services that allow access to data in the BMS database.
 
+All BMS API calls require authentication and valid access token provided. 
+
 For API Consumers
 =================
 
