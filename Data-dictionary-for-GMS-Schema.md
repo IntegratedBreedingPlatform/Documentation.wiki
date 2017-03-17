@@ -97,7 +97,7 @@ Details of methods of germplasm genesis
 | METHOD_USER (MUID) | ID of the user defining the method | Number (Integer) | 4 |
 | LOCAL_METHOD_ID (LMID) | Local method number from the installation where it was defined | Number (Integer) | 4 |
 | METHOD_DATE (MDATE) | Date of method definition | Number (Integer) | 4 |
-| SEPERATOR | Separator for naming rule configuration | Text | 255 |
+| SEPARATOR | Separator for naming rule configuration | Text | 255 |
 | PREFIX | Prefix for naming rule configuration | Text | 255 |
 | COUNT | Count for naming rule configuration | Text | 255 |
 | SUFFIX | Suffix for naming rule configuration | Text | 255 |
