@@ -27,3 +27,4 @@ Instructions for each customization are provided below.
 3. place the logo file in _static\images\institute_; this file must be named logo.png
 4. Add the institute logo path to the workbench.properties file:
 institute.logo.path=/static/images/institute/logo.png
+5. Restart Tomcat 
