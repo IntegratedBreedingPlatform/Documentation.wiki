@@ -25,3 +25,5 @@ Instructions for each customization are provided below.
 1. go to the folder where tomcat is installed
 2. go to _\webapps\ibpworkbench\WEB-INF_
 3. place the logo file in _static\images\institute_; this file must be named logo.png
+4. Add the institute logo path to the workbench.properties file:
+institute.logo.path=/static/images/institute/logo.png
