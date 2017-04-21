@@ -91,6 +91,8 @@ Restart MySQL and BMS.
 ## Other
 ### BMSTomcat startup problem
 
+![BMSTomcat-error](https://cloud.githubusercontent.com/assets/19394293/25281759/b344bce4-2684-11e7-84db-a49d14a465db.png)
+
 If you experience this error while starting the service, you have to remove the env variable `JAVA_HOME` and reinstall the service:
 1. Run cmd prompt as administrator
 1. Run `sc delete BMSTomcat` this will delete the existing BMSTomcat service.
