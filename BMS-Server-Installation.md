@@ -87,3 +87,12 @@ Now navigate to the following classes and copy the newly created database.proper
 `C:\BMS 4\infrastructure\tomcat\ibpworkbench\WEB-INF\classes`
 
 Restart MySQL and BMS.
+
+## Other
+### BMSTomcat startup problem
+
+If you experience this error while starting the service, you have to remove the env variable `JAVA_HOME` and reinstall the service:
+1. Run cmd prompt as administrator
+1. Run `sc delete BMSTomcat` this will delete the existing BMSTomcat service.
+1. Change directory to `C:\BMS4\infrastructure\tomcat\bin`
+1. Run `bms-tomcat-service.bat C:\BMS4\infrastructure\tomcat C:\BMS4\jre BMSMySQL C:\BMS4` - this will reinstall the service.
