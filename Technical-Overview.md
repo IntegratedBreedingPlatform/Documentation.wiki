@@ -91,7 +91,7 @@ The BMS uses a [multi layered](https://en.wikipedia.org/wiki/Multilayered_archit
 
 The current BMS architecture is depicted below. 
 
-![Current Architecture Overview] (http://www.gliffy.com/go/publish/image/10693383/L.png)
+![Current Architecture Overview](http://www.gliffy.com/go/publish/image/10693383/L.png)
 
 Note in a number of our legacy application especially those using Vaadin the presentation and business layer have been combined into a single component. This is far from ideal and makes automated testing difficult. 
 
@@ -153,17 +153,17 @@ Below are a couple of class diagrams that provide a flavour for some key classes
 
 ### Fieldbook
 
-![Key Workbook Related Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Workbook.jpg) 
+![Key Workbook Related Classes](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Workbook.jpg) 
 <a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Workbook.jpg" target="_blank">Workbook Diagram Original Size.</a>
 
 ### BMSAPI
 
 #### Ontology Related Classes
-![Ontology BMSAPI Ontology Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Ontology.jpg) 
+![Ontology BMSAPI Ontology Classes](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Ontology.jpg) 
 <a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Ontology.jpg" target="_blank">Ontology Classes Original Size.</a>
 
 #### Study Related Classes
-![Ontology BMSAPI Study Classes] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Study.jpg) 
+![Ontology BMSAPI Study Classes](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Study.jpg) 
 <a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Study.jpg" target="_blank">Study Classes Original Size.</a>
 
 # Transaction Management in the BMS
@@ -185,7 +185,7 @@ Business and technology are constantly changing. Architecture must accommodate c
 
 With the above in mind, our current **high-level** reference architecture is depicted below. Note there are no absolutes in software and undoubtedly this architecture will evolve. 
  
-![Reference Architecture Overview] (http://www.gliffy.com/go/publish/image/10693507/L.png)
+![Reference Architecture Overview](http://www.gliffy.com/go/publish/image/10693507/L.png)
 
 The architecture above is designed to accommodate three main tasks during a breeding cycle. These includes:
 
