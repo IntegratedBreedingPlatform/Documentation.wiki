@@ -3,14 +3,14 @@
 ![](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/TaggingBumpingVersion1.png)
 
 ## Step 1. Deploying to UAT server
-* Go to [Jenkins](http://ci.leafnode.io/jenkins/).
+* Go to [Jenkins](http://ci.leafnode.io/).
 * Search for the build named **BMS-Flexi-Windows-Deploy**.
 * Run the build with parameters, enter Amazon UAT server credentials.
 * Make sure the build has passed. Resolve any problems. Open the link to the application on the UAT server, login, check that everything is ok.
 
 ## Step 2. Delivering zip files
 
-* Go to [Jenkins](http://ci.leafnode.io/jenkins/).
+* Go to [Jenkins](http://ci.leafnode.io/).
 * Search for the build named **BMS-CREATE-ZIP**.
 * Build with parameters twice (for release and cimmyt profiles).
 * Go to the ran build -> Pipeline Steps -> Allocate node: Start -> Workspace
@@ -24,7 +24,7 @@
 # Post-Release process
 ## Step 1. Tagging the previous version which was released to the client
 
-* Go to [Jenkins](http://ci.leafnode.io/jenkins/). 
+* Go to [Jenkins](http://ci.leafnode.io/). 
 * Search for the build named **BMS-TAG-RELEASE**.
 * Select Build with Parameters and input the version which you want to tag (version released to the client). For example, _4.0.0.BETA.12_.
 * Run the build.
@@ -32,7 +32,7 @@
 
 ## Step 2. Bumping the version
 
-* Go to [Jenkins](http://ci.leafnode.io/jenkins/). 
+* Go to [Jenkins](http://ci.leafnode.io/). 
 * Search for the build named **BMS-BUMP-VERSION-NUMBER**.
 * Select Build with Parameters and input the **oldVersion** and **newVersion** parameters. For example, _4.0.0.BETA.12_ and _4.0.0.BETA.13_.
 * Run the build.
