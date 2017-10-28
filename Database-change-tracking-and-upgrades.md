@@ -58,7 +58,7 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 * Ensure `-Dspring.profiles.active=development` is never applied to production environments. Not following this is a violation of intended use of software.
 * Process for production deploys is to generate a "diff" SQL script using Liquibase command line tools and apply the generated SQL manually to each BMS database. To generate the diff script:
 
-*NOTE This script is a work in progress. But here is how it will look like (Liuux)*
+*NOTE This script is a work in progress. But here is how it will look like (Linux)*
 ```
 TOMCAT_HOME=/Users/naymesh/servers/tomcat
 
