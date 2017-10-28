@@ -1,13 +1,13 @@
 Welcome to the BMS Documentation wiki!
 
 ## Getting Started with the BMS
-* [Checklist for Installing, configuring, and customizing the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Checklist-for-Getting-Started-with-the-BMS)
+* [Checklist for Installing, configuring, and customizing the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Checklist-for-Getting-Started-with-the-BMS)
 
 ## Installation and Deployment
 * [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
 * [Networking for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation)
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
-* [Viewing BMS processes in JVisualVM on Windows ] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
+* [Viewing BMS processes in JVisualVM on Windows ](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
 * [BMS Chinese (UTF-8) Character Support Database Checklist﻿](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Chinese-(UTF-8)-Character-Support-Database-Checklist) 
 * [Zip Package War File Upgrade of BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Zip-Package-War-File-Upgrade-of-BMS-Server-Installations)
 
@@ -16,7 +16,7 @@ Welcome to the BMS Documentation wiki!
 * [Running the Breeding View Analysis Tools on a Local Desktop](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-Locally)
 
 ## BMS Configuration
-* [Properties-Based Configuration for the BMS] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS) 
+* [Properties-Based Configuration for the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS) 
 * [Customizing the BMS Login Screen](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-the-BMS-Login-Screen)
 * [Customizing Terminology in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Terminology-in-the-BMS)
 * [Customizing Name Generation in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Name-Generation-in-the-BMS)
@@ -29,7 +29,7 @@ Welcome to the BMS Documentation wiki!
 ## Technical Overview
 * [Technical Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Overview)
 * [Database Schema Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation)
-* [Powerpoint presentation providing an overview of translating user space field books to the DB model -- Click on 'Raw' to download document] (https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/BMS%20DMS.pptx)
+* [Powerpoint presentation providing an overview of translating user space field books to the DB model -- Click on 'Raw' to download document](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/BMS%20DMS.pptx)
 * [Word document providing a detailed description of translating user space field books to the DB model -- Click on 'Raw' to download document](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/db_docs/Phenotyping%20Data%20Management%20System%20V3%20-%20Overview.docx)
 
 ## Development Processes Documentation
