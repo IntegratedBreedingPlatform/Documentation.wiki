@@ -56,7 +56,7 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 * Take a complete backup of all your BMS databases before any change is applied.
 * Shut down BMS if it is running.
 * Ensure `-Dspring.profiles.active=development` is never applied to production environments. Not following this is a violation of intended use of software.
-* Process for production deploys is to generate a "diff" SQL script using Liquibase command line tools and apply the generated SQL manually to each BMS database. To generate the diff script:
+* Process for production deploys is to generate a "diff" SQL script using [Liquibase command line tools](http://www.liquibase.org/documentation/command_line.html) and apply the generated SQL manually to each BMS database. To generate the diff script:
 
 *NOTE This script is a work in progress. But here is how it will look like (Linux)*
 ```
@@ -86,11 +86,11 @@ Windows equivalent still to be developed.
 * Understand how Liquibase is integrated in BMS codebase. See `org.generationcp.middleware.liquibase.LiquibaseInitBean` in Middleware and the `applicationContext.xml` of the Workbench application.
 * *LiquibaseInitBean* wakes up on Workbench application startup and knows what changes to apply to all crop and workbench databses, and applies them as needed. It knows what is applied and what is not, using its own `DATABASECHANGELOG` table in each database.
 * Understand best practices of writing database change logs and follow them. Enforce those in code reviews. e.g. Some of the "must follow" best practices are:
- - Each release version must have its own changelog file. Follow the existing structure of how the changelogs are organized.
- - Always write [pre-conditions](http://www.liquibase.org/documentation/preconditions.html) for each database change e.g. use a precondition to check that index exists, before a *drop index* type change. See existing examples.
- - Pay special attention to what should be set as the action on precondition failure.
- - Never update changelog of a version that is considered "released" to clients. Liquibase will detect if changes are made to previous versions of changelogs and throw error and prevent statrup if this happens.
- - Never put organization specific data/changes in the product change logs. They should remain manual scripts. Example : CIMMYT specific data/inserts.
+    - Each release version must have its own changelog file. Follow the existing structure of how the changelogs are organized.
+   - Always write [pre-conditions](http://www.liquibase.org/documentation/preconditions.html) for each database change e.g. use a precondition to check that index exists, before a *drop index* type change. See existing examples.
+   - Pay special attention to what should be set as the action on precondition failure.
+   - Never update changelog of a version that is considered "released" to clients. Liquibase will detect if changes are made to previous versions of changelogs and throw error and prevent statrup if this happens.
+   - Never put organization specific data/changes in the product change logs. They should remain manual scripts. Example : CIMMYT specific data/inserts.
 * Author and identifiers must be assigned to ensure uniqueness within a changelog.
 * If you are using a separate complete BMS environment for testing / verification purposes, make sure that you re-deploy all WAR files if a Liquibase change has been made to avoid checksum errors during startup.
 
