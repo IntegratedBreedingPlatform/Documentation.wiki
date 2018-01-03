@@ -100,6 +100,7 @@ for /F "delims=" %%G in (
             update
     )
 ```
+This one also shows how to use it without building Workbench first, by providing liquibase-core and mysql-connector.
 
 ## Developers
 
