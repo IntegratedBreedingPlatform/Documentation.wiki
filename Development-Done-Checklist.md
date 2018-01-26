@@ -22,14 +22,15 @@
 ## JIRA Format
 ```
 || Task || (/) / (x) ||
-| Followed all standards (no new Sonar rule violations introduced) |  |
-| Automated Unit and integration tests (JUnit) have been written and passed |  |
-| Deployed on Standalone Server ideally a BMS install |  |
-| Database script changes tested on clean install using Groovy scripts |  |
-| Liquibase change logs tested |  |
-| Tested in all supported browsers |  |
-| Tested UI changes at minimum resolution |  |
-| **Reviewer** Code has been reviewed |  |
+| Followed all standards (no new Sonar rule violations introduced) | |
+| Automated Unit and integration tests (JUnit) have been written and passed | |
+| Deployed on Standalone Server ideally a BMS install | |
+| Ensured that all tests are passing in branch (local and remote) | |
+| Database script changes tested on clean install using Groovy scripts | |
+| Liquibase change logs tested | |
+| Tested in all supported browsers | |
+| Tested UI changes at minimum resolution | |
+| **Reviewer** Code has been reviewed | |
 | **Reviewer** Code has been committed and CI build has passed | |
 | **Reviewer** Branch has been merged and deleted | |
 | **Reviewer** Pushed to QA | |
@@ -42,22 +43,26 @@
 | Commons | 0 |
 | Fieldbook | 0 |
 | BreedingManager | 0 |
-| GermplasmStudyBrowser | 0 |
-| DatasetImporter | 0 |
 | Workbench | 0 |
-| WebService | 0 |
 | WorkbenchLauncher | 0 |
 | BMSAPI | 0 |
 | GDMS | 0 |
 | *Total No of Files Edited* | 0 |
 
-*Risk Assessment*: <details here> 
+*Risk Assessment*: <details here>
 
-** = waiting for single stream deployment infrastructure to be constructed
+*Testing Instructions*
+|| Type of Change || (/) / (x) || Comments ||
+| Front-end Change | | |
+| Liquibase scripts | | <describe what Liquibase script does>|
+| Run Liquibase | | <specify that liquibase should run on CI>|
+|Reset ci schema after build (Liquibase-reset) | | <for big refactors, when other build will fail otherwise>|
+| Regression Testing Needed | | |
+| Performance Testing Needed | | | 
 ```
 ## Bookmarklet
 ```
-javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '|| Task || (/) / (x) ||\n| Followed all standards (no new Sonar rule violations introduced) |  |\n| Automated Unit and integration tests (JUnit) have been written and passed |  |\n| Deployed on Standalone Server ideally a BMS install |  |\n| Database script changes tested on clean install using Groovy scripts |  |\n| Liquibase change logs tested |  |\n| Tested in all supported browsers |  |\n| Tested UI changes at minimum resolution |  |\n| **Reviewer** Code has been reviewed |  |\n| **Reviewer** Code has been committed and CI build has passed | |\n| **Reviewer** Branch has been merged and deleted | |\n| **Reviewer** Pushed to QA | |\n\n*Code Review Details:* \n|| Module || No of Files Edited ||\n| BMSConfig | 0 |\n| DBScripts | 0 |\n| Middleware | 0 |\n| Commons | 0 |\n| Fieldbook | 0 |\n| BreedingManager | 0 |\n| GermplasmStudyBrowser | 0 |\n| DatasetImporter | 0 |\n| Workbench | 0 |\n| WebService | 0 |\n| WorkbenchLauncher | 0 |\n| BMSAPI | 0 |\n| GDMS | 0 |\n| *Total No of Files Edited* | 0 |\n\n*Risk Assessment*: <details here> '}());
+javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '|| Task || (/) / (x) ||\n| Followed all standards (no new Sonar rule violations introduced) | |\n| Automated Unit and integration tests (JUnit) have been written and passed | |\n| Deployed on Standalone Server ideally a BMS install | |\n| Ensured that all tests are passing in branch (local and remote) | |\n| Database script changes tested on clean install using Groovy scripts | |\n| Liquibase change logs tested | |\n| Tested in all supported browsers | |\n| Tested UI changes at minimum resolution | |\n| **Reviewer** Code has been reviewed | |\n| **Reviewer** Code has been committed and CI build has passed | |\n| **Reviewer** Branch has been merged and deleted | |\n| **Reviewer** Pushed to QA | |\n\n*Code Review Details:* \n|| Module || No of Files Edited ||\n| BMSConfig | 0 |\n| DBScripts | 0 |\n| Middleware | 0 |\n| Commons | 0 |\n| Fieldbook | 0 |\n| BreedingManager | 0 |\n| Workbench | 0 |\n| WorkbenchLauncher | 0 |\n| BMSAPI | 0 |\n| GDMS | 0 |\n| *Total No of Files Edited* | 0 |\n\n*Risk Assessment*: <details here>\n\n*Testing Instructions*\n|| Type of Change || (/) / (x) || Comments ||\n| Front-end Change | | |\n| Liquibase scripts | | <describe what Liquibase script does>|\n| Run Liquibase | | <specify that liquibase should run on CI>|\n|Reset ci schema after build (Liquibase-reset) | | <for big refactors, when other build will fail otherwise>|\n| Regression Testing Needed | | |\n| Performance Testing Needed | | | '}());
 ```
 
 # Detailed explanations and FAQs about checklist items
