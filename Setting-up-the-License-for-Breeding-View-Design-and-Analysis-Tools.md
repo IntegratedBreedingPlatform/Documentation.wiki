@@ -2,27 +2,34 @@
 
 The BMS contains two components that require additional licensing:
 
-* **BVDesign**, which is the engine that generates randomized designs in the Trial Manager. 
+* **BVDesign**, which is the engine that generates randomized designs in the Study Manager. 
 * **Breeding View**, which is a Windows-based application for data analysis that runs locally for the user. It must be installed locally by each user. 
 
 Both applications require a license account to be established with VSNi, the developer of both applications. Along with the license account, VSNI will provide a license file that must be installed with the BMS to facilitate communication with the licensing management server. One license account and file is used for both applications. The license file will need to be installed both on the server that is running the BMS, as well as on the local computer of each user who wishes to run the analysis tools. 
 
 Currently, the license is checked each time either application is used, so you will need to have an active internet connection in order to generate designs or perform data analysis.
 
-### Setting up BVDesign on the Server
+### Setting up BVDesign on the **Server**
 
-**BVDesign** will be set up on the server automatically as part of the BMS installation process (**confirm**). You will need to perform these configuration steps after installation:
+**BVDesign** will be set up on the server automatically as part of the BMS installation process. You will need to perform these configuration steps after installation:
 
-1. Request a license from VSNi (**details pending**).
-2. Once your license account is set up, and you have received your vsni.lic file, copy the file to the bin folder of the BVDesign installation. 
-3. Ensure that the ports specified with your licensing information are open using ls15.rlmcloud.com. (**needs further details on how to do this**)
- 
-Please note: The latest version (as of December 2016) can be downloaded from: http://cdn.vsni.co.uk/downloads/breedingview/release1.6/1.6-18590/windows/BVDesign-x64v1.6-18590.zip. If you find that your installation is missing any runtime libraries, you should be able to install them via the redistributable package (x64): https://www.microsoft.com/en-gb/download/details.aspx?id=15336
+To usE BV Design in your SERVER, you will need a license key.  If you do not already have one, you can request a trial license key following this link:  https://www.integratedbreeding.net/169/breeding-management-system/where-do-we-start
 
-### Downloading Breeding View 
+a.	Download and install MS VC++ distributable (https://www.microsoft.com/en-us/download/details.aspx?id=53587)
+b.	If note existing, setup a system variable called vsni_LICENSE pointing to the license file directory 
+        (C:\BMS4\tools\breeding_view\bin)
+c.	Paste the license .lic file in 'C:\<Documents>\VSNi\enterprise_license' directory.
+d.	Run **BVDesign.exe -status** from command line to see if the license checkout was successful
 
-the Breeding View analysis tools must be installed locally by each user who wants to perform analysis. The latest version (as of December 2016) can be downloaded from: http://cdn.vsni.co.uk/downloads/breedingview/release1.6/1.6-18590/windows/BreedingView-x64v1.6-18590.zip. 
 
-(**Licensing details pending**)
+### Setting up BVDesign and Breeding View for **Desktop Version**
 
-Please refer to these [additional details](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-Locally) for background on how to work with Breeding View on your local computer. 
+To use Breeding View and BV Design in your DESKTOP COMPUTER, you will need a license key.  If you do not already have one, you can request a trial license key following this link:  https://www.integratedbreeding.net/169/breeding-management-system/where-do-we-start
+
+After receiving the key, you will need to launch Breeding View.  Launch the Breeding View application by double-clicking on the BreedingView entry in this folder:  **c:\BMS4\tools\breeding_view\analysis\bin**
+
+You should now see the BreedingView application. Click on the Help Menu and select the Activate License menu item:
+
+This will open a dialog box where you should paste in your license key and then choose activate. Note that you will need to be on-line to activate but you will be able to run the application off-line once activated.
+
+You should now be set to use Breeding View and BV design.
