@@ -15,11 +15,10 @@ Currently, the license is checked each time either application is used, so you w
 
 To usE BV Design in your SERVER, you will need a license key.  If you do not already have one, you can request a trial license key following this link:  https://www.integratedbreeding.net/169/breeding-management-system/where-do-we-start
 
-a.	Download and install MS VC++ distributable (https://www.microsoft.com/en-us/download/details.aspx?id=53587)
-b.	If note existing, setup a system variable called vsni_LICENSE pointing to the license file directory 
-        (C:\BMS4\tools\breeding_view\bin)
-c.	Paste the license .lic file in 'C:\<Documents>\VSNi\enterprise_license' directory.
-d.	Run **BVDesign.exe -status** from command line to see if the license checkout was successful
+* Download and install MS VC++ distributable (https://www.microsoft.com/en-us/download/details.aspx?id=53587)
+* If not existing, setup a system variable called vsni_LICENSE pointing to the license file directory (C:\BMS4\tools\breeding_view\bin)
+* Paste the license .lic file in 'C:\<Documents>\VSNi\enterprise_license' directory.
+* Run **BVDesign.exe -status** from command line to see if the license checkout was successful
 
 
 ### Setting up BVDesign and Breeding View for **Desktop Version**
