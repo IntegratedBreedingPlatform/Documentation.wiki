@@ -34,6 +34,6 @@
 
 * Go to [Jenkins](http://ci.leafnode.io/). 
 * Search for the build named **BMS-BUMP-VERSION-NUMBER**.
-* Select Build with Parameters and input the **oldVersion** and **newVersion** parameters. For example, _4.0.0.BETA.12_ and _4.0.0.BETA.13_.
+* Select Build with Parameters and input the **newVersion** parameter. For example, 8.4
 * Run the build.
 * Go to git and check that the version was changed in pom files and committed to master.
