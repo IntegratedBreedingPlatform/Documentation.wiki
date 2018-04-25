@@ -37,3 +37,8 @@
 * Select Build with Parameters and input the **newVersion** parameter. For example, 8.4
 * Run the build.
 * Go to git and check that the version was changed in pom files and committed to master.
+
+# Troubleshooting
+Some files can be cached in TOMCAT\work\Catalina\localhost, causing problems (See [BMS-4835](https://leafnode.atlassian.net/browse/BMS-4835))
+
+If this happens, [some people suggest to delete the work folder](https://github.com/Esri/geoportal-server/wiki/Clear-the-Tomcat-Work-Folder).
