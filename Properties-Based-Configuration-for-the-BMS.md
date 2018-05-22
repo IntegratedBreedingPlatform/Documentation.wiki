@@ -75,6 +75,8 @@ This configuration file is located at:
 | workbench.version | Set by scripts and installers during build | (depends on version installed) |
 | workbench.is.server.app | Indicates whether the BMS is installed on a server or on a local desktop computer | True |
 | workbench.is.backup.and.restore.enabled | Indicates whether the BMS installation is configured to allow backup and restore activities. | True |
+| workbench.is.single.user.only| Indicates whether the BMS installation is configured to allow multiple users. If not only admin user is enabled | True |
+| workbench.is.add.program.enabled| Indicates whether the Add Programs option is available in the instance. | True |
 | workbench.import.germplasm.permissible.roles | Roles who can import Germplasm | e.g ADMIN,BREEDER |
 | bms.is.web.enabled | Used by the server to know whether Breeding View is local or remote | true |
 
