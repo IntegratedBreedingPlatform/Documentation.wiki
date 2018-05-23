@@ -156,7 +156,7 @@ Stores information about the Germplasm material used in the study.
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
 |stock_id|Primary key. DB record id.|Integer|4|
-|dbxref_id|Probably unused.|Integer|4|
+|dbxref_id|Points to the GID used in the Study|Integer|4|
 |organism_id|Probably unused.|Integer|4|
 |name|Designation/name of the Germplasm stock used in study|Text|255|
 |uniquename|GID of the germplasm. TODO Confirm.|Text|255|
