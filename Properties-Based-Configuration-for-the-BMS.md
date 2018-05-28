@@ -80,6 +80,22 @@ This configuration file is located at:
 | workbench.import.germplasm.permissible.roles | Roles who can import Germplasm | e.g ADMIN,BREEDER - need to change in both the workbench properties files |
 | bms.is.web.enabled | Used by the server to know whether Breeding View is local or remote | true |
 
+
+### File
+There is another workbench configuration file located at:
+[INSTALL_DIR]\infrastructure\tomcat\webapps\BreedingManager\WEB-INF\classes\workbench.properties
+(default INSTALL_DIR = C:\\BMS4\)
+
+### Details
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
+| tomcat.manager.url |  | http://localhost:48080/manager/text |
+| tomcat.manager.username |  | bms-tomcat-mgr |
+| tomcat.manager.password |  |  |
+| workbench.version |  | 9.0 |
+| workbench.import.germplasm.permissible.roles | Roles who can import Germplasm | e.g ADMIN,BREEDER - need to change in both the workbench properties files |
+
+
 ### Tomcat Settings ###
 | tomcat.manager.url |  | **(SNC)** http://localhost:48080/manager/text |
 | tomcat.manager.username |  | **(SNC)** tomcat |
@@ -105,19 +121,6 @@ This configuration file is located at:
 | mail.server.sender.email |  |  |
 | mail.server.password |  |  |
 | reset.expiry.hours |  | 24 |
-
-### File
-There is another workbench configuration file located at:
-[INSTALL_DIR]\infrastructure\tomcat\webapps\BreedingManager\WEB-INF\classes\workbench.properties
-(default INSTALL_DIR = C:\\BMS4\)
-
-### Details
-| Configuration Item  | Details | Default Setting |
-| tomcat.manager.url |  | http://localhost:48080/manager/text |
-| tomcat.manager.username |  | bms-tomcat-mgr |
-| tomcat.manager.password |  |  |
-| workbench.version |  | 9.0 |
-| workbench.import.germplasm.permissible.roles | Roles who can import Germplasm | e.g ADMIN,BREEDER - need to change in both the workbench properties files |
 
 
 ## Fieldbook Config
