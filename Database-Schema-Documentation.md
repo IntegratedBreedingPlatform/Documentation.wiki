@@ -44,7 +44,7 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 ## Study Data Management System (DMS)
 
-![DMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
+![DMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystemV8.png)
 
 [Data dictionary for Study Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Study-Schema)
 
@@ -55,12 +55,12 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 ## Germplasm List Management Module
 
-![List Management Module](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/ListManagement.png)
+![List Management Module JUn 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/ListManagementV8.png)
 
 [Data dictionary for List Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-List-Management-Schema)
 
 ## Inventory Management System (IMS)
-![IMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
+![IMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystemV8.png)
 
 [Data dictionary for Inventory Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Inventory-Schema)
 
@@ -69,6 +69,6 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 ## Workbench
 
-![Workbench Schema](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/Workbench.png)
+![Workbench Schema Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/WorkbenchV8.png)
 
 [Data dictionary for Workbench Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Workbench-Schema)
