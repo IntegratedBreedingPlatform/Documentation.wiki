@@ -33,12 +33,12 @@ The challenges we face in the BMS schema are :
 **NOTE** Right click the image and choose "Open image in new tab" or similar browser option to see full resolution image with zooming etc.
 
 ## Full schema diagram
-![Full Schema May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/FullSchemaV8.png)
+![Full Schema Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/FullSchemaV8.png)
 
 As you can see there are many tables in the full schema so it is hard to visualise in a single diagram. Following sections show diagrams of the core sub-modules of the schema.
 
 ## Ontology Management System (OMS)
-![OMS May 2016](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/OntologyManagementSystem.png)
+![OMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/OntologyManagementSystemV8.png)
 
 [Data dictionary for Ontology Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Ontology-Schema)
 

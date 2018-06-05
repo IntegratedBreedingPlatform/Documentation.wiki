@@ -97,6 +97,17 @@ Synonyms of the cvterms.
 |synonym | The synonym.| Text|200 |
 |type_id | Foreign key to the cvterm that defines the type of synonym.| Integer|4 |
 
+### variable_overrides Table
+Expected Minimum and/or Maximun of the cvterms.
+
+| Column Name | Description | Type | Size (bytes) |
+| ----------- | ----------- | ------- | ----------- |
+|id | Primary key. DB record id.| Integer|11 |
+|program_uuid | Reference to the Workbench_project | Text|36 |
+|cvterm_id | Foreign key to the| Integer|11 |
+|alias | The alias.| Text|200 |
+|expected_min |Expected Minimun value for the cvterm| Text|200 |
+|expected_max | Expected Maximun value for the cvterm| Text|200 |
 
 ### The Ontology Star
 
