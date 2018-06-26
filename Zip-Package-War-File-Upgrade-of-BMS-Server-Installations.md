@@ -107,3 +107,7 @@ We need to edit the file **workbench.properties** in a text editor (i.e. notepad
 Use the same windows service or the BMSTomcatw.exe utility described earlier, to start the BMS. Once started, launch using the Workbench URL e.g. on local machine:
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/3bf05995c7b99c642fa016795514555b18f7dca9/Login.png)
+
+## Troubleshooting
+
+* Troubleshooting section in [Release process. Bumping the version](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Release-process.-Bumping-the-version#troubleshooting)
