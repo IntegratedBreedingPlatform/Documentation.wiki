@@ -19,4 +19,5 @@ Its goal is to expose scripting features usable by technical operatives or consu
 
 http://commons.apache.org/proper/commons-jexl/reference/syntax.html
 
-**NOTE:** Conditional operations are not supported as they are described in the documentations given that we are not supporting scripting in the formulas definitions. For **if/else** conditions you can use the **ternary conditional** (condition ? if_true : if_false)
+**NOTE:** Conditional operations are not supported as they are described in the JEXL documentation given that we are not  supporting scripting in the formulas definition. 
+For **if/else** conditions you can use the **ternary conditional** (condition ? if_true : if_false)
