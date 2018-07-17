@@ -7,7 +7,9 @@ The formula definition is stored using the cvterm_ids of the input and the targe
 
 **formula_input:** Stores the association between the formula an the input variables (forumula_id/cvterm_id)
 
-# Engine
+# Calculation Engine
+
+We've implemented JEXL to manage the formula parsing and operations.
 
 JEXL is a library intended to facilitate the implementation of dynamic and scripting features in applications and frameworks written in Java.
 JEXL implements an Expression Language based on some extensions to the JSTL Expression Language supporting most of the constructs seen in shell-script or ECMAScript. 
