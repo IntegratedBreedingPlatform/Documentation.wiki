@@ -13,12 +13,21 @@ Currently, the license is checked each time either application is used, so you w
 
 **BVDesign** will be set up on the server automatically as part of the BMS installation process. You will need to perform these configuration steps after installation:
 
-To usE BV Design in your SERVER, you will need a license key.  If you do not already have one, you can request a trial license key following this link:  https://www.integratedbreeding.net/169/breeding-management-system/where-do-we-start
+To use BV Design in your SERVER, you will need a license key.  If you do not already have one, you can request a trial license key following this link:  https://www.integratedbreeding.net/169/breeding-management-system/where-do-we-start
 
 * Download and install MS VC++ distributable (https://www.microsoft.com/en-us/download/details.aspx?id=53587)
 * If not existing, setup a system variable called vsni_LICENSE pointing to the license file directory (C:\BMS4\tools\breeding_view\bin)
 * Paste the license .lic file in 'C:\<Documents>\VSNi\enterprise_license' directory.
 * Run **BVDesign.exe -status** from command line to see if the license checkout was successful
+
+### Setting up a standalone Breeding View 1.7 interoperable with BMS Server v8.0 or later
+* Download and install MS VC++ distributable (https://www.microsoft.com/en-us/download/details.aspx?id=53587)
+* Setup a system environment variable called vsni_LICENSE pointing to directory C:\BMS4\tools\breeding_view\bin
+* To use Breeding View and BV Design in your DESKTOP COMPUTER, you will need a license key.  After receiving the key, you will need to launch Breeding View.  Launch the Breeding View application by double-clicking on the BreedingView entry in this folder:  **c:\BMS4\tools\breeding_view\analysis\bin**
+
+You should now see the Breeding View application. Click on the Help Menu and select the Activate License menu item:
+
+This will open a dialog box where you should paste in your license key and then choose activate. Note that you will need to be online to activate but you will be able to run the application off-line once activated.
 
 
 ### Setting up BVDesign and Breeding View for **Desktop Version**
@@ -27,8 +36,8 @@ To use Breeding View and BV Design in your DESKTOP COMPUTER, you will need a lic
 
 After receiving the key, you will need to launch Breeding View.  Launch the Breeding View application by double-clicking on the BreedingView entry in this folder:  **c:\BMS4\tools\breeding_view\analysis\bin**
 
-You should now see the BreedingView application. Click on the Help Menu and select the Activate License menu item:
+You should now see the Breeding View application. Click on the Help Menu and select the Activate License menu item:
 
-This will open a dialog box where you should paste in your license key and then choose activate. Note that you will need to be on-line to activate but you will be able to run the application off-line once activated.
+This will open a dialog box where you should paste in your license key and then choose activate. Note that you will need to be online to activate but you will be able to run the application off-line once activated.
 
-You should now be set to use Breeding View and BV design.
+You should now be set to use Breeding View and BV Design.
