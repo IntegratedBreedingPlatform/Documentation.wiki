@@ -23,7 +23,7 @@ To use BV Design in your SERVER, you will need a license key.  If you do not alr
 ### Setting up a standalone Breeding View 1.7 interoperable with BMS Server v8.0 or later
 * Download and install MS VC++ distributable (https://www.microsoft.com/en-us/download/details.aspx?id=53587)
 * Setup a system environment variable called vsni_LICENSE pointing to directory C:\BMS4\tools\breeding_view\bin
-* To use Breeding View and BV Design in your DESKTOP COMPUTER, you will need a license key.  After receiving the key, you will need to launch Breeding View.  Launch the Breeding View application by double-clicking on the BreedingView entry in this folder:  **c:\BMS4\tools\breeding_view\analysis\bin**
+* To use a standalone Breeding View, you will need a license key.  After receiving the key, you will need to launch Breeding View.  Launch the Breeding View application by double-clicking on the BreedingView entry in this folder:  **c:\BMS4\tools\breeding_view\analysis\bin**
 
 You should now see the Breeding View application. Click on the Help Menu and select the Activate License menu item:
 
