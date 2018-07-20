@@ -34,7 +34,9 @@ Forumula
 |2|51492|{{20326}} / 4|1|Operators example 2|AntAnCol_E_1to5 = {{GCol_E_1to9}} / 4|
 |3|20447|{{51577}} > 1000 ? {{51577}} : {{51572}}|1|Ternary operator example 1|GY_DW_kgha = {{GY_DW_gPlot}} > 1000 ? {{GY_DW_gPlot}} : {{GY_FW_kgha}}|
 |4|50846|({{20307}} * 2) == 10 ? {{50849}} : {{50849}} > 10 ? {{50849}} + 2 : 0|1|Ternary operator example 2|({{Ant_DT_day}} * 2) == 10 ? |{{Ant_Date_ymd}} : {{Ant_Date_ymd}} > 10 ? {{Ant_Date_ymd}} + 2 : 0|
-|1|50898|100*({{50858}}/{{51498}})|1|PCT BHC|BHC calculation|
+|1|50898|100*({{50858}}/{{51498}})|1|PCT BHC|100*(BHskCovInc_Ct_plntPlot/PHvst_Ct_plntPlot)|
+|formula_id|target_variable_id|definition|active|name|description|
+| -------- | -Some Examples from Maize- |----------|------| ---|------------|
 |2|51571|({{50854}}/1000)*((100-{{20337}})/100)*(10000/{{20358}})*({{50857}}/100)|1|Dry weight basis GY calculation (t)|(EW_FW_kgPlot/1000)*((100-GMoi_Cmp_pct)/100)*(10000/PlotArea_m2)*(Shell_Cmp_pct/100)|
 |3|20328|({{50854}}/1000)*((100-{{20337}})/(100-12.5))*(10000/{{20358}})*({{50857}}/100)|1|GY 12.5 pct moisture calculation (t)|(EW_FW_kgPlot/1000)*((100-GMoi_Cmp_pct)/(100-12.5))*(10000/PlotArea_m2)*(Shell_Cmp_pct/100)|
 
