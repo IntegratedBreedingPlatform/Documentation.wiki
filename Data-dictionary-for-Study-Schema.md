@@ -49,6 +49,8 @@ Stores name/value pair style properties for each of the dataset in *project* tab
 |type_id|Foreign key to the cvterm table. Represents the "name" part of the name/value property.|Integer|4|
 |value|Value of the property|Text|255|
 |rank|One property is described in this table with multiple rows. Rank is used to group related properties.|Integer|4|
+|variable_id|Id of the variable in cvtermn|Integer|11|
+|alias|Alias of the variable|Varchar|255|
 
 ### listdata_project Table
 
