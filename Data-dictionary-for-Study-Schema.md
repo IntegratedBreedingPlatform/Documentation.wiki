@@ -93,6 +93,8 @@ Each row in the table represents one observation unit in a study against which m
 |nd_experiment_id|Primary key. DB record id.|Integer|4|
 |nd_geolocation_id|Foreign key joining to the nd_geolocation table. One study can have many geo locations e.g. in multi-location international trials.|Integer|4|
 |type_id|Foriegn key to cvterm that describes the type of observation unit e.g. Plot, environment etc.|Integer|4|
+|plot_id|Plot id.|Char|13|
+|project_id|Foreign key to project table.|Integer|11|
 
 ### nd_experimentprop Table
 
@@ -105,26 +107,6 @@ Stores name/value pair style properties for each of experiment units in *nd_expe
 |type_id|Foreign key to the cvterm table. Represents the "name" part of the name/value property.|Integer|4|
 |value|Value of the property|Text|255|
 |rank|One property could be described in this table with multiple rows. Rank is used to group related properties.|Integer|4|
-
-### nd_experiment_project Table
-
-Join table for *nd_experiment* and *project* tables.
-
-| Column Name | Description | Type | Size (bytes) |
-| ------------- | ------------- | ------------- | ------------- |
-|nd_experiment_project_id|Primary key. DB record id.|Integer|4|
-|project_id|Foreign key to the project table|Integer|4|
-|nd_experiment_id|Foreign key to the nd_experiment table|Integer|4|
-
-### nd_experiment_phenotype Table
-
-Join table for *nd_experiment* and *phenotype* tables.
-
-| Column Name | Description | Type | Size (bytes) |
-| ------------- | ------------- | ------------- | ------------- |
-|nd_experiment_phenotype_id|Primary key. DB record id.|Integer|4|
-|nd_experiment_id|Foreign key to the nd_experiment table|Integer|4|
-|phenotype_id|Foreign key to the phenotype table|Integer|4|
 
 ### phenotype Table
 
@@ -140,6 +122,7 @@ This is where measurements, trait observations are stored for each observation u
 |value|Value of the trait or characteristic observed.|Text|255|
 |cvalue_id|Probably not used.|Integer|4|
 |assay_id|Probably not used|Integer|4|
+|nd_experiment_id|Foreign key to nd_experiment table|Integer|11|
 
 ### phenotype_outlier Table
 
