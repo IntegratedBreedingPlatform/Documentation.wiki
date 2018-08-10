@@ -33,7 +33,7 @@ The challenges we face in the BMS schema are :
 **NOTE** Right click the image and choose "Open image in new tab" or similar browser option to see full resolution image with zooming etc.
 
 ## Full schema diagram
-![Full Schema Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/FullSchemaV8.png)
+![Full Schema Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/FullSchema.png)
 
 As you can see there are many tables in the full schema so it is hard to visualise in a single diagram. Following sections show diagrams of the core sub-modules of the schema.
 
