@@ -38,13 +38,13 @@ The challenges we face in the BMS schema are :
 As you can see there are many tables in the full schema so it is hard to visualise in a single diagram. Following sections show diagrams of the core sub-modules of the schema.
 
 ## Ontology Management System (OMS)
-![OMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/OntologyManagementSystemV8.png)
+![OMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/OntologyManagementSystem.png)
 
 [Data dictionary for Ontology Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Ontology-Schema)
 
 ## Study Data Management System (DMS)
 
-![DMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystemV8.png)
+![DMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/StudyDataManagementSystem.png)
 
 [Data dictionary for Study Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Study-Schema)
 
@@ -55,12 +55,12 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 ## Germplasm List Management Module
 
-![List Management Module JUn 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/ListManagementV8.png)
+![List Management Module JUn 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/ListManagement.png)
 
 [Data dictionary for List Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-List-Management-Schema)
 
 ## Inventory Management System (IMS)
-![IMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystemV8.png)
+![IMS Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/InventoryManagementSystem.png)
 
 [Data dictionary for Inventory Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Inventory-Schema)
 
@@ -69,6 +69,6 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 ## Workbench
 
-![Workbench Schema Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/WorkbenchV8.png)
+![Workbench Schema Jun 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/Workbench.png)
 
 [Data dictionary for Workbench Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-Workbench-Schema)
