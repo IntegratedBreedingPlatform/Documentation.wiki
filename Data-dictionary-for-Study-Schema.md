@@ -27,13 +27,15 @@ It is highly recommended that following conceptual and background information do
 Following example shows the three (dataset) rows in project table that are inserted when a trial (named T1) is created in BMS:
 
 ```
-+------------+----------------+----------------+--------------------------------------+-------+
-| project_id | name           | description    | program_uuid                         |deleted|
-+------------+----------------+----------------+--------------------------------------+-------+
-|      25007 | T1             | T1             | 36ad2439-9e16-47ae-bf72-355be4c1a764 |0      |
-|      25008 | T1-ENVIRONMENT | T1-ENVIRONMENT | 36ad2439-9e16-47ae-bf72-355be4c1a764 |1      |
-|      25009 | T1-PLOTDATA    | T1-PLOTDATA    | 36ad2439-9e16-47ae-bf72-355be4c1a764 |0      |
-+------------+----------------+----------------+--------------------------------------+-------+
++------------+----------------+----------------+--------------------------------------+-------+----------+--------+--------+-----------+-----------+-----------+
+| project_id | name           | description    | program_uuid                         |deleted|start_date|end_date|study_update|objective|created_by|study_type|
++------------+----------------+----------------+--------------------------------------+-------+----------+--------+--------+-----------+-----------+-----------+
+|      25007 | T1             | T1             | 36ad2439-9e16-47ae-bf72-355be4c1a764 |0      |20160201|20180901|20180901|objective_test | 1      |   6     |
+|      25008 | T1-ENVIRONMENT | T1-ENVIRONMENT | 36ad2439-9e16-47ae-bf72-355be4c1a764 |0      |NULL    |NULL    |NULL    |NULL           |NULL    | NULL    |
+|      25009 | T1-PLOTDATA    | T1-PLOTDATA    | 36ad2439-9e16-47ae-bf72-355be4c1a764 |0      |NULL    |NULL    |NULL    |NULL           |NULL    | NULL    |
++------------+----------------+----------------+--------------------------------------+-------+----------+--------+--------+-----------+-----------+-----------+
+***
+
 ```
 
 ### projectprop Table
