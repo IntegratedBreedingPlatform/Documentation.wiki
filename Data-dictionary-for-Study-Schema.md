@@ -49,7 +49,7 @@ Stores name/value pair style properties for each of the dataset in *project* tab
 |type_id|Foreign key to the cvterm table. Represents the "name" part of the name/value property.|Integer|4|
 |value|Value of the property|Text|255|
 |rank|One property is described in this table with multiple rows. Rank is used to group related properties.|Integer|4|
-|variable_id|Id of the variable in cvtermn|Integer|11|
+|variable_id|Id of the variable in cvterm|Integer|11|
 |alias|Alias of the variable|Varchar|255|
 
 ### listdata_project Table
@@ -68,7 +68,8 @@ Stores "snapshot" of the Germplasm list entries that are used in the study. Simi
 |designation|Designation/name of the Germplasm|Text|255|
 |group_name|Cross name of the germplasm|Text|255|
 |duplicate_notes|Used to list all the duplicates and reciprocals (plot or pedigree level). It is populated when you create crosses. This is useful in determining which of the stocks can be bulked together.|Text|200|
-
+|crossing_date|Date of the Cross|Integer|11|
+|Notes|Notes|Varchar|200|
 ### project_relationship Table
 
 Defines relationships for the three dataset entries in project table.
