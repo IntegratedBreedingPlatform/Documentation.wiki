@@ -69,7 +69,7 @@ Stores "snapshot" of the Germplasm list entries that are used in the study. Simi
 |group_name|Cross name of the germplasm|Text|255|
 |duplicate_notes|Used to list all the duplicates and reciprocals (plot or pedigree level). It is populated when you create crosses. This is useful in determining which of the stocks can be bulked together.|Text|200|
 |crossing_date|Date of the Cross|Integer|11|
-|Notes|Notes|Varchar|200|
+|notes|Notes|Varchar|200|
 ### project_relationship Table
 
 Defines relationships for the three dataset entries in project table.
