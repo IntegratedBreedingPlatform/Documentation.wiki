@@ -95,6 +95,7 @@ Each row in the table represents one observation unit in a study against which m
 |type_id|Foriegn key to cvterm that describes the type of observation unit e.g. Plot, environment etc.|Integer|4|
 |plot_id|Plot id.|Char|13|
 |project_id|Foreign key to project table.|Integer|11|
+|stock_id|Foreign key to stock table.|Integer|11|
 
 ### nd_experimentprop Table
 
@@ -133,17 +134,6 @@ This is where measurements, trait observations are stored for each observation u
 |value|Value of the outlying data for the phenotype.|Text|45|
 |date_modified|Date last modified.|Integer|4|
 
-### nd_experiment_stock Table
-
-Join table between *nd_experiment* and *stock* tables.
-
-| Column Name | Description | Type | Size (bytes) |
-| ------------- | ------------- | ------------- | ------------- |
-|nd_experiment_stock_id|Primary key. DB record id.|Integer|4|
-|nd_experiment_id|Foreign key to the nd_experiment table|Integer|4|
-|stock_id|Foreign key to the stock table|Integer|4|
-|type_id|Foreign key to the cvterm table record representing an ontology term. TODO confirm what this is for.|Integer|4|
-
 ### stock table
 
 Stores information about the Germplasm material used in the study.
@@ -151,7 +141,7 @@ Stores information about the Germplasm material used in the study.
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
 |stock_id|Primary key. DB record id.|Integer|4|
-|dbxref_id|Points to the GID used in the Study|Integer|4|
+|dbxref_id|Foreign key to the germplsm table|Integer|4|
 |organism_id|Probably unused.|Integer|4|
 |name|Designation/name of the Germplasm stock used in study|Text|255|
 |uniquename|GID of the germplasm. TODO Confirm.|Text|255|
