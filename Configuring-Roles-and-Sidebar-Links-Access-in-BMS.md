@@ -23,7 +23,10 @@ INNER JOIN role
 WHERE link.tool_name NOT IN (**[list of tools to hide from user]**)
 AND role.description = '**[New Role]**';
 
-For example, for the new role "Trainer", we wanted to exclude from the sidebar the tools "Tutorial Save and Load" and "Manage Program Settings", then we would have to run this script:
+**TIP**: You may run this script to see tool_name values for links you want to exclude:
+`select tool_name, sidebar_link_title from workbench_sidebar_category_link;`
+
+So for example, for the new role "_Trainer_", we wanted to exclude from the sidebar the tools "_Tutorial Save and Load_" and "_Manage Program Settings_", then we would have to run this script:
 
  INSERT INTO `workbench_sidebar_category_link_role` (`sidebar_category_link_id`, `role_id`)
  SELECT `sidebar_category_link_id`, role.id
@@ -31,5 +34,7 @@ For example, for the new role "Trainer", we wanted to exclude from the sidebar t
   INNER JOIN role
   WHERE link.tool_name NOT IN ('backup_restore', 'manage_program')
    AND role.description = 'Trainer';
+
+
 
 
