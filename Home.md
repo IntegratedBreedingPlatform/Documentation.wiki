@@ -24,9 +24,6 @@ Welcome to the BMS Documentation wiki!
 * [Customizing Cross Name prefixes](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Cross-Name-Prefixes)
 * [Creating formulas for calculated variables](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Creating-formulas-for-calculated-variables)
 
-## Overview and background for Architectural Review participants
-* [Overview and background](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Breeding-Management-System-(BMS)-Architecture-Review-Summit:-Background-and-Overview)
-
 ## Technical Overview
 * [Technical Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Overview)
 * [Database Schema Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation)
