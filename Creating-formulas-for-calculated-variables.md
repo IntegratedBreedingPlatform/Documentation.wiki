@@ -18,15 +18,19 @@ Its goal is to expose scripting features usable by technical operatives or consu
 ### Functions (new!)
 
 **General considerations**
+
 Function should preceed the namespace "fn:" for proper parsing by the calculation engine.
 
 **fn:daysdiff({‌{Date1}‌},{‌{Date2}‌})**
+
 Calculates the difference in dates between two dates. Input variables should have a scale such that the **datatype** of the scale is **Date**.
 
 **fn:sum({‌{input}})**
+
 To be implemented in v12
 
 **fn:avg({{‌input}})**
+
 To be implemented in v12
 
 ### Syntax guide:
