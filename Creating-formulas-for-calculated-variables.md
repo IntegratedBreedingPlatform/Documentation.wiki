@@ -16,8 +16,9 @@ JEXL implements an Expression Language based on some extensions to the JSTL Expr
 Its goal is to expose scripting features usable by technical operatives or consultants working with enterprise platforms.
 
 ### Functions (new!)
+
 **General considerations**
-Function names should preceed the "fn:" to indicate 
+Function should preceed the namespace "fn:" for proper parsing by the calculation engine.
 
 **fn:daysdiff({‌{Date1}‌},{‌{Date2}‌})**
 Calculates the difference in dates between two dates. Input variables should have a scale such that the **datatype** of the scale is DATE.
