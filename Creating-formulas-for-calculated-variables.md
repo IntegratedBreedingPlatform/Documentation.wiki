@@ -15,6 +15,19 @@ JEXL is a library intended to facilitate the implementation of dynamic and scrip
 JEXL implements an Expression Language based on some extensions to the JSTL Expression Language supporting most of the constructs seen in shell-script or ECMAScript. 
 Its goal is to expose scripting features usable by technical operatives or consultants working with enterprise platforms.
 
+### Functions (new!)
+**General considerations**
+Function names should preceed the "fn:" to indicate 
+
+**fn:daysdiff({‌{Date1}‌},{‌{Date2}‌})**
+Calculates the difference in dates between two dates. Input variables should have a scale such that the **datatype** of the scale is DATE.
+
+**fn:sum({‌{Date1}‌},{‌{Date2}‌})**
+To be implemented in v12
+
+**fn:avg({‌{Date1}‌},{‌{Date2}‌})**
+To be implemented in v12
+
 ### Syntax guide:
 
 http://commons.apache.org/proper/commons-jexl/reference/syntax.html
