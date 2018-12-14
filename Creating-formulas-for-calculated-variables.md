@@ -23,10 +23,10 @@ Function should preceed the namespace "fn:" for proper parsing by the calculatio
 **fn:daysdiff({‌{Date1}‌},{‌{Date2}‌})**
 Calculates the difference in dates between two dates. Input variables should have a scale such that the **datatype** of the scale is **Date**.
 
-**fn:sum({‌{Date1}‌},{‌{Date2}‌})**
+**fn:sum({‌{input}})**
 To be implemented in v12
 
-**fn:avg({‌{Date1}‌},{‌{Date2}‌})**
+**fn:avg({{‌input}})**
 To be implemented in v12
 
 ### Syntax guide:
