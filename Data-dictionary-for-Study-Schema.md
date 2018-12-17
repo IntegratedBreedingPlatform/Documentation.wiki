@@ -93,9 +93,11 @@ Each row in the table represents one observation unit in a study against which m
 |nd_experiment_id|Primary key. DB record id.|Integer|4|
 |nd_geolocation_id|Foreign key joining to the nd_geolocation table. One study can have many geo locations e.g. in multi-location international trials.|Integer|4|
 |type_id|Foriegn key to cvterm that describes the type of observation unit e.g. Plot, environment etc.|Integer|4|
-|plot_id|Plot id.|Char|13|
+|obs_unit_id|Observation Unit id.|Varchar|36|
 |project_id|Foreign key to project table.|Integer|11|
 |stock_id|Foreign key to stock table.|Integer|11|
+|parent_id|Parent dataset Id.|Integer|11|
+|observation_unit_no|Observation Unit Number.|Integer||
 
 ### nd_experimentprop Table
 
@@ -124,6 +126,8 @@ This is where measurements, trait observations are stored for each observation u
 |cvalue_id|Probably not used.|Integer|4|
 |assay_id|Probably not used|Integer|4|
 |nd_experiment_id|Foreign key to nd_experiment table|Integer|11|
+|created_date|Creation Date|TIMESTAMP||
+|updated_date|Modification Date|TIMESTAMP||
 
 ### phenotype_outlier Table
 
