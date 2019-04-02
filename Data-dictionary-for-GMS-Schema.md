@@ -36,6 +36,7 @@ Stores IDs of progenitors for generative methods that require more than two pare
 
 | Columns Short Name (Name) | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
+| ID (ID) | Table Primary Key| Number (Integer) | 4 |
 | GERMPLASM_ID (GID) | Identifier for the germplasm. GID in the GERMPLSM table | Number (Integer) | 4 |
 | PROGENITOR_NO (PNO) | Progenitor number 3, 4, ... | Number (Integer) | 4 |
 | PROGENITOR_ID (PID) | Germplasm identifier for progenitor number PNO. GID in the GERMPLSM table. PID = 0 if the progenitor is unknown | Number (Integer) | 4 |
