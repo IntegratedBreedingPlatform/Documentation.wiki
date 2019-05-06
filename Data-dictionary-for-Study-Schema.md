@@ -165,7 +165,7 @@ Stores information about the Germplasm material used in the study.
 |geodetic_datum|Geodetic datum.|Text|32|
 |altitude|Altitude.|Float|4|
 
-### nd_geolocation_prop Table
+### nd_geolocationprop Table
 
 Name/Value pair style propertied associated with a study location/instance.
 
