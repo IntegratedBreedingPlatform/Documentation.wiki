@@ -123,11 +123,13 @@ This is where measurements, trait observations are stored for each observation u
 |observable_id|Foreign key to cvterm table which represents the variable (trait) being measured.|Integer|4|
 |attr_id|Probably not used|Integer|4|
 |value|Value of the trait or characteristic observed.|Text|255|
-|cvalue_id|Probably not used.|Integer|4|
-|assay_id|Probably not used|Integer|4|
+|cvalue_id|Cvterm of categorical variable value|Integer|11|
+|assay_id|Probably not used|Integer|11|
 |nd_experiment_id|Foreign key to nd_experiment table|Integer|11|
 |created_date|Creation Date|TIMESTAMP||
 |updated_date|Modification Date|TIMESTAMP||
+|draft_value|Draft value of the trait or characteristic observed.|Text|255|
+|draft_cvalue_id|Cvterm of categorical variable value|Integer|11|
 
 ### phenotype_outlier Table
 
