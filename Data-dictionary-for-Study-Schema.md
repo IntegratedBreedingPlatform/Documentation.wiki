@@ -123,13 +123,13 @@ This is where measurements, trait observations are stored for each observation u
 |observable_id|Foreign key to cvterm table which represents the variable (trait) being measured.|Integer|4|
 |attr_id|Probably not used|Integer|4|
 |value|Value of the trait or characteristic observed.|Text|255|
-|cvalue_id|Cvterm of categorical variable value|Integer|11|
-|assay_id|Probably not used|Integer|11|
-|nd_experiment_id|Foreign key to nd_experiment table|Integer|11|
+|cvalue_id|Cvterm of categorical variable value|Integer|4|
+|assay_id|Probably not used|Integer|4|
+|nd_experiment_id|Foreign key to nd_experiment table|Integer|4|
 |created_date|Creation Date|TIMESTAMP||
 |updated_date|Modification Date|TIMESTAMP||
 |draft_value|Draft value of the trait or characteristic observed.|Text|255|
-|draft_cvalue_id|Cvterm of categorical variable value|Integer|11|
+|draft_cvalue_id|Cvterm of categorical variable value|Integer|4|
 
 ### phenotype_outlier Table
 
@@ -155,6 +155,17 @@ Stores information about the Germplasm material used in the study.
 |description|Probably unused.TODO Confirm.|Text|255|
 |type_id|Foreign key to the cvterm table. TODO confirm usage.|Integer|4|
 |is_obsolete|Probably unused. TODO Confirm.|Tiny Int|1|
+
+### stockprop table
+
+Name/Value pair style propertied associated with a study germplasm.
+| Column Name | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|stockprop_id|Primary key. DB record id.|Integer|4|
+|stock_id|Foreign key to the stock table. |Integer|4|
+|type_id|Foreign key to the cvterm table, representing the "name" part of the property|Integer|4|
+|value|Value of the stock property|Text|255|
+|rank|Groups related stock properties|Integer|4|
 
 ### nd_geolocation Table
 
