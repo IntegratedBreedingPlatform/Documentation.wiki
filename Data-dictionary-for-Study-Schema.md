@@ -111,6 +111,7 @@ Stores name/value pair style properties for each of experiment units in *nd_expe
 |value|Value of the property|Text|255|
 |rank|One property could be described in this table with multiple rows. Rank is used to group related properties.|Integer|4|
 
+
 ### phenotype Table
 
 This is where measurements, trait observations are stored for each observation unit in study.
@@ -150,7 +151,7 @@ Stores information about the Germplasm material used in the study.
 |dbxref_id|Foreign key to the germplsm table|Integer|4|
 |organism_id|Probably unused.|Integer|4|
 |name|Designation/name of the Germplasm stock used in study|Text|255|
-|uniquename|GID of the germplasm. TODO Confirm.|Text|255|
+|uniquename|Entry # of the germplasm in the list used for study|Text|255|
 |value|Probably unused.TODO Confirm.|Text|255|
 |description|Probably unused.TODO Confirm.|Text|255|
 |type_id|Foreign key to the cvterm table. TODO confirm usage.|Integer|4|
@@ -190,3 +191,40 @@ Name/Value pair style propertied associated with a study location/instance.
 |type_id|Foreign key to the cvterm table, representing the "name" part of the property|Integer|4|
 |value|Value of the geolocation property|Text|255|
 |rank|Groups related geo location properties|Integer|4|
+
+### sample_list Table
+
+This contains information about a list of sampled plants in study.
+
+| Column Name | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|list_id|Primary key. DB record id.|Integer|4|
+|list_name|Name of the list|Text|100|
+|description|Title or description of the list|Text|255|
+|hierarchy|Parent folder ID of the list|Integer|4|
+|created_date|Date when list was created|Timestamp||
+|notes|Additional information about the list|Text||
+|created_by|ID of user who created the list|Integer|4|
+|type|Type of List|Text|30|
+|program_uuid|Unique ID of the program record in workbench_project table in workbench database|Text|36|
+
+
+### sample Table
+
+This contains information plants sampled in study.
+
+| Column Name | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|sample_id|Primary key. DB record id.|Integer|4|
+|entry_no|Entry Number in sampled list|Integer|4|
+|sample_name|Name of sample|Text|100|
+|taken_by|ID of user who took sample|Integer|4|
+|sampling_date|Date sample was taken |Date||
+|created_date|Timestamp when record was created|Timestamp||
+|sample_bk|Unique ID of the sample|Text|45|
+|sample_list|ID of sample list it belongs to|Integer|4|
+|created_by|ID of user who created sample|Integer|4|
+|plate_id||Text|255|
+|well||Text|255|
+|nd_experiment_id|ID of observation unit the sample belongs to|Integer|4|
+|sample_no|Sample Number within each related observation unit|Integer|4|
