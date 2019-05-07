@@ -159,6 +159,7 @@ Stores information about the Germplasm material used in the study.
 ### stockprop table
 
 Name/Value pair style propertied associated with a study germplasm.
+
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
 |stockprop_id|Primary key. DB record id.|Integer|4|
