@@ -96,7 +96,7 @@ Catalogue for the Crop Databases available for this installation
 | db_name | Database schema name storing the crop data | VARCHAR | 64 |
 | schema_version | Same as the BMS product version | VARCHAR | 32 |
 | plot_code_prefix|Contains prefix string that will be used for custom observation unit IDs|VARCHAR|4|
-| use_uuid|Indicates if program studies should use UUID or custom observatiion unit IDs|tinyint|1|
+| use_uuid|Indicates if program studies should use UUID or custom observatiion unit IDs|TINYINT|1|
 
 ## Breeding Program
 
@@ -114,7 +114,7 @@ Program storage for the BMS. Each record links to program records in an individu
 | last_open_date |  the last date that this program was opened by anyone (used for program activity)| TIMESTAMP | |
 
 ### workbench_project_user_info
-Tracks last open date of a Program, per User. Used in a very limited way in the BMS, will be removed for V5.
+Links users as members of a Program and tracks last open date of a Program, per User.
 
 | Column Name | Description | Type | Length (bytes) |
 | --- | --- | --- | --- |
@@ -148,30 +148,18 @@ Combination of Workbench User Id and Project Id is unique
 ### workbench_project_activity
 Stores activity records for the Program
 
-### workbench_project_backup
-Stores filepath and backup filename for BMS Backup files
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| project_activity_id |Primary Key : internal use only | INT | 11 |
+| project_id | A Foreign Key to the Primary Key of the workbench_project table | INT | 11 |
+| name | Name of the activity | TEXT | 128 |
+| description | Description of program activity | TEXT |  |
+| user_id | ID of user performing program activity | INT | 11 |
+| date | Timestamp when record was created | TIMESTAMP |  |
+
 
 ### workbench_project_user_role
-Project member mapping - however role_id is redundant, to be removed for V5
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| project_user_id | Primary Key : internal use only | INT | 10 |
-| project_id | Program id (FK to Primiary Key workbench_project table) | INT | 10 |
-| user_id | key to the workbench user. id column | INT | 11 |
-| role_id | the Role used for the now redundant Workflow Templates for Conventional and MAB workflows, etc) | INT | 10 |
-
-
-### workbench_runtime_data
-Tracks last logged in user. Single user focussed, used in a very limited way in the BMS, will be removed for V5.
-
-### workbench_setting
-Stores the installation directory for the BMS. Only ever contains one record. Likely to be removed for V5.
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| installation_directory | String based representation of the installation directory - currently defaulted by the installer to C:\BMS4\ | VARCHAR | 255 |
-| setting_id | Primary Key : internal use only | INT | 10 |
+UNUSED table but cannot be removed due to Liquibase references.
 
 ## Menu System
 
@@ -210,16 +198,6 @@ Tools that operate within the workbench portal application view.
 | parameter | parameters for the tool - currently unused by presents | VARCHAR | 255 |
 | user_tool | Unsure, all set to zero at present | TINYINT | 1 |
 
-### workbench_tool_config
-Allows for name-value pair based configuration for a User Added Tool incorporated to the BMS suite. Screen currently non-operational.
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| config_id | Primary Key : internal use only> | INT | 10 |
-| tool_id | Foreign Key to workbench_user.tool.id | INT | 10 |
-| config_key | configuration parameter : name | VARCHAR | 255 |
-| config_value | Cconfiguration parameter : value | VARCHAR | 255 |
-
 
 ## v3 to v4 Migration
 
@@ -254,42 +232,3 @@ Stores success/failure status of the individual migration steps for a program
 | componentKey || VARCHAR | 45 |
 | stageKey | |VARCHAR | 45 |
 | status | | VARCHAR | 45 |
-
-
-## Deprecated Tables
-
-### workbench_workflow_step
-Unused - deprecated for V4, removed for V5
-
-### workbench_workflow_step_tool
-Unused - deprecated for V4, removed for V5
-
-### workbench_workflow_template
-Unused - deprecated for V4, removed for V5
-
-### workbench_workflow_template_step
-Unused - deprecated for V4, removed for V5
-
-### workbench_project_workflow_step
-Unused - deprecated for V4, removed for V5
-
-### workbench_project_user_mysql_account
-Unused - deprecated for V4, removed for V5
-
-### workbench_role
-Unused - deprecated for V4, removed for V5
-
-### workbench_dataset
-Unused - deprecated for V4, removed for V5
-
-### workbench_security_question
-Unused - deprecated for V4, removed for V5
-
-### workbench_tool_input
-Unused - deprecated for V4, removed for V5
-
-### workbench_tool_output
-Unused - deprecated for V4, removed for V5
-
-### workbench_tool_transform
-Unused - deprecated for V4, removed for V5
