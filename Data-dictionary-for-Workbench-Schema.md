@@ -95,7 +95,8 @@ Catalogue for the Crop Databases available for this installation
 | crop_name | Free text describing a crop - these names appear in the Create Program Crop Selection dropdown| VARCHAR |32|
 | db_name | Database schema name storing the crop data | VARCHAR | 64 |
 | schema_version | Same as the BMS product version | VARCHAR | 32 |
-
+| plot_code_prefix|Contains prefix string that will be used for custom observation unit IDs|VARCHAR|4|
+| use_uuid|Indicates if program studies should use UUID or custom observatiion unit IDs|tinyint|1|
 
 ## Breeding Program
 
