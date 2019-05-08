@@ -229,3 +229,16 @@ This contains information plants sampled in study.
 |well||Text|255|
 |nd_experiment_id|ID of observation unit the sample belongs to|Integer|4|
 |sample_no|Sample Number within each related observation unit|Integer|4|
+
+
+### study_type Table
+
+This contains values for different types of study.
+
+| Column Name | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|study_type_id|Primary key. DB record id.|Integer|4|
+|label|Description of study type|Text|45|
+|name|Name of Study type|Text|45|
+|cvterm_id|ID in cvterm table of record when study types still exist in ontology|Integer|4|
+|visible|Indicator if study type is visible in system|TINYINT|4|
