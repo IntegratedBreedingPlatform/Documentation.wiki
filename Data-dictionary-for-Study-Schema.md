@@ -16,13 +16,14 @@ It is highly recommended that following conceptual and background information do
 |name|Name of the dataset.|Text|255|
 |description|Description of the dataset|Text|255|
 |program_uuid|Unique ID of the program record in workbench_project table in workbench database.|Text|36|
-|deleted|Indicates if the project is deleted.|tinyint|11|
+|deleted|Indicates if the project is deleted.|tinyint|1|
 |start_date|Start date of the project.|Varchar|8|
 |end_date|End date of the project.|Varchar|8|
 |study_update|Date of the update of the project.|Varchar|8|
 |objective|Objective of the project.|Varchar|255|
 |created_by|Id of the creator of the project.|Varchar|255|
-|study_type|Type of the project.|int|11|
+|study_type_id|Type of the project.|int|4|
+|locked|Indicates if the project is locked from editing by other users|tinyint|1|
 
 Following example shows the three (dataset) rows in project table that are inserted when a trial (named T1) is created in BMS:
 
