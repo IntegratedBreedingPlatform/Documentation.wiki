@@ -61,8 +61,7 @@ Clients may use their preferred server that adheres to their network policies. I
 
 _Example using YahooMail:_
 
-![]
-(https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/SMTP-Yahoo_example.png)
+![](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/SMTP-Yahoo_example.png)
 
 **A. Edit workbench.properties located here:**
 
@@ -102,13 +101,11 @@ Test-NetConnection -InformationLevel detailed -ComputerName portquiz.net -Port 4
 
 **Result when port is Open**
 
-![]
-(https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/SMTP-port_open.png)
+![](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/SMTP-port_open.png)
 
 **Result when port is Closed**
 
-![]
-(https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/SMTP-port_closed.png)
+![](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/SMTP-port_closed.png)
 
 ## Update Microsoft Runtime Libraries when Resolvable Incomplete Block design via Manage Trial is failing
 
