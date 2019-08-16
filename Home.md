@@ -1,6 +1,3 @@
-Welcome to the BMS Documentation wiki!
-To gain access to the repository write an email to support@integratedbreeding.net
-
 ## Getting Started with the BMS
 * [Checklist for Installing, configuring, and customizing the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Checklist-for-Getting-Started-with-the-BMS)
 
