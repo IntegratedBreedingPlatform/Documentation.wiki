@@ -46,6 +46,7 @@ Please also refer to [users table ibdbv2] (https://github.com/IntegratedBreeding
 
 ### role_type
 Stores configured role types with three basic levels: INSTANCE, CROP, PROGRAM
+
 | Column Name | Description | Type | Length (bytes) |
 | --- | --- | --- | --- |
 | role_type_id | Primary Key : internal use only | INT | 11 |
