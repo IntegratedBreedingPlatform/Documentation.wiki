@@ -22,7 +22,10 @@ It is highly recommended that following conceptual and background information do
 |study_update|Date of the update of the project.|Varchar|8|
 |objective|Objective of the project.|Varchar|255|
 |created_by|Id of the creator of the project.|Varchar|255|
-|study_type_id|Type of the project.|int|4|
+|study_id|ID of the project record the dataset belongs to (if dataset record)|int|4|
+|study_type_id|Study type of the project (applicable for study record)|int|4|
+|parent_project_id|ID of the parent project record (parent dataset, parent study, parent folder)|int|4|
+|dataset_type_id|Dataset Type of the project (applicable for dataset record)|int|4|
 |locked|Indicates if the project is locked from editing by other users|tinyint|1|
 
 Following example shows the three (dataset) rows in project table that are inserted when a trial (named T1) is created in BMS:
@@ -71,16 +74,7 @@ Stores "snapshot" of the Germplasm list entries that are used in the study. Simi
 |duplicate_notes|Used to list all the duplicates and reciprocals (plot or pedigree level). It is populated when you create crosses. This is useful in determining which of the stocks can be bulked together.|Text|200|
 |crossing_date|Date of the Cross|Integer|11|
 |notes|Notes|Varchar|200|
-### project_relationship Table
 
-Defines relationships for the three dataset entries in project table.
-
-| Column Name | Description | Type | Size (bytes) |
-| ------------- | ------------- | ------------- | ------------- |
-|project_relationship_id|Primary key. DB record id.|Integer|4|
-|subject_project_id|Subject part of the relationship.|Integer|4|
-|object_project_id|Object part of the relationship.|Integer|4|
-|type_id|Foreign key to the cvterm table which defines the type of relationship|Integer|4|
 
 ### nd_experiment Table
 
@@ -240,5 +234,19 @@ This contains values for different types of study.
 |study_type_id|Primary key. DB record id.|Integer|4|
 |label|Description of study type|Text|45|
 |name|Name of Study type|Text|45|
-|cvterm_id|ID in cvterm table of record when study types still exist in ontology|Integer|4|
+|cvterm_id|ID in cvterm table of record when study types still existed in ontology|Integer|4|
 |visible|Indicator if study type is visible in system|TINYINT|4|
+
+
+### dataset_type Table
+
+This contains values for different types of dataset.
+
+| Column Name | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|dataset_type_id|Primary key. DB record id.|Integer|4|
+|name|Name of dataset type|Text|100|
+|description|Description of dataset type|Text|1024|
+|cvterm_id|ID in cvterm table of record when dataset types still existed in ontology|Integer|4|
+|is_subobs_type|Indicator if dataset type is sub-observation dataset type |TINYINT|4|
+|is_obs_type|Indicator if dataset type is observation dataset type |TINYINT|4|
