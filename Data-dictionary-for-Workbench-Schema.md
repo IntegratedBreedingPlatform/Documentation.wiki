@@ -44,15 +44,70 @@ Please also refer to [users table ibdbv2] (https://github.com/IntegratedBreeding
 | ustatus | User Status - Unassigned = 0 | INT | 11 | NO |
 | utype | User Type (coded, please see original docs) | INT | 11 | NO |
 
+### role_type
+Stores configured role types with three basic levels: INSTANCE, CROP, PROGRAM
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| role_type_id | Primary Key : internal use only | INT | 11 |
+| name| Name of role | TEXT| 100 |
+
+### role
+Stores configured user roles in the system
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| id | Primary Key : internal use only | INT | 11 |
+| name| Name of role | TEXT| 100 |
+| description| Description of role | TEXT| 255 |
+| role_type_id| foreign key to role_type.id | INT| 11 |
+| active| Flag whether role is active | TINYINT| 1 |
+| editable| Flag whether role is editable| TINYINT| 1 |
+| assignable| Flag whether role is assignable| TINYINT| 1 |
+| created_by| User who created role | INT| 11 |
+| created_date| Timestamp when role was created | TIMESTAMP |  |
+| updated_by| User who last updated role | INT| 11 |
+| updated_date| Timestamp when role was last updated| TIMESTAMP |  |
+
 ### users_roles
-Table mapping users to the three simple roles recognised by the BMS Spring Secrity framework (ADMIN, BREEDER, TECHNICIAN)
+Mapping of role(s) assigned to users
 
 | Column Name | Description | Type | Length (bytes) |
 | --- | --- | --- | --- |
 | id | Primary Key : internal use only | INT | 11 |
 | userid | foreign key to users.id to represent a user in the system | INT | 11 |
-| role | a String representation of the role, choose from 'ADMIN', 'TECHNICIAN', 'BREEDER' | VARCHAR | 30 |
+| role_id | foreign key to role.id | INT | 11 |
+| crop_name| name of crop for which role applies to | TEXT| 32 |
+| workbench_project_id| ID of program for which role applies to | INT | 11 |
+| created_by| User who created user role configuration| INT| 11 |
+| created_date| Timestamp when user role was created | TIMESTAMP |  |
 
+### permission
+Stores permissions (or user function) that a role or role type can be given access to
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| permission_id | Primary Key : internal use only | INT | 11 |
+| name| Name of permission| TEXT| 255 |
+| description| Description of permission| TEXT| 255 |
+| parent_id| Parent Permission record | INT| 11 |
+| workbench_sidebar_category_link_id| Foreign key to workbench_sidebar_category_link_id| INT| 11 |
+
+### role_permission
+Stores permissions configured for a role
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| role_id| foreign key to role table | INT | 11 |
+| permission_id| foreign key to permission table | INT | 11 |
+
+### role_type_permission
+Stores permissions configured for a role
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| role_type_id| foreign key to role_type table | INT | 11 |
+| permission_id| foreign key to permission table | INT | 11 |
+| selectable | flag whether permission is selectable for role type | TINYINT| 1 |
 
 ## Configuration
 
@@ -133,17 +188,6 @@ Tracks user login count and token reset details
 | reset_token | Token recorded to denote permission to change the password | VARCHAR | 255 |
 | reset_expiry_date | Datetime at which he alarm switches off. | DATETIME |
 
-### workbench_ibdb_user_map
-Table to map Workbench User Id, Project Id and the Id of the same user in the respective Crop Database Schema
-Combination of Workbench User Id and Project Id is unique
-
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| ibdb_user_id | The Primary Key id of the user record in the crop_db.users table (e.g. if the Program described by project_id is maize, then this id will point to the user in ibdbv2_maize_merged) | INT | 11 |
-| ibdb_user_map_id | Primary Key : internal use only | INT | 10 |
-| project_id | A Foreign Key to the Primary Key of the workbench_project table (should really be named 'Program_id') | INT | 10 |
-| workbench_user_id | a Foreign Key to the user.is column to represent the user | INT | 11 |
 
 ### workbench_project_activity
 Stores activity records for the Program
@@ -158,8 +202,6 @@ Stores activity records for the Program
 | date | Timestamp when record was created | TIMESTAMP |  |
 
 
-### workbench_project_user_role
-UNUSED table but cannot be removed due to Liquibase references.
 
 ## Menu System
 
