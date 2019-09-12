@@ -2,9 +2,9 @@
 The BMS generates Seed Source strings based on settings defined in a [properties file](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS). The BMS ships with a default formats for this string in the Fieldbook properties file, which you can begin using right away. If you need to customize the Seed Source formats, you can do so by modifying the properties file, as described below. 
 
 ### How Seed Source Formats are Generated
-Seed source (also called origin or plot code) strings for newly created germplasm are created when advancing or making crosses. These strings follow the format configured in the Fieldbook properties file, which can be found at:
+Seed source (also called origin or plot code) strings for newly created germplasm are created when advancing or making crosses. These strings follow the format configured in the Crossing properties file, which can be found at:
 
-C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties
+C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\crossing.properties
 
 The formats consist of placeholders that will be replaced during the generation of the string, along with literal characters that are inserted into the string as they are shown in the configuration file. Some elements of these formats rely on variables being present in the nursery or trial, as detailed below.
 
@@ -42,12 +42,11 @@ If you need to change the default formats to match your institution's standards,
 
 This properties file is located at:
  
-C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\fieldbook.properties (as long as the BMS is installed in the default location).   
+C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\crossing.properties (as long as the BMS is installed in the default location).   
 
-Edit these two properties in the file to change the way the Seed Source strings are generated:
+Edit this parameter in the file to change the way the Seed Source strings are generated:
 
-* Nurseries: germplasm.origin.nurseries.default
-* Trials: germplasm.origin.trials.default
+* germplasm.origin.studies.default
 
 You can add, remove, or rearrange the placeholders listed above to specify the elements you would like in the Seed Source strings, and also their order. You can also add, remove, or change the separator characters between the elements, and add literal strings that will be inserted as-is.
 
