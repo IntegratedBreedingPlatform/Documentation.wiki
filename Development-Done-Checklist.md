@@ -90,21 +90,6 @@ Changes have been compiled, built, packaged using maven command line and deploye
 * Oversee the developer actually pushing the commit(s) to master.
 * Do the commit messages describe the changes clearly? See operational ground rules on Git Workflow page.
 
-## Testing Database Scripts
-
-**(Dual-DB) As a developer working on new or modifying database scripts, how should I do integration testing for my changes?**
-
-1. Place a copy of the sql script files inside the <BMS directory>/database/local/common-update/<new date folder>
-2. Update the schema version under <BMS directory>/database/local/common and <BMS directory>/database/local/common-update/<new date folder>
-3. After doing # 2 and #3, test the create program and restore backup functionalities.
-4. If # 3 passed, can proceed with the commit. After commit, use RestoreUtilTest class under IBPWorkbench project to verify that new scripts will not break restore.
-
-**(Single-DB) As a developer working on new or modifying database scripts, how can I test my changes?**
-
-1. Place a copy of the sql script files inside the <BMS directory>/merged/common-update/<new date folder>
-2. Update the schema version under <BMS directory>/merged/common and <BMS directory>/merged/common-update/<new date folder>
-3. If script changes are common, make sure to run Groovy script createcropschema for ALL crops. Else if script change is crop specific, just run createcropschema Groovy script for specific crop.
-
 
 
 
