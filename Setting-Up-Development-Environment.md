@@ -1,8 +1,9 @@
 See [DBSCripts/seuputils] (https://github.com/IntegratedBreedingPlatform/DBScripts/tree/master/setuputils) readme.
 
 ## IDE
-_In progress_
 ### Intellij
+_In progress_
+#### Folder exclusion
 Mark the following directories as **excluded**, as it slows down the indexing process considerably (specially the file node/yarn/dist/lib/cli.js):
 * Fieldbook/src/main/webapp/node
 * Workbench/src/main/jhipster/node
