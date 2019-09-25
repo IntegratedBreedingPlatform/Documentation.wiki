@@ -1,5 +1,15 @@
 See [DBSCripts/seuputils] (https://github.com/IntegratedBreedingPlatform/DBScripts/tree/master/setuputils) readme.
 
+## IDE
+_In progress_
+### Intellij
+Mark the following directories as **excluded**, as it slows down the indexing process considerably (specially the file node/yarn/dist/lib/cli.js):
+* Fieldbook/src/main/webapp/node
+* Workbench/src/main/jhipster/node
+* Workbench/src/main/web/node
+
+![intellij-node-exclude](https://user-images.githubusercontent.com/19394293/65626339-b290ad00-dfa3-11e9-8b9a-10c7e921e5d9.png)
+
 ## Front End Development
 
 The recommended front end development environment is [Sublime Text](http://www.sublimetext.com/). The following are our recommended setup instructions for this development environment:
