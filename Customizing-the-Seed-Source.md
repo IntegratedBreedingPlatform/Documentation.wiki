@@ -46,10 +46,9 @@ C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\crossing.properties (as 
 
 Edit these parameters in the file to change the way the Seed Source strings are generated:
 
-* germplasm.origin.studies.wheat
-* germplasm.origin.studies.maize
-(For crops other than maize and wheat)
-* germplasm.origin.studies.default
+* germplasm.origin.studies**.wheat**
+* germplasm.origin.studies**.maize**
+* germplasm.origin.studies**.default** (For crops other than maize and wheat)
 
 You can add, remove, or rearrange the placeholders listed above to specify the elements you would like in the Seed Source strings, and also their order. You can also add, remove, or change the separator characters between the elements, and add literal strings that will be inserted as-is.
 
