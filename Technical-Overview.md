@@ -1,6 +1,6 @@
 # Introduction
 
-Breeding Management System (BMS) is a suite of web applications and desktop tools that help breeders manage the breeding process. It consists of tools that help in key areas of the breeding process:
+Breeding Management System (BMS) is a suite of web applications that help breeders manage the breeding process. It consists of tools that help in key areas of the breeding process:
 
 * Breeding Program Planning
 * Creating Nurseries
@@ -14,23 +14,6 @@ Breeding Management System (BMS) is a suite of web applications and desktop tool
 * Cross Study Queries
 * Genotyping Dataset Management
 
-# History
-
-There are a couple of key things to keep in mind when looking at the current BMS architecture. 
-
-## BMS Desktop Application
-
-The BMS was originally conceptualised as a desktop application essentially for developing nations i.e. Sub-Saharan Africa, south and south-east Asia. The primary purpose BMS was to provide a set of interconnected tools to help **individual breeders** manage their day to day activity.
-
-## BMS Enterprise Application
-
-Around 18 months ago there was a major pivot in BMS’s vision. BMS was now envisioned as an enterprise application. The main goal of the BMS was to provide key breeding institutions with the same level of technological advancements as leading North American agricultural companies. Potential customers included major CGIAR institutions and GOBII. The move to an enterprise application involved:
-* **Database Consolidation** - Originally the BMS was backed by a set of databases (local and central) per program for each crop. This was inspired by the ICIS Workbook i.e. a simple excel workbook for individual breeders. The first step toward a multi-user system was consolidating existing databases to enable the addition of application transaction. 
-* **Adding application transaction and concurrency controls** 
-* **Adding authentication and Authorisation**
-* **Plethora of new features**
-* **Performance improvements where required** - Since the BMS was originally coded for individual breeders moving to a multi-user system through up a number of performance bottlenecks that need to be analysed and repaired. 
-* **BMSAPI**
 
 # Tech Stack
 
@@ -132,9 +115,6 @@ In addition to these core web applications, BMS utilises some third-party deskto
  * Experimental Design
  * Single Site Analysis (SSA)
  * Multi Site Analysis (MSA)
-* [Breeding Manager](http://www.vsni.co.uk/) - 32-bit only
-* [OptiMAS](http://moulon.inra.fr/optimas/index.html)
-* [MBDT](https://www.integratedbreeding.net/179/training/bms-user-manual/marker-assisted-backcross-breeding-tool) - 32-bit only.
 
 The following are libraries which are used by the BMS:
 * [Graphviz](http://www.graphviz.org/)
