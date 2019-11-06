@@ -48,6 +48,3 @@
 * [Global-User-Acceptance-Criteria](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Global-User-Acceptance-Criteria)
 * [QA Tools](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/QA-Tools)
 
-## Technical Documentation for BMS Applications
-* Pedigree generation in the BMS (pending)
-* [Requirements for opening a Nursery or Trial in the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Requirements-for-opening-a-Nursery-or-Trial-in-the-BMS)
