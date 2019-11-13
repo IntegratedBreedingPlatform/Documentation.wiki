@@ -58,11 +58,13 @@
 | Liquibase scripts | | |
 | Run Liquibase | | |
 | Regression Testing Needed | | |
-| Performance Testing Needed | | | 
+| Performance Testing Needed | | |
+| Affected REST service(s) | | | 
 ```
 ## Bookmarklet
 ```
-javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '|| Task || (/) / (x) ||\n| Followed all standards (no new Sonar rule violations introduced) | |\n| Automated Unit and integration tests (JUnit) have been written and passed | |\n| Deployed on Standalone Server ideally a BMS install | |\n| Ensured that all tests are passing in branch (local and remote) | |\n| Database script changes tested on clean install using Groovy scripts | |\n| Liquibase change logs tested | |\n| Tested in all supported browsers | |\n| Tested UI changes at minimum resolution | |\n| **Reviewer** Code has been reviewed | |\n| **Reviewer** Code has been committed and CI build has passed | |\n| **Reviewer** Branch has been merged and deleted | |\n| **Reviewer** Pushed to QA | |\n\n*Code Review Details:* \n|| Module || No of Files Edited ||\n| BMSConfig | 0 |\n| DBScripts | 0 |\n| Middleware | 0 |\n| Commons | 0 |\n| Fieldbook | 0 |\n| BreedingManager | 0 |\n| Workbench | 0 |\n| WorkbenchLauncher | 0 |\n| BMSAPI | 0 |\n| GDMS | 0 |\n| InventoryManager | 0 |\n| *Total No of Files Edited* | 0 |\n\n*Risk Assessment*: \n\n*Testing Instructions*\n|| Type of Change || (/) / (x) || Comments ||\n| Front-end Change | | |\n| Liquibase scripts | | |\n| Run Liquibase | | |\n| Regression Testing Needed | | |\n| Performance Testing Needed | | | '}());
+javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '|| Task || (/) / (x) ||\n| Followed all standards (no new Sonar rule violations introduced) | |\n| Automated Unit and integration tests (JUnit) have been written and passed | |\n| Deployed on Standalone Server ideally a BMS install | |\n| Ensured that all tests are passing in branch (local and remote) | |\n| Database script changes tested on clean install using Groovy scripts | |\n| Liquibase change logs tested | |\n| Tested in all supported browsers | |\n| Tested UI changes at minimum resolution | |\n| **Reviewer** Code has been reviewed | |\n| **Reviewer** Code has been committed and CI build has passed | |\n| **Reviewer** Branch has been merged and deleted | |\n| **Reviewer** Pushed to QA | |\n\n*Code Review Details:* \n|| Module || No of Files Edited ||\n| BMSConfig | 0 |\n| DBScripts | 0 |\n| Middleware | 0 |\n| Commons | 0 |\n| Fieldbook | 0 |\n| BreedingManager | 0 |\n| Workbench | 0 |\n| WorkbenchLauncher | 0 |\n| BMSAPI | 0 |\n| GDMS | 0 |\n| InventoryManager | 0 |\n| *Total No of Files Edited* | 0 |\n\n*Risk Assessment*: \n\n*Testing Instructions*\n|| Type of Change || (/) / (x) || Comments ||\n| Front-end Change | | |\n| Liquibase scripts | | |\n| Run Liquibase | | |\n| Regression Testing Needed | | |\n| Performance Testing Needed | | |\n| Affected REST service(s) | | | '}());
+
 
 ```
 
