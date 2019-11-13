@@ -49,15 +49,16 @@
 | GDMS | 0 |
 | *Total No of Files Edited* | 0 |
 
-*Risk Assessment*: <details here>
+*Risk Assessment*: 
 
 *Testing Instructions*
 || Type of Change || (/) / (x) || Comments ||
 | Front-end Change | | |
-| Liquibase scripts | | <describe what Liquibase script does>|
-| Run Liquibase | | <specify that liquibase should run on CI>|
+| Liquibase scripts | | |
+| Run Liquibase | | |
 | Regression Testing Needed | | |
-| Performance Testing Needed | | | 
+| Performance Testing Needed | | |
+| Affected REST service(s) | | | 
 ```
 ## Bookmarklet
 ```
