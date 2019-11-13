@@ -76,8 +76,6 @@ The current BMS architecture is depicted below.
 
 ![Current Architecture Overview](http://www.gliffy.com/go/publish/image/10693383/L.png)
 
-Note in a number of our legacy application especially those using Vaadin the presentation and business layer have been combined into a single component. This is far from ideal and makes automated testing difficult. 
-
 The architecture used in the Ontology Manager is our desired architecture throughout the system. The Ontology Manager uses AngularJS in the presentation layer. AngularJS enables modularisation of UI components. The BMSAPI component contains both our business and service layer. The BMSAPI interacts with middleware which is our persistence layer which further interacts with MySQL i.e. our database layer.
 
 BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. This leads to transactional and performance overheads that are not ideal. Ideally, we would have a [multi-tenanted](https://en.wikipedia.org/wiki/Multitenancy) single database supporting multiple crops and multiple clients.
