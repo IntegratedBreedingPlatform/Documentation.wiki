@@ -6,28 +6,6 @@ See expanded image [here](https://raw.githubusercontent.com/IntegratedBreedingPl
 
 Both schemas are designed to store semi-structured data.
 
-### Semi-structured Data ###
-
-Sometimes we would prefer to store data where each 'row' or item in a table has different number of fields.
-
-Sometimes we are trying to avoid empty fields and sometimes we are trying to allow for fields (columns) we haven't anticipated.
-
-
-This is what semi-structured data is. A 'core' number of columns are always populated, and then there are optional columns. The number of columns is not restricted. The 'props' tables - projectprop, listdataprop, geolocationprop, cvtermprop are CHADO tables built for this purpose. The udflds table (user defined fields) is also designed to facilitate extra columns for all ICIS tables.
-
-NoSQL databases are 'schemaless' or semi-structured by nature. 
-
-
-### Challenges of the Schema ###
-
-The challenges we face in the BMS schema are :
-* column names are unintelligible
-* tables are self referential
-* tables contain codes that have extra meaning (e.g. -1 means 'deleted')
-* props tables may use many inter-related rows to represent a single column
-* our Ontology contains an 'aggregate' of concepts. CHADO has never catered for this.
-
-
 # Schema Diagrams
 
 **NOTE** Right click the image and choose "Open image in new tab" or similar browser option to see full resolution image with zooming etc.
