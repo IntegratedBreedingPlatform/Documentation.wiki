@@ -72,11 +72,9 @@ The BMS uses a [multi layered](https://en.wikipedia.org/wiki/Multilayered_archit
 * **Persistence layer** - This layer is responsible for storing application state. Application state is usually stored in a database.
 * **Database layer** - The data store chosen for the application.  
 
-The current BMS architecture is depicted below. 
+The current BMS architecture is depicted below.
 
 ![Current Architecture Overview](http://www.gliffy.com/go/publish/image/10693383/L.png)
-
-The architecture used in the Ontology Manager is our desired architecture throughout the system. The Ontology Manager uses AngularJS in the presentation layer. AngularJS enables modularisation of UI components. The BMSAPI component contains both our business and service layer. The BMSAPI interacts with middleware which is our persistence layer which further interacts with MySQL i.e. our database layer.
 
 BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. This leads to transactional and performance overheads that are not ideal. Ideally, we would have a [multi-tenanted](https://en.wikipedia.org/wiki/Multitenancy) single database supporting multiple crops and multiple clients.
 
