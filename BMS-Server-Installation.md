@@ -1,20 +1,17 @@
 **NOTE:** These instructions were originally posted on the [IBP](https://ibplatform.atlassian.net/wiki/display/docs/4.0+Server+Installation+Instructions) and [Leafnode] (https://leafnode.atlassian.net/wiki/display/~akhil/BMS+Server+Installation) Confluence sites. Going forward, we will maintain this document here. 
 
 # Introduction
-It is imperative to optimise the BMS post installation.  This document outlines various BMS deployment options. We can deploy the BMS in two ways. 
 * **Single Server Installation** - In this scenario we install the BMS application and MySQL on the same machine.
 * **Multi Server Installation** - In this scenario we install the BMS and MySQL on different machines. This is the preferred option for an enterprise deployment. Ensure a high speed network connection exists between the application and the DB server. 
 
 # Single Server Installation
-The BMS installation will by default install the application server and the database on the same machine, but can be installed on two machines. One machine hosts the BMS application which the other hosts the database i.e. MySQL. Install on a single server when one does not have access to two machines. This document will cover single machine installation. For dual machine installation, contact the Leafnode Team and we will work with you to refine the process.
+The BMS installation will by default install the application server and the database on the same machine, but can be installed on two machines. One machine hosts the BMS application which the other hosts the database i.e. MySQL. Install on a single server when one does not have access to two machines. This document will cover single machine installation. For dual machine installation, contact the IBP team and we will work with you to refine the process.
 
 ## Hardware and OS
-Single server installation requires a Windows based machine. In order to be performant the machine must have:
 * 8-16GB of Ram
-* At least 4 cores
-* SSD disk. If you are using virtualised hardware make sure the IOPS provided are at least above 10,000. 
+* SSD disk.
 
-## Installation
+## Windows Installation
 * Download the install4J installer executable provided.
 * Run the executable. This installer will install the BMS into the C:\\BMS4 directory and we recommend for now to accept this default.
 * Choose the crops you would like to administer. Do not install crops you do not need, as this will consume extra computer resource. Extra crops can be installed later.
@@ -52,10 +49,10 @@ We recommend installing BMS on multiple servers. Install the BMS application on 
 If you do choose the multi server installation please leave the the MySQL installed via the BMS installer as is. This still needs to exist for the application to work. 
 
 ### BMS Server Hardware and OS
-* **OS** - Currently we have to use Windows. This is because the Experimental Design requires Windows. 
-* **Hardware** - At least 16GB or memory with SSD based storage. Note on virtualized hardware we are looking for as many IOPS as possible. Looking for at least 20000 IOPS from the storage device. You can use FIO to measure IOPS on your current hardware. 
+* **OS** - Windows or Linux (Centos/Ubuntu) 
+* **Hardware** - At least 16GB or memory with SSD based storage
 
-## BMS Memory Settings
+## BMS Memory Settings (windows)
 
 Post installation navigate to the **BMSTomcatw.exe** file. This file can be found at **C:\BMS4\infrastructure\tomcat\bin\**. Please double click on the **BMSTomcatw.exe**. Note this is a wrapper around the **BMS Tomcat** service created and can be used to further configure the service.
 
