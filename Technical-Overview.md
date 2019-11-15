@@ -17,10 +17,7 @@ Breeding Management System (BMS) is a suite of web applications that help breede
 
 # Tech Stack
 
-The Technical Stack, and the corresponding features that are expressed in these different technologies are shown below. The technologies used in the BMS are listed and explained in the order that they were adopted - to explain the technologies, but also to give a historical view of how the application has evolved.
-
-![Tech Stack by War - functionality correlated](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/wars_tech_func.png)
-
+The Technical Stack, and the corresponding features that are expressed in these different technologies are shown below. 
 
 ## Primary Platform
 The BMS makes heavy use Java and related open source technologies. This section focuses on key technolongies used in the BMS.
@@ -57,11 +54,6 @@ BMS uses MySQL as its data store. BMS uses InnoDB as its MySQL storage engine. I
 * [Bootstrap](http://getbootstrap.com/)
 * [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
 
-# Architecture
-According to Martin Fowler, software architecture is the important stuff—whatever that is; this refers to the fact that software architects should concern themselves with those decisions that have high impact on the system and its stakeholders. 
-
-He also believes that “Software architecture is a shared understanding of the system design. This understanding includes how the system is divided into components and how the components interact through interfaces. These components are usually composed of smaller components, but the architecture only includes the components and interfaces that are understood by all the developers.”.
-
 ## Current Architecture Overview
 
 The BMS uses a [multi layered](https://en.wikipedia.org/wiki/Multilayered_architecture) architecture. Layered architecture is a common architecture pattern that is widely used in Java EE applications. Layered architecture organises components into horizontal layer each performing a specific role. Typically a layered architecture has five layers: 
@@ -74,7 +66,7 @@ The BMS uses a [multi layered](https://en.wikipedia.org/wiki/Multilayered_archit
 
 The current BMS architecture is depicted below.
 
-![Current Architecture Overview](http://www.gliffy.com/go/publish/image/10693383/L.png)
+<div style="width: 960px; height: 720px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:960px; height:720px" src="https://www.lucidchart.com/documents/embeddedchart/ff56c66c-1e22-42ab-b967-4c59ee6db492" id="P7t-K~FizO3L"></iframe></div>
 
 BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. This leads to transactional and performance overheads that are not ideal. Ideally, we would have a [multi-tenanted](https://en.wikipedia.org/wiki/Multitenancy) single database supporting multiple crops and multiple clients.
 
