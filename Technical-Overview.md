@@ -77,16 +77,18 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
 * [Workbench](https://github.com/IntegratedBreedingPlatform/Workbench) - The main purpose of the workbench component is to enable single sign on to other BMS application. The Workbench also enables rudimentary user management.
 
 * [Fieldbook](https://github.com/IntegratedBreedingPlatform/Fieldbook) - The filedbook is the heart of the BMS and enables management of various workflows during the breeding cycle. This includes: 
- * Creating Nurseries
- * Design Field maps
- * Experimental Design
- * Label Printing
- * Running Trials
+   * Creating Nurseries
+   * Design Field maps
+   * Experimental Design
+   * Label Printing
+   * Running Trials
 
 * [Breeding Manager](https://github.com/IntegratedBreedingPlatform/BreedingManager) - The breeding manager enables managements of germplasm and inventory. Major submodules include:
-* Seed Inventory Management
-* Managing Germplasm and Lists
+   * Seed Inventory Management
+   * Managing Germplasm and Lists
+
 * [BMSAPI] This is the API layer of the application used both for internal and external client connection purposes. The dream is to have every UI component access the BMS via the BMSAPI layer as we continue to move towards an API dirven architecture (see reference state)
+
 * [Dataset Importer](https://github.com/IntegratedBreedingPlatform/DatasetImporter) - Tool to help import studies (Trial and Nursery) into the system. 
 * [GDMS](https://github.com/IntegratedBreedingPlatform/GDMS) - Module to help capture low density genotypic data. 
 
