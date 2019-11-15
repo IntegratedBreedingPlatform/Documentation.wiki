@@ -74,8 +74,6 @@ BMS must support multiple crops including custom crops. Currently, there is a da
 
 The module level architecture of the BMS is displayed below. The depiction of Middleware in this diagram is a single module. The truth is that middleware is packaged inside each war file deployed as a duplicated library jar. In the near future, we would like to extract middleware behind an API and deploy into the Web Server only once.
 
-![Modular Overview BMS](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/GCP_Arch_Platform_V4.png)
-
 * [Workbench](https://github.com/IntegratedBreedingPlatform/Workbench) - The main purpose of the workbench component is to enable single sign on to other BMS application. The Workbench also enables rudimentary user management.
 
 * [Fieldbook](https://github.com/IntegratedBreedingPlatform/Fieldbook) - The filedbook is the heart of the BMS and enables management of various workflows during the breeding cycle. This includes: 
