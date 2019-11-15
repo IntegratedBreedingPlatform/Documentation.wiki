@@ -1,4 +1,4 @@
-**NOTE:** These instructions were originally posted on the [IBP](https://ibplatform.atlassian.net/wiki/display/docs/4.0+Server+Installation+Instructions) and [Leafnode] (https://leafnode.atlassian.net/wiki/display/~akhil/BMS+Server+Installation) Confluence sites. Going forward, we will maintain this document here. 
+**Note:** _This document is mainly focused on Windows using the self installer. Automated Linux installation will be available in the future. You can find additional information about Linux installations on the [IBP Support page](https://ibplatform.atlassian.net/wiki/spaces/BMS/pages/98402305/Installing+BMS+on+CentOS7)_
 
 # Introduction
 * **Single Server Installation** - In this scenario we install the BMS application and MySQL on the same machine.
