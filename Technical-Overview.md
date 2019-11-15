@@ -66,7 +66,7 @@ The BMS uses a [multi layered](https://en.wikipedia.org/wiki/Multilayered_archit
 
 The current BMS architecture is depicted below.
 
-<div style="width: 960px; height: 720px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:960px; height:720px" src="https://www.lucidchart.com/documents/embeddedchart/ff56c66c-1e22-42ab-b967-4c59ee6db492" id="P7t-K~FizO3L"></iframe></div>
+![](https://www.lucidchart.com/publicSegments/view/5780d65b-ff70-49e5-ae15-518f111629d5/image.png)
 
 BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. This leads to transactional and performance overheads that are not ideal. Ideally, we would have a [multi-tenanted](https://en.wikipedia.org/wiki/Multitenancy) single database supporting multiple crops and multiple clients.
 
@@ -84,20 +84,20 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
  * Experimental Design
  * Label Printing
  * Running Trials
+
 * [Breeding Manager](https://github.com/IntegratedBreedingPlatform/BreedingManager) - The breeding manager enables managements of germplasm and inventory. Major submodules include:
- * Seed Inventory Management
- * Managing Germplasm and Lists
-* [Germplasm Study Browser](https://github.com/IntegratedBreedingPlatform/GermplasmStudyBrowser) - This submodule provides the ability to cross germplasm and perform cross-study queries. Warning the cross-study queries part of the application is non-performant and needs further optimisation.
-* [BMSAPI](https://github.com/IntegratedBreedingPlatform/BMSAPI) - New effort to build a BRAPI compliant API layer for the BMS. The dream is to have every UI component access the BMS via the BMSAPI layer.
+* Seed Inventory Management
+* Managing Germplasm and Lists
+* [BMSAPI](https://github.com/IntegratedBreedingPlatform/BMSAPI) - New effort to build a BRAPI compliant API layer for the BMS. The dream is to have every UI component access the BMS via the BMSAPI layer as we continue to move towars an API dirven architecture.
 * [Dataset Importer](https://github.com/IntegratedBreedingPlatform/DatasetImporter) - Tool to help import studies (Trial and Nursery) into the system. 
 * [GDMS](https://github.com/IntegratedBreedingPlatform/GDMS) - Module to help capture genotypic data. 
-* [WebService](https://github.com/IntegratedBreedingPlatform/WebService) - Web service that receives and stores analytic data.
+
 
 All of the web applications utilise following two libraries for database access and common utility functions:
 * [Middleware](https://github.com/IntegratedBreedingPlatform/Middleware)
 * [Commons](https://github.com/IntegratedBreedingPlatform/Commons)
 
-In addition to these core web applications, BMS utilises some third-party desktop tools for some parts of the overall breeding management workflow. These tools are :
+In addition to these core web applications, BMS utilizes some third-party desktop tools for some parts of the overall breeding management workflow. These tools are :
 
 * [Breeding View](http://www.vsni.co.uk/)
  * Experimental Design
