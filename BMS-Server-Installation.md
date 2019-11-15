@@ -65,7 +65,7 @@ We are giving the BMS 16GB of ram. Thats all for the BMS application side of thi
 ## MySQL Installation
 
 ### MySQL Hardware and OS
-* **OS** - Windows. Linux works similarly but we are challenged in functionality for a complete Linux deploy.
+* **OS** - Any
 * **Hardware** - At least 16GB or memory with SSD based storage. Note on virtualized hardware we are looking for as many IOPS as possible. Looking for at least 20000 IOPS from the storage device. You can use FIO to measure IOPS on your current hardware. 
 
 Create a database.properties file which has the following details. Please note the crop database need to have the same connection details as the workbench database. 
