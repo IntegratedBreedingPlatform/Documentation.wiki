@@ -115,10 +115,6 @@ The following are libraries, standards and technologies which are used by the BM
 
 See [Key Workflows](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Key-Workflows) page.
 
-#### Study Related Classes
-![Ontology BMSAPI Study Classes](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/Study.jpg) 
-<a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/Study.jpg" target="_blank">Study Classes Original Size.</a>
-
 # Transaction Management in the BMS
 ![BMS Transaction Management Overview](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMS%20Transactions.jpeg) 
 <a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMS%20Transactions.jpeg" target="_blank">BMS Transaction Management Overview Original Size.</a>
