@@ -89,7 +89,6 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
 
 * **BMSAPI** - This is the API layer of the application used both for internal and external client connection purposes. The dream is to have every UI component access the BMS via the BMSAPI layer as we continue to move towards an API dirven architecture (see reference state)
 
-* **Dataset Importer** - Tool to help import studies (Trial and Nursery) into the system. 
 * **GDMS** - Module to help capture low density genotypic data. 
 
 
