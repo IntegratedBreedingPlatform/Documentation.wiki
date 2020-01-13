@@ -38,8 +38,8 @@ The BMS makes heavy use Java and related open source technologies. This section 
  * JQuery is a long established framework for making it easy for Javascript code to access and manipulate the DOM - the Object Oriented expression of the underlying structure of the HTML page.
 * [Thymeleaf](http://www.thymeleaf.org/)
  * Thymeleaf is a Spring Framework technology for HTML templating. HTML templating is a server side rendering of HTML, that nests data from the DB into the HTML page before sending HTML to the browser. (In contrast, client side rendering occurs when JS and JSON is sent to the browser, and the browser assembles the page by running the Javascript in the browser to create the HTML
-* [AngularJS](https://angularjs.org/)
- * AngularJS is a popular MVC framework for Javascript
+* [AngularJS](https://angularjs.org/) / [Angular](https://angular.io/)
+ * Angular is a popular MVC framework for Javascript
 
 ### Database
 
