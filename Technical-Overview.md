@@ -19,7 +19,7 @@ Breeding Management System (BMS) is a suite of web applications that help breede
 
 The Technical Stack, and the corresponding features that are expressed in these different technologies are shown below. 
 
-## Primary Platform
+## Core Platform
 The BMS makes heavy use Java and related open source technologies. This section focuses on key technolongies used in the BMS.
  
 * [Spring Framework](https://spring.io/) : The Spring Framework is a comprehensive framework that supplies enterprise server features around a backbone of dependency injection. The extra features Spring offers are numerous - we use a subset and will likely adopt more
