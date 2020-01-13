@@ -3,7 +3,7 @@
 Breeding Management System (BMS) is a suite of web applications that help breeders manage the breeding process. It consists of tools that help in key areas of the breeding process:
 
 * Breeding Program Planning
-* Creating Nurseries
+* Creating Studies
 * Design Field maps
 * Experimental Design
 * Label Printing
@@ -77,17 +77,18 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
 * **Workbench** - The main purpose of the workbench component is to enable single sign on to other BMS application. The Workbench also enables rudimentary user management.
 
 * **Fieldbook**- The filedbook is the heart of the BMS and enables management of various workflows during the breeding cycle. This includes: 
-   * Creating Nurseries
+   * Creating Studies
    * Design Field maps
    * Experimental Design
    * Label Printing
    * Running Trials
+   * Importing datasets
 
 * **Breeding Manager** - The breeding manager enables managements of germplasm and inventory. Major submodules include:
    * Seed Inventory Management
    * Managing Germplasm and Lists
 
-* **BMSAPI** - This is the API layer of the application used both for internal and external client connection purposes. The dream is to have every UI component access the BMS via the BMSAPI layer as we continue to move towards an API dirven architecture (see reference state)
+* **BMSAPI** - This is the API layer of the application used both for internal and external client connection purposes. The goal is to have every UI component access the BMS via the BMSAPI layer as we continue to move towards an API driven architecture (see reference state)
 
 * **GDMS** - Module to help capture low density genotypic data. 
 
