@@ -3,6 +3,7 @@
 
 ## Installation and Deployment
 * [BMS Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/BMS-Server-Installation)
+* [Manual setup](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Manual-setup)
 * [Networking for BMS 4 Server Installation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation)
 * [Configuring JVM Memory Parameters](https://github.com/digitalabs/Documentation/wiki/Configuring-JVM-Memory-Parameters)
 * [Viewing BMS processes in JVisualVM on Windows ](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Viewing-BMS-processes-in-JVisualVM-on-Windows)
