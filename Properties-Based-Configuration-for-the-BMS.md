@@ -1,4 +1,4 @@
-NOTE: These instructions were originally posted on the [IBP Confluence site](https://ibplatform.atlassian.net/wiki/pages/viewpage.action?spaceKey=docs&title=4.0+Properties-Based+Configuration+for+the+BMS#id-4.0Properties-BasedConfigurationfortheBMS-AdditionalNotesonStockIDandSeedSourceGeneration). Going forward, we will maintain this document here.
+Note: These instructions were originally posted on the [IBP Confluence site](https://ibplatform.atlassian.net/wiki/pages/viewpage.action?spaceKey=docs&title=4.0+Properties-Based+Configuration+for+the+BMS#id-4.0Properties-BasedConfigurationfortheBMS-AdditionalNotesonStockIDandSeedSourceGeneration). Going forward, we will maintain this document here.
 
 ## Introduction
 Properties-based configuration is useful when configuration is set once during implementation and then never adjusted. In this way, the penalty of database queries is avoided in selecting the same data over and over. Some parts of this configuration related to rules will move to database table based configuration in future releases.
@@ -63,13 +63,12 @@ This configuration file is located at:
 ### Details
 | Configuration Item  | Details | Default Setting |
 | :---                | :---    | :---            |
-| bv.web.url |  | **(SNC)** [http://localhost:48080/IBPWebService/](http://localhost:48080/IBPWebService/) |
+| bmsapi.url |  | **(SNC)** [http://localhost:48080/bmsapi/](http://localhost:48080/bmsapi/) |
 | central.password |  |  |
 | central.user |  | Root |
-| germplasm.browser.default.url |  | [http://localhost:48080/GermplasmStudyBrowser/main/germplasm](http://localhost:48080/GermplasmStudyBrowser/main/germplasm) |
 | local.password |  | (UNUSED) |
 | local.user |  | (UNUSED) |
-| web.api.url |  | **(SNC)** [http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary](http://localhost:48080/IBPWebService/rest/breeding_view/ssa/save_result_summary) |
+| web.api.url |  | **(SNC)** [http://localhost:48080/bmsapi/rest/breeding_view/ssa/save_result_summary](http://localhost:48080/bmsapi/rest/breeding_view/ssa/save_result_summary) |
 | workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
 | workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
 | workbench.version | Set by scripts and installers during build | (depends on version installed) |
@@ -77,7 +76,6 @@ This configuration file is located at:
 | workbench.is.backup.and.restore.enabled | Indicates whether the BMS installation is configured to allow backup and restore activities. | True |
 | workbench.is.single.user.only| Indicates whether the BMS installation is configured to allow multiple users. If not only admin user is enabled | True |
 | workbench.is.add.program.enabled| Indicates whether the Add Programs option is available in the instance. | True |
-| workbench.import.germplasm.permissible.roles | Roles who can import Germplasm | e.g ADMIN,BREEDER - need to change in both the workbench properties files |
 | bms.is.web.enabled | Used by the server to know whether Breeding View is local or remote | true |
 
 
