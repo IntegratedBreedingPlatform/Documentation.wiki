@@ -152,6 +152,25 @@ Uncomment following lines in `TOMCAT_HOME/conf/context.xml` to [disable session 
 <Manager pathname="" />
 ```
 
+## Windows Only - Install BMS Windows tools
+
+BMS utilises some desktop Windows tools for some parts of the overall breeding management workflow. These tools are :
+
+* [Breeding View](http://www.vsni.co.uk/)
+ * Experimental Design
+ * Single Site Analysis (SSA)
+ * Multi Site Analysis (MSA)
+* [Breeding Manager](http://www.vsni.co.uk/) - 32-bit only
+* [OptiMAS](http://moulon.inra.fr/optimas/index.html)
+* [MBDT](https://www.integratedbreeding.net/179/training/bms-user-manual/marker-assisted-backcross-breeding-tool) - 32-bit only.
+
+..and the following libraries which are dependencies of these tools:
+* [Graphviz](http://www.graphviz.org/)
+* [R](http://www.r-project.org/)
+* [Flapjack](http://ics.hutton.ac.uk/flapjack/)
+
+Obtain a copy of these tools from IBP/Leafnode and put them under the `${misc.IBPInstallDir}/tools` directory (where misc.IBPInstallDir is the directory you configured as the BMS installation home).
+
 [MySQL Community Server 5.6]: https://dev.mysql.com/downloads/mysql/5.6.html
 
 [Database change tracking and upgrades]: https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-change-tracking-and-upgrades
