@@ -64,7 +64,7 @@ TOMCAT_HOME=/Users/naymesh/servers/tomcat
 
 mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" | while read DB_NAME; do
 
-   	eval "java -jar $TOMCAT_HOME/webapps/ibpworkbench/WEB-INF/lib/liquibase-core-3.5.0.jar \
+   	eval "java -jar $TOMCAT_HOME/webapps/bmsapi/WEB-INF/lib/liquibase-core-3.5.0.jar \
    		--classpath=$TOMCAT_HOME/webapps/ibpworkbench.war \
    		--driver=com.mysql.jdbc.Driver \
    		--changeLogFile=liquibase/crop_master.xml \
@@ -100,14 +100,14 @@ for /F "delims=" %%G in (
             update
     )
 ```
-This one also shows how to use it without building Workbench first, by providing liquibase-core and mysql-connector.
+This one also shows how to use it without building BMSAPI first, by providing liquibase-core and mysql-connector.
 
 ## Developers
 
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to learn core concepts - such as [changelog](http://www.liquibase.org/documentation/databasechangelog.html), [changeset](http://www.liquibase.org/documentation/changeset.html), [precondition](http://www.liquibase.org/documentation/changeset.html) - and how Liquibase works in detail.
 * Get familiar to changelog format. We have chosen to use the de facto [XML](http://www.liquibase.org/documentation/xml_format.html).
-* Understand how Liquibase is integrated in BMS codebase. See `org.generationcp.middleware.liquibase.LiquibaseInitBean` in Middleware and the `applicationContext.xml` of the Workbench application.
-* *LiquibaseInitBean* wakes up on Workbench application startup and knows what changes to apply to all crop and workbench databses, and applies them as needed. It knows what is applied and what is not, using its own `DATABASECHANGELOG` table in each database.
+* Understand how Liquibase is integrated in BMS codebase. See `org.generationcp.middleware.liquibase.LiquibaseInitBean` in Middleware and the `applicationContext.xml` of the BMSAPI application.
+* *LiquibaseInitBean* wakes up on BMSAPI application startup and knows what changes to apply to all crop and workbench databses, and applies them as needed. It knows what is applied and what is not, using its own `DATABASECHANGELOG` table in each database.
 * Understand best practices of writing database change logs and follow them. Enforce those in code reviews. e.g. Some of the "must follow" best practices are:
     - Each release version must have its own changelog file. Follow the existing structure of how the changelogs are organized.
    - Always write [pre-conditions](http://www.liquibase.org/documentation/preconditions.html) for each database change e.g. use a precondition to check that index exists, before a *drop index* type change. See existing examples.
@@ -127,7 +127,7 @@ This one also shows how to use it without building Workbench first, by providing
 
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand at high level the concepts and how Liquibase works. 
 
-* When auto update is enabled, test that the changesets are applied on startup of Workbench application without any errors or manual interventions. Example of log output when Liquibase does its work successfully on startup looks like:
+* When auto update is enabled, test that the changesets are applied on startup of BMSAPI application without any errors or manual interventions. Example of log output when Liquibase does its work successfully on startup looks like:
 ```
 INFO 5/05/16 5:04 PM: liquibase: Successfully acquired change log lock
 INFO 5/05/16 5:04 PM: liquibase: Reading from workbench.DATABASECHANGELOG
@@ -168,7 +168,6 @@ INFO 5/05/16 5:04 PM: liquibase: Successfully released change log lock
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to understand high level concepts and how it works.
 * Coordinate database changes with development team so that changesets can be developed and added to Liquibase config for each change in every release. This applies to **each and every change** made in DBScripts master.
 * If there is a need to make changes or add to existing DBScripts, make them as one small set of related changes in one commit at a time. This helps a lot in developing Liquibase changesets.
-* //TODO what else do they need to know?
 
 ## Misc other things
 
