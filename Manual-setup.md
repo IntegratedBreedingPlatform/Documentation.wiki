@@ -54,7 +54,7 @@ Other third party applications are also integrated within BMS, but those will no
 
 ## Build the Projects
 All project configuration must be done in the **BMSConfig folder**.
-Essentially each configuration only requires two property files i.e. **application.properties** and **test.properties**. 
+Essentially each configuration only requires two property files i.e. **application.properties** and **test.properties**. See also [Properties Based Configuration for the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS)
 
 You can use an existing configuration or create a new folder with your own configuration. 
 If you are creating a new configuration copy the existing `template` folder.
