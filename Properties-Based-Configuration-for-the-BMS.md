@@ -17,7 +17,7 @@ These configuration settings are presented by module in a tabular format, with t
 * To **change from Release to CIMMYT configuration**, please change the values for the properties from default values to CIMMYT config values. To **change from CIMMYT configuration back to Release**, the CIMMYT config values need to be changed to default values. The changes need to be made in crossing.properties file for Fieldbook and Crossing Manager. The details of these files are provided in this document below under Fieldbook Config and Crossing Manager Config section.
 
 ### Future Additions
-Several features under development for the Beta.11 release will be managed by configuration. Leafnode will update this document with details for the following when they become available:
+Several features after the Beta.11 release will be managed by configuration. Leafnode will update this document with details for the following when they become available:
 Configuration to control presentation of Create Account link in login screen
 Additional key code generation details related to Maize code name generation and Wheat BCIDs
 Details of how the name types associated with code levels are identified.
@@ -63,12 +63,10 @@ This configuration file is located at:
 ### Details
 | Configuration Item  | Details | Default Setting |
 | :---                | :---    | :---            |
-| bmsapi.url |  | **(SNC)** [http://localhost:48080/bmsapi/](http://localhost:48080/bmsapi/) |
-| central.password |  |  |
-| central.user |  | Root |
+| bmsapi.url |  | **(SNC) (path)** [http://localhost:48080/bmsapi/](http://localhost:48080/bmsapi/) |
 | local.password |  | (UNUSED) |
 | local.user |  | (UNUSED) |
-| web.api.url |  | **(SNC)** [http://localhost:48080/bmsapi/rest/breeding_view/ssa/save_result_summary](http://localhost:48080/bmsapi/rest/breeding_view/ssa/save_result_summary) |
+| web.api.url |  | **(SNC) (path)** [http://localhost:48080/bmsapi/rest/breeding_view/ssa/save_result_summary](http://localhost:48080/bmsapi/rest/breeding_view/ssa/save_result_summary) |
 | workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
 | workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
 | workbench.version | Set by scripts and installers during build | (depends on version installed) |
@@ -136,7 +134,7 @@ This configuration file is located at:
 ### Details
 | Configuration Item  | Details | Default Setting | CIMMYT Settings |
 | :---                | :---    | :---            | :---            |
-| upload.directory | directory where temporary uploads are held | (SNC) |
+| upload.directory | directory where temporary uploads are held |  |
 | url.program.locations | Should not change | ibpworkbench/content/ProgramLocations?programId= |
 | url.program.breeding.methods | Should not change | ibpworkbench/content/ProgramMethods?programId= |
 | url.germplasm.details | Should not change | ibpworkbench/maingpsb/germplasm- |
