@@ -111,6 +111,10 @@ The following are libraries, standards and technologies which are used by the BM
 * [BrAPI](https://brapi.org/)
 * [OpenCPU](https://www.opencpu.org/)
 
+Some external BrApps, which are tools built using BrAPI specifications, are being implemented into the BMS:
+* [BrAPI Fieldmap](https://github.com/solgenomics/brapi-fieldmap)
+* [BrAPI Graphical Filtering Tool](https://github.com/solgenomics/BrAPI-Graphical-Filtering)
+
 ## Key Workflows
 
 See [Key Workflows](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Key-Workflows) page.
