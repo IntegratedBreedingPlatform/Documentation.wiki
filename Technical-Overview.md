@@ -115,10 +115,6 @@ Some external BrApps, which are tools built using BrAPI specifications, are bein
 * [BrAPI Fieldmap](https://github.com/solgenomics/brapi-fieldmap)
 * [BrAPI Graphical Filtering Tool](https://github.com/solgenomics/BrAPI-Graphical-Filtering)
 
-## Key Workflows
-
-See [Key Workflows](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Key-Workflows) page.
-
 # Transaction Management in the BMS
 ![BMS Transaction Management Overview](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMS%20Transactions.jpeg) 
 <a href="https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMS%20Transactions.jpeg" target="_blank">BMS Transaction Management Overview Original Size.</a>
