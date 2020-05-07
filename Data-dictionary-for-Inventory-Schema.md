@@ -58,26 +58,6 @@ The Transaction Table records inventory movement for each particular LOTID. Any 
 |trnid | |Integer | 4|
 |recordid| |Integer |4 |
 
-### ims_labelinfo Table
-
-| Column Name | Description | Type | Length (bytes) |
-|----|----|----|----|
-|id | |Integer |4 |
-|labelinfo_id | | Integer|4 |
-|group_prefix | |Text |50 |
-| labelitemcount| |Integer |4 |
-
-### ims_label_otherinfo Table
-
-| Column Name | Description | Type | Length (bytes) |
-|----|----|----|----|
-|id| | Integer| 4|
-|otherinfo_id | |Integer |4 |
-| labelinfo_id| |Integer |4 |
-| group_prefix| |Text |50 |
-| tablename| | Text |50 |
-| fieldname| | Text |50 |
-|foreign_fieldname | |Text |50 |
 
 
 
