@@ -250,7 +250,7 @@ Tools that operate within the workbench portal application view.
 | parameter | parameters for the tool - currently unused by presents | VARCHAR | 255 |
 | user_tool | Unsure, all set to zero at present | TINYINT | 1 |
 
-## R Calls 
+## OpenCPU Integration 
 
 Stores R endpoints and parameters required for OpenCPU integration.
 
