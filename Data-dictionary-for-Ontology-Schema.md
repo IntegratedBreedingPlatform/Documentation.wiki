@@ -109,6 +109,28 @@ Expected Minimum and/or Maximun of the cvterms.
 |expected_min |Expected Minimun value for the cvterm| Text|200 |
 |expected_max | Expected Maximun value for the cvterm| Text|200 |
 
+### formula Table
+
+Formula that is associated to a calculated variable 
+
+| Column Name | Description | Type | Size (bytes) |
+| ----------- | ----------- | ------- | ----------- |
+|formula_id | Primary key. DB record id.| Integer|11 |
+|target_variable_id | Foreign key to the cvterm to which this formula generates the value.| Integer|11 |
+|definition | Formula itself written in JEXL| Text|255 |
+|active | Status| Tinyint|1 |
+|name | Name of the formula | Text|255 |
+|description | Description| Text|255 |
+
+### formula_input Table
+
+Variables that are input of a defined formula 
+
+| Column Name | Description | Type | Size (bytes) |
+| ----------- | ----------- | ------- | ----------- |
+|formula_id | Foreign key to the formula| Integer|11 |
+|variable_id | Foreign key to the cvterm | Integer|11 |
+
 ### The Ontology Star
 
 Given the structure described above, the Ontology variables are modelled as "star structure". Following diagram depicts the "star" structure for the Plant Height variable in BMS v3.x versus BMS v4.x:
