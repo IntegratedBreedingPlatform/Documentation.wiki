@@ -250,6 +250,41 @@ Tools that operate within the workbench portal application view.
 | parameter | parameters for the tool - currently unused by presents | VARCHAR | 255 |
 | user_tool | Unsure, all set to zero at present | TINYINT | 1 |
 
+## R Calls 
+
+Stores R endpoints and parameters required for OpenCPU integration.
+
+### r_package
+
+Contains the URL endpoint an R call can use to execute an R function
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| package_id | Primary Key : internal use only | INT | 11 |
+| description | Description of R package | VARCHAR | 255 |
+| endpoint| URL of R Package endpoint | VARCHAR | 500 |
+
+### r_call
+
+Contains R call records that describe what the R call does.
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| call_id | Primary Key : internal use only | INT | 11 |
+| description | Description of R call | VARCHAR | 255 |
+| package_id | foreign key to r_package table | INT | 11 |
+
+### r_call_parameter
+
+Contains parameters associated with an R call record.
+
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+| call_parameter_id | Primary Key : internal use only | INT | 11 |
+| parameter_key | parameter of an R package  | VARCHAR | 13 |
+| value | value of the parameter | VARCHAR | 500 |
+| call_id | foreign key to r_call table | INT | 11 |
+
 
 ## v3 to v4 Migration
 
