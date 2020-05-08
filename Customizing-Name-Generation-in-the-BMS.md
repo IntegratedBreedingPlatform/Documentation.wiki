@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Name generation for advanced lines and crosses is based on rules that are currently managed in the Breeding Methods table of the BMS database. Similar to the Seed Source string generation that is described [here](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-Seed-Source-format), rules may consist of: 
+Name generation for advanced lines and crosses is based on rules that are currently managed in the Breeding Methods table of the BMS database. Similar to the Seed Source string generation that is described [here](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-the-Seed-Source), rules may consist of: 
 
 * process codes that will be replaced during the generation of the name
 * literal characters or strings that are inserted into the name string as they are shown in the methods table
