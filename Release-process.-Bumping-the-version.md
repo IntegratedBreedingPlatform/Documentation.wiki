@@ -38,6 +38,9 @@
 2. Go to the folder **Leafnode/installerdata/[version_number]**. Copy https links to the zips with right click.
 3. Update the confluence [page](https://ibplatform.atlassian.net/wiki/spaces/DEV/pages/25854037/Installation+files). Add the info about the new version as per template. Add the https links to the files.
 
+## Step 5. Update SwaggerHub API documentation
+Upload new version to https://app.swaggerhub.com/apis/ibp_bms/BMSAPI
+
 # Troubleshooting
 Some files can be cached in TOMCAT\work\Catalina\localhost, causing problems (See [BMS-4835](https://leafnode.atlassian.net/browse/BMS-4835))
 
