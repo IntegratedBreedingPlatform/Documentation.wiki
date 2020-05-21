@@ -18,7 +18,7 @@ The BMS installation will by default install the application server and the data
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Screen%201.png)
 
-* The installer will ask you to disable a firewall for port 48080 even if you already have. Ignore if the prompt and press OK if the port is available.
+* The installer will ask you to disable a firewall for port 80 even if you already have. Ignore if the prompt and press OK if the port is available.
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/CaptureMySQLOK.png)
 
@@ -30,7 +30,7 @@ The BMS installation will by default install the application server and the data
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/Tomcat%20Service%20Configuration.png)
 
-* Access the BMS here to establish it is running - [http://localhost:48080/ibpworkbench/main/](http://localhost:48080/ibpworkbench/main/)
+* Access the BMS here to establish it is running - [http://localhost/ibpworkbench/main/](http://localhost/ibpworkbench/main/)
 
 ![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/067a70bb2442aa5de8471fa57ce2db126ddac595/OpenBrowser.png)
 
