@@ -38,7 +38,6 @@ Clone following BMS projects from GitHub:
 git clone git@github.com:IntegratedBreedingPlatform/bms-config-template.git BMSConfig
 git clone git@github.com:IntegratedBreedingPlatform/Middleware
 git clone git@github.com:IntegratedBreedingPlatform/Commons
-git clone git@github.com:IntegratedBreedingPlatform/BreedingManager
 git clone git@github.com:IntegratedBreedingPlatform/Fieldbook
 git clone git@github.com:IntegratedBreedingPlatform/Workbench
 ```
@@ -95,13 +94,13 @@ This file probably does not already exist but if it does, add to it.
 Tomcat will pick this file up (check in `catalina.sh` if you like) when it starts.
 ```bash
 CATALINA_OPTS="$CATALINA_OPTS -javaagent:/opt/tomcat/spring-instrument-3.2.11.RELEASE.jar"
-JAVA_OPTS="$JAVA_OPTS -server -Xms756m -Xmx1592m -XX:PermSize=256m -XX:MaxPermSize=1024m -XX:+CMSClassUnloadingEnabled"
+JAVA_OPTS="$JAVA_OPTS -server -Xms756m -Xmx1592m"
 ```
 (setenv.bat for Windows):
 
 ```
 set CATALINA_OPTS=%CATALINA_OPTS% -javaagent:C:\BMS4\spring-instrument-3.2.11.RELEASE.jar
-set JAVA_OPTS=%JAVA_OPTS% -server -Xms756m -Xmx1592m -XX:PermSize=256m -XX:MaxPermSize=1024m -XX:+CMSClassUnloadingEnabled
+set JAVA_OPTS=%JAVA_OPTS% -server -Xms756m -Xmx1592m 
 ```
 
 **Liquibase**
@@ -115,8 +114,8 @@ CATALINA_OPTS="$CATALINA_OPTS -Dspring.profiles.active=development"
 
 This is one of Tomcat setting required to deal with [Spring Load Time Weaving](http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/#aop-aj-ltw) used by workbench.
 
-* Download `spring-instrument-3.2.11.RELEASE.jar` from [Maven repository](http://mvnrepository.com/artifact/org.springframework/spring-instrument/3.2.11.RELEASE) and save it to a known location.
-* Alter the `-javaagent` property in the `CATALINA_OPTS` variable in `tomcat_settings/setenv.sh` (setenv.bat for windows users) to be the location of `spring-instrument-3.2.11.RELEASE.jar`.
+* Download `spring-instrument-4.1.6.RELEASE.jar` from [Maven repository](http://mvnrepository.com/artifact/org.springframework/spring-instrument/4.1.6.RELEASE) and save it to a known location.
+* Alter the `-javaagent` property in the `CATALINA_OPTS` variable in `tomcat_settings/setenv.sh` (setenv.bat for windows users) to be the location of `spring-instrument-4.1.6.RELEASE.jar`.
 
 ### Tomcat Manager Setup
 
@@ -154,13 +153,12 @@ Uncomment following lines in `TOMCAT_HOME/conf/context.xml` to [disable session 
 
 ## Windows Only - Install BMS Windows tools
 
-BMS utilises some desktop Windows tools for some parts of the overall breeding management workflow. These tools are :
+BMS utilizes some desktop Windows tools for some parts of the overall breeding management workflow. These tools are :
 
 * [Breeding View](http://www.vsni.co.uk/)
  * Experimental Design
  * Single Site Analysis (SSA)
  * Multi Site Analysis (MSA)
-* [Breeding Manager](http://www.vsni.co.uk/) - 32-bit only
 * [OptiMAS](http://moulon.inra.fr/optimas/index.html)
 * [MBDT](https://www.integratedbreeding.net/179/training/bms-user-manual/marker-assisted-backcross-breeding-tool) - 32-bit only.
 
