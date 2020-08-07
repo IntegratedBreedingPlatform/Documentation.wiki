@@ -32,7 +32,7 @@ Main details of germplasm its parents, genesis methods and other metadata.
 
 #### <a name="gpid_diagram"></a> gpid diagram
 
-![gpid](https://user-images.githubusercontent.com/19394293/89674507-a2817380-d8be-11ea-9b83-dcd9083b5d1a.png)
+![gpid](https://github.com/IntegratedBreedingPlatform/Documentation/blob/master/images/gpid.png)
 
 ### OTHER_PROGENITORS TABLE (PROGNTRS)
 
