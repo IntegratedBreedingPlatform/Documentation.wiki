@@ -114,7 +114,6 @@ This configuration file is located at:
 | url.program.locations | Should not change | ibpworkbench/content/ProgramLocations?programId= |
 | url.program.breeding.methods | Should not change | ibpworkbench/content/ProgramMethods?programId= |
 | url.germplasm.details | Should not change | ibpworkbench/maingpsb/germplasm- |
-
 | delete.old.format.temp | set this to the location of the Excel file to use |  |
 | dataset.import.maximum.row.limit | The maximum number of rows that the dataset importer can process | 10000 |
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
@@ -160,7 +159,6 @@ All other characters in the format string are kept as is.
 | maize.nametype.order | Name types in priority order to stop at while traversing ancestry tree  | 1 |
 | maize.backcross.notation.female | UNUSED | * |
 | maize.backcross.notation.male | UNUSED | * |
-
 | naming.rules |  | **(SNC)** RootNameGenerator,Separator,Prefix,Count,Suffix |
 | stockid.rules |  | **(SNC)** IDENTIFIER,NOTATION,SEPARATOR |
 | hybrid.breeding.methods | # Comma separated list of breeding method ids (mid in methods table) that are considered Hybrid methods. |
