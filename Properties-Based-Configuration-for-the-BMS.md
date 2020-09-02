@@ -7,20 +7,12 @@ The files are provided as part of the code deliverable and will reside in each m
 
 These configuration settings are presented by module in a tabular format, with the following structure:
 
-| Configuration Item  | Details | Default Setting | CIMMYT Settings |
-| :---                | :---    | :---            | :---            |
-| Element subject to configuration  | Background information  | Settings that are applied in a default installation of the BMS  | Settings to be applied to CIMMYTs installation of the BMS  |
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
+| Element subject to configuration  | Background information  | Settings that are applied in a default installation of the BMS  |
 
 **Please Note:**
 * the abbreviation **SNC** stands for **Should Not Change**.
-* this document includes details for the CIMMYT configuration, as it is the first BMS installation to undergo significant customization; we anticipate that this document may be copied and used to collect configuration details for future customized installations.
-* To **change from Release to CIMMYT configuration**, please change the values for the properties from default values to CIMMYT config values. To **change from CIMMYT configuration back to Release**, the CIMMYT config values need to be changed to default values. The changes need to be made in crossing.properties file for Fieldbook and Crossing Manager. The details of these files are provided in this document below under Fieldbook Config and Crossing Manager Config section.
-
-### Future Additions
-Several features after the Beta.11 release will be managed by configuration. Leafnode will update this document with details for the following when they become available:
-Configuration to control presentation of Create Account link in login screen
-Additional key code generation details related to Maize code name generation and Wheat BCIDs
-Details of how the name types associated with code levels are identified.
 
 ## Middleware Config
 ### Purpose
@@ -28,24 +20,23 @@ Database connection properties. Only change if the database is resident on a dif
 
 ### File
 This configuration file is located at:
-[INSTALL_DIR]\infrastructure\tomcat\webapps\Middleware\classes\middleware.properties
+[INSTALL_DIR]\infrastructure\tomcat\webapps\Middleware\classes\database.properties
 (default INSTALL_DIR = C:\\BMS4\)
 
 ### Details
-| Configuration Item  | Details | Default Setting | CIMMYT Settings |
-| :---                | :---    | :---            | :---            |
-| db.host=localhost | | Localhost | |
-| db.port | | 43306 | |
-| db.username | | Root | |
-| db.password | | | |
-| db.workbench.name | | **(SNC)** workbench | |
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
+| db.host=localhost | | Localhost |
+| db.port | | 43306 |
+| db.username | | Root |
+| db.password | | |
+| db.workbench.name | | **(SNC)** workbench |
 
 ## Workbench Config
 ### Purpose
 This is the heart of the BMS configuration as controlled through file-based properties. In this file we configure: 
 * BreedingView - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools) for licensing; [information](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-Locally) on how to run Breeding View in server and local installation scenarios
 * Server vs Desktop mode
-* Backup/Restore **See Note**
 * BMS Version
 * Tomcat redirect
 * Enable/disable account creation from the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
@@ -53,7 +44,6 @@ This is the heart of the BMS configuration as controlled through file-based prop
 * Email for Forgotten Password - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation)
 * Email for Ask Support - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation) 
 
-- **NOTE:** enabling the Backup/Restore function is **only suitable for training installations of the BMS**. Enabling this on a production server opens up the risk of the loss of production data. Check with the IBP before activating this function on your server.
 
 ### File
 This configuration file is located at:
@@ -118,8 +108,8 @@ This configuration file is located at:
 (default INSTALL_DIR = C:\\BMS4\)
 
 ### Details
-| Configuration Item  | Details | Default Setting | CIMMYT Settings |
-| :---                | :---    | :---            | :---            |
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
 | upload.directory | directory where temporary uploads are held |  |
 | url.program.locations | Should not change | ibpworkbench/content/ProgramLocations?programId= |
 | url.program.breeding.methods | Should not change | ibpworkbench/content/ProgramMethods?programId= |
@@ -128,18 +118,18 @@ This configuration file is located at:
 | delete.old.format.temp | set this to the location of the Excel file to use |  |
 | dataset.import.maximum.row.limit | The maximum number of rows that the dataset importer can process | 10000 |
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
-| maximum.number.of.sub.observation.sets| Maximum number of sub observation sets per study | Default is 4 |
-| maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | Default is 25 |
+| maximum.number.of.sub.observation.sets| Maximum number of sub observation sets per study | 4 |
+| maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | 25 |
 
 
-## Crossing Manager Config
+## Crossing Config
 ### Purpose
 In this file we configure:
 * Crossing
 * Cross name prefix generation - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Cross-Name-Prefixes)
 
 ### File
-The crossing configuration file is configured in [ibpcommons.jar](https://github.com/IntegratedBreedingPlatform/Commons/blob/master/src/main/resources/crossing.properties) but can be overwrittenat:
+The crossing configuration file is configured in [ibpcommons.jar](https://github.com/IntegratedBreedingPlatform/Commons/blob/master/src/main/resources/crossing.properties) but can be **overwritten** at:
 [INSTALL_DIR]\infrastructure\tomcat\webapps\Fieldbook\classes\crossing.properties
 (default INSTALL_DIR = C:\\BMS4\)
 
@@ -161,21 +151,24 @@ All other characters in the format string are kept as is.
 * This is because a single \ character is a special programming construct to mean escaping for Strings in Java programming language.
 
 ### Details
-| Configuration Item  | Details | Default Setting | CIMMYT Settings |
-| :---                | :---    | :---            | :---            |
-| pedigree.profile |  | Default | cimmyt |
-| wheat.generation.level | generation levels are numeric and unlimited | 0 |  |
-| default.generation.level | generation levels are numeric and unlimited | 1 |  |
-| stockid.rules |  | **(SNC)** IDENTIFIER,NOTATION,SEPARATOR |  |
-| hybrid.breeding.methods | # Comma separated list of breeding method ids (mid in methods table) that are considered Hybrid methods. | |
+| Configuration Item  | Details | Default Setting |
+| :---                | :---    | :---            |
+| pedigree.profile |  | Pedigree profile | default |
+| wheat.generation.level | generation levels are numeric and unlimited | 1 |
+| maize.generation.level | generation levels are numeric and unlimited | 1 |
+| default.generation.level | generation levels are numeric and unlimited | 1 |
+| maize.nametype.order | Name types in priority order to stop at while traversing ancestry tree  | 1 |
+| maize.backcross.notation.female | UNUSED | * |
+| maize.backcross.notation.male | UNUSED | * |
+
+| naming.rules |  | **(SNC)** RootNameGenerator,Separator,Prefix,Count,Suffix |
+| stockid.rules |  | **(SNC)** IDENTIFIER,NOTATION,SEPARATOR |
+| hybrid.breeding.methods | # Comma separated list of breeding method ids (mid in methods table) that are considered Hybrid methods. |
 | germplasm.origin.nurseries.default | # Nurseries for all crops except wheat and maize (see below) will use the following default formats | |
-| germplasm.origin.nurseries.wheat | # Format strings for Maize nurseries. These are usually customized at CIMMYT. Kept the same as defaults elsewhere. | |
-| germplasm.origin.nurseries.maize| # Format strings for Wheat nurseries. These are usually customized at CIMMYT. Kept the same as defaults elsewhere. |  |
-| germplasm.origin.trials.default | # Trials for all crops except wheat and maize (see below) will use the following default formats: |  |
-| germplasm.origin.trials.wheat | # Format strings for Maize trials. These are usually customized at CIMMYT. Kept the same as defaults elsewhere. |  |
-| germplasm.origin.trials.maize | # Format strings for Wheat trials. These are usually customized at CIMMYT. Kept the same as defaults elsewhere. |  |
-| breeders.cross.id.nursery | # Format strings for breeders cross id nursery |  |
-| breeders.cross.id.trial | # Format strings for breeders cross id trail |  |
+| germplasm.origin.studies.wheat | # Format strings for Maize studies. | |
+| germplasm.origin.studies.maize| # Format strings for Wheat nurseries.  |  |
+| germplasm.origin.studies.default | # Trials for all crops except wheat and maize |  |
+| breeders.cross.id.study | # Format strings for breeders cross id |  |
 
 For more information on how germplasm names are generated for Crosses and Advanced lines, please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Name-Generation-in-the-BMS).
 
