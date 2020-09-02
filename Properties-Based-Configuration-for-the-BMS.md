@@ -185,6 +185,7 @@ For more information on how germplasm names are generated for Crosses and Advanc
 In this file we configure:
 * Experiment Design Generation
 * Swagger UI
+* REST Services configuration and logic
 
 ### File
 This configuration file is located at:
