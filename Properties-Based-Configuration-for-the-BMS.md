@@ -191,7 +191,7 @@ This configuration file is located at:
 [INSTALL_DIR]\infrastructure\tomcat\webapps\BMSAPI\classes\application.properties
 (default INSTALL_DIR = C:\\BMS4\)
 
-### Details
+### Spring and API Details
 | Configuration Item  | Details | Default Setting | 
 | :---                | :---    | :---            | 
 | server.port | Spring embedded Tomcat server port |  19080|
@@ -203,14 +203,15 @@ This configuration file is located at:
 
 | maximum.number.of.sub.observation.sets| Maximum number of sub observation sets per study | Default is 4 |
 | maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | Default is 25 |
+| bms.version | Version of the BMS | (depends on version installed) |
+| pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
+| swagger.enable | Flag whether to enable Swagger UI | true |
 
 ### Experimental Design Generation
+| Configuration Item  | Details | Default Setting | 
+| :---                | :---    | :---            | 
 | upload.directory | directory where temporary uploads are held |  |
 | bv.design.path| Path of BVDesign binary| ./tools/breeding_view/bin/BVDesign.exe|
 | bv.design.runner.timeout | Timeout in minutes of design generation call | 10|
 | design.runner | Class for running experimental design service | org.ibp.api.java.impl.middleware.design.runner.BVDesignRunner|
 | design.runner.license.service | Service class for checking design service license | org.ibp.api.java.impl.middleware.design.runner.BVDesignLicenseService |
-
-| bms.version | Version of the BMS | (depends on version installed) |
-| pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
-| swagger.enable | Flag whether to enable Swagger UI | true |
