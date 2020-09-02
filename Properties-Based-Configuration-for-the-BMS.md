@@ -67,7 +67,7 @@ This configuration file is located at:
 | web.api.url |  | **(SNC) (path)** [http://localhost/bmsapi/rest/breeding_view/ssa/save_result_summary](http://localhost/bmsapi/rest/breeding_view/ssa/save_result_summary) |
 | workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
 | workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
-| workbench.version | Set by scripts and installers during build | (depends on version installed) |
+| workbench.version | Version of the BMS | (depends on version installed) |
 | workbench.is.server.app | Indicates whether the BMS is installed on a server or on a local desktop computer | True |
 | workbench.is.single.user.only| Indicates whether the BMS installation is configured to allow multiple users. If not only admin user is enabled | True |
 | workbench.is.add.program.enabled| Indicates whether the Add Programs option is available in the instance. | True |
@@ -178,3 +178,39 @@ All other characters in the format string are kept as is.
 | breeders.cross.id.trial | # Format strings for breeders cross id trail |  |
 
 For more information on how germplasm names are generated for Crosses and Advanced lines, please see [this page](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Name-Generation-in-the-BMS).
+
+
+## BMSAPI Config
+### Purpose
+In this file we configure:
+* Experiment Design Generation
+* Swagger UI
+
+### File
+This configuration file is located at:
+[INSTALL_DIR]\infrastructure\tomcat\webapps\BMSAPI\classes\application.properties
+(default INSTALL_DIR = C:\\BMS4\)
+
+### Details
+| Configuration Item  | Details | Default Setting | 
+| :---                | :---    | :---            | 
+| server.port | Spring embedded Tomcat server port |  19080|
+| server.contextPath | Root context of API webapplication | /bmsapi |
+| spring.thymeleaf.cache |  Flag for enabling Thymeleaf cache |  true|
+| spring.jackson.mapper.default-view-inclusion |  Flag for including default view |  true|
+| authentication.xauth.secret|  Secret token for use encrypting authentication token |  |
+| authentication.xauth.tokenValidityInSeconds |  Validity period of authentication token |  21600|
+
+| maximum.number.of.sub.observation.sets| Maximum number of sub observation sets per study | Default is 4 |
+| maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | Default is 25 |
+
+### Experimental Design Generation
+| upload.directory | directory where temporary uploads are held |  |
+| bv.design.path| Path of BVDesign binary| ./tools/breeding_view/bin/BVDesign.exe|
+| bv.design.runner.timeout | Timeout in minutes of design generation call | 10|
+| design.runner | Class for running experimental design service | org.ibp.api.java.impl.middleware.design.runner.BVDesignRunner|
+| design.runner.license.service | Service class for checking design service license | org.ibp.api.java.impl.middleware.design.runner.BVDesignLicenseService |
+
+| bms.version | Version of the BMS | (depends on version installed) |
+| pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
+| swagger.enable | Flag whether to enable Swagger UI | true |
