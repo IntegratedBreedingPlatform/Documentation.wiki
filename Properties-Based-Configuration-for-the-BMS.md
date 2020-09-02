@@ -63,40 +63,26 @@ This configuration file is located at:
 ### Details
 | Configuration Item  | Details | Default Setting |
 | :---                | :---    | :---            |
-| bmsapi.url |  | **(SNC) (path)** [http://localhost:48080/bmsapi/](http://localhost:48080/bmsapi/) |
-| local.password |  | (UNUSED) |
-| local.user |  | (UNUSED) |
-| web.api.url |  | **(SNC) (path)** [http://localhost:48080/bmsapi/rest/breeding_view/ssa/save_result_summary](http://localhost:48080/bmsapi/rest/breeding_view/ssa/save_result_summary) |
+| bmsapi.url |  | **(SNC) (path)** [http://localhost/bmsapi/](http://localhost/bmsapi/) |
+| web.api.url |  | **(SNC) (path)** [http://localhost/bmsapi/rest/breeding_view/ssa/save_result_summary](http://localhost/bmsapi/rest/breeding_view/ssa/save_result_summary) |
 | workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
 | workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
 | workbench.version | Set by scripts and installers during build | (depends on version installed) |
 | workbench.is.server.app | Indicates whether the BMS is installed on a server or on a local desktop computer | True |
-| workbench.is.backup.and.restore.enabled | Indicates whether the BMS installation is configured to allow backup and restore activities. | True |
 | workbench.is.single.user.only| Indicates whether the BMS installation is configured to allow multiple users. If not only admin user is enabled | True |
 | workbench.is.add.program.enabled| Indicates whether the Add Programs option is available in the instance. | True |
-| bms.is.web.enabled | Used by the server to know whether Breeding View is local or remote | true |
+| atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
+| graphviz.executable.path| Path to executable binary for GraphViz functionality | infrastructure/graphviz/bin/dot.exe |
+| pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
 
-
-### File
-There is another workbench configuration file located at:
-[INSTALL_DIR]\infrastructure\tomcat\webapps\BreedingManager\WEB-INF\classes\workbench.properties
-(default INSTALL_DIR = C:\\BMS4\)
-
-### Details
-| Configuration Item  | Details | Default Setting |
-| :---                | :---    | :---            |
-| tomcat.manager.url |  | http://localhost:48080/manager/text |
-| tomcat.manager.username |  | bms-tomcat-mgr |
-| tomcat.manager.password |  |  |
-| workbench.version |  | 9.0 |
-| workbench.import.germplasm.permissible.roles | Roles who can import Germplasm | e.g ADMIN,BREEDER - need to change in both the workbench properties files |
 
 
 ### Tomcat Settings ###
-| tomcat.manager.url |  | **(SNC)** http://localhost:48080/manager/text |
+| tomcat.manager.url |  | **(SNC)** http://localhost/manager/text |
 | tomcat.manager.username |  | **(SNC)** tomcat |
 | tomcat.manager.password |  | **(SNC)** tomcat |
 | workbench.installation_dir | Important for saving files | C:\\BMS4 |
+
 
 **Settings to customize the Login Screen**
 
@@ -138,12 +124,12 @@ This configuration file is located at:
 | url.program.locations | Should not change | ibpworkbench/content/ProgramLocations?programId= |
 | url.program.breeding.methods | Should not change | ibpworkbench/content/ProgramMethods?programId= |
 | url.germplasm.details | Should not change | ibpworkbench/maingpsb/germplasm- |
-| design.runner | Allows configuration of the Design Engine | BVDesignRunner or MockDesignRunner |
-| naming.rules | Rules used in the Rules Engine | RootNameGenerator,Separator,Prefix,Count,Suffix |
-| preset.design.enabled.crops | Comma separated list of crop names (case sensitive) to enable preset experimental design template options for. | wheat |
+
 | delete.old.format.temp | set this to the location of the Excel file to use |  |
 | dataset.import.maximum.row.limit | The maximum number of rows that the dataset importer can process | 10000 |
-| workbench.installation_dir | Workbench Installation Directory | C:\\BMS4 |
+| atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
+| maximum.number.of.sub.observation.sets| Maximum number of sub observation sets per study | Default is 4 |
+| maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | Default is 25 |
 
 
 ## Crossing Manager Config
@@ -153,8 +139,8 @@ In this file we configure:
 * Cross name prefix generation - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-Cross-Name-Prefixes)
 
 ### File
-This configuration file is located at:
-[INSTALL_DIR]\infrastructure\tomcat\webapps\BreedingManager\classes\crossing.properties
+The crossing configuration file is configured in [ibpcommons.jar](https://github.com/IntegratedBreedingPlatform/Commons/blob/master/src/main/resources/crossing.properties) but can be overwrittenat:
+[INSTALL_DIR]\infrastructure\tomcat\webapps\Fieldbook\classes\crossing.properties
 (default INSTALL_DIR = C:\\BMS4\)
 
 ### Notes on Germplasm Origin String formatting
