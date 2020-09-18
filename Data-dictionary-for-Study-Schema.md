@@ -138,7 +138,7 @@ This is where measurements, trait observations are stored for each observation u
 
 ### stock table
 
-Stores information about the Germplasm material used in the study.
+Stores information about the Germplasm material used in the study. [Chado stock module wiki](http://gmod.org/wiki/Chado_Stock_Module).
 
 | Column Name | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
