@@ -29,6 +29,7 @@ Main details of germplasm its parents, genesis methods and other metadata.
 | sid |  | Number (Integer) | 4 |
 | gchange |  | Number (Integer) | 4 |
 | deleted | 1 or 0 _(supersedes GRPLCE = GID)_   | Number (Tinyint) | 1 |
+| germplsm_uuid | Germplasm nique identifier   | Text | 60 |
 
 #### <a name="gpid_diagram"></a> gpid diagram
 
