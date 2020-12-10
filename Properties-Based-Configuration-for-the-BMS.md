@@ -198,6 +198,7 @@ This configuration file is located at:
 | bms.version | Version of the BMS | (depends on version installed) |
 | pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
 | swagger.enable | Flag whether to enable Swagger UI | true |
+| germplasm.list.add.entries.limit | Max number of entries that can be added to a list when this one has parents related columns added | Default is 500 |
 
 ### Experimental Design Generation
 | Configuration Item  | Details | Default Setting | 
