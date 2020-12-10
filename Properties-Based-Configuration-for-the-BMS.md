@@ -64,6 +64,7 @@ This configuration file is located at:
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
 | graphviz.executable.path| Path to executable binary for GraphViz functionality | infrastructure/graphviz/bin/dot.exe |
 | pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
+| old.germplasm.search.enabled | Enables old germplasm tab in Germplasm Lists| Default is false |
 
 
 
