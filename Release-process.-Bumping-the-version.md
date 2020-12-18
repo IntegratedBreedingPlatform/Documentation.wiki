@@ -18,14 +18,18 @@
 * Run the build.
 * Go to git and check that the tag was created.
 
-## Step 3. Deploying to UAT server
+## Step 3. Build Docker Image
 * Go to [Jenkins](http://ci.leafnode.io/).
-* Search for the build named **BMS-Linux-Windows-Deploy**.
-  * Or alternatively, build the zip with step 4 and download the files on the remote server
-* Run the build with parameters, enter Amazon UAT server credentials.
-* Make sure the build has passed. Resolve any problems. Open the link to the application on the UAT server, login, check that everything is ok.
+* Search for the build named **BMS-BuildDockerImage**.
+* Enter the name of the tag (version) to build docker image for and run the build. The Docker Image is automatically uploaded to DockerHub (ibpbms/bmsapp).
 
-## Step 4. Delivering zip files
+## Step 4. Deploying to IBP test servers
+* Go to [Jenkins](http://ci.leafnode.io/).
+* Search for the build named **BMS-DeployDockerImage**.
+* Specify the version of BMS Docker Image and the server test instance to deploy to. Run the build.
+* Once the build has passed, open the link to the application on the IBP UAT/BrAPI server, login, check that everything is ok.
+
+## Step 5. Delivering zip files
 * Go to [Jenkins](http://ci.leafnode.io/).
 * Search for the build named **BMS-CREATE-ZIP**.
 * Build with parameters twice (for release and cimmyt profiles).
@@ -38,7 +42,7 @@
 2. Go to the folder **Leafnode/installerdata/[version_number]**. Copy https links to the zips with right click.
 3. Update the confluence [page](https://ibplatform.atlassian.net/wiki/spaces/DEV/pages/25854037/Installation+files). Add the info about the new version as per template. Add the https links to the files.
 
-## Step 5. Update SwaggerHub API documentation
+## Step 6. Update SwaggerHub API documentation
 Upload new version to https://app.swaggerhub.com/apis/ibp_bms/BMSAPI
 
 # Troubleshooting
