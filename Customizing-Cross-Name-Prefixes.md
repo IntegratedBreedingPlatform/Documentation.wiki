@@ -6,9 +6,7 @@ The BMS supports automated name generation for Crosses based on rules stored in 
 
 Cross name prefixes, also called cross codes, are constructed by the system as part of the cross naming process. The [CIMCRS] process code reads the format that is defined in the Crossing properties file, constructs the prefix, and inserts it into the new cross names according to the rest of the rule specified in the Breeding Methods table. 
 
-The Crossing properties file can be found at:
-
-C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\crossing.properties
+The Crossing properties file can be found inside the commons.jar, embedded in BMSAPI and Fielbook web applications. Edit the crossing.properties file in both jars
 
 As with the [Seed Source format definitions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Customizing-the-Seed-Source), the format for the cross name prefix consists of placeholders that will be replaced during the generation of the string, along with literal characters that are inserted into the string as they are shown in the configuration file. Some elements of these formats rely on variables being present in the nursery or trial, as detailed below.
 
@@ -30,6 +28,7 @@ Currently, the following placeholders are supported in the cross name prefix for
 * **[HABITAT_DESIGNATION]** replaced by the value of HABITAT_DESIGNATION variable (cvtermId = 3002) variable if it is present in nursery settings or trial instance settings and has a non empty value. Defaulted to empty string otherwise.
 * **[SEASON]** replaced by the value of SEASON_VAR (cvterm id = 8371) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to current year and month in YYYYMM format otherwise.
 * **[LOCATION]** replaced by the value of LOCATION_ABBR (cvterm id = 8189) variable if it is present in nursery/trial settings and has a non empty value. Defaulted to empty string otherwise.
+* **[LABRR]** replaced by the value of the instance location abbreviation for the first instance of the study. 
 
 ### Changing the Cross Name Prefix Formats
 
@@ -41,7 +40,7 @@ C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\crossing.propert
 
 Edit this property in the file to change the way the cross name prefixes are generated:
 
-* breeders.cross.id.nursery=[PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LOCATION]
+* breeders.cross.id.study=[PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LABBR]
 
 You can add, remove, or rearrange the placeholders listed above to specify the elements you would like in the cross name prefix, and also their order. You can also add, remove, or change the separator characters between the elements, and add literal strings that will be inserted as-is.
 
