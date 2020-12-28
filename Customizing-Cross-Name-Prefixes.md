@@ -12,12 +12,12 @@ As with the [Seed Source format definitions](https://github.com/IntegratedBreedi
 
 **Example: Default Cross Name Prefix for Nurseries** 
 
-The default format for cross name prefixes for nurseries is [PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LOCATION]. Given a nursery with the following details:
+The default format for cross name prefixes for nurseries is [PROJECT_PREFIX][HABITAT_DESIGNATION][SEASON][LABBR]. Given a nursery with the following details:
 
 * Project Prefix = P1
 * Habitat Designation = IB
 * Season = A
-* Location = L1
+* Location Abbreviation = L1
 
 The cross name prefix will expand to: **P1IBAL1**
 
