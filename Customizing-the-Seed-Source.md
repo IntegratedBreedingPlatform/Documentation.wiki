@@ -10,13 +10,13 @@ The formats consist of placeholders that will be replaced during the generation 
 
 **Example: Default Seed Source Strings for Trials** 
 
-The default format for Seed Source strings for trials is [NAME]:[LOCATION]:[SEASON]:[PLOTNO]. Given a trial with the following details:
+The default format for Seed Source strings for trials is [NAME]:[LABBR]:[SEASON]:[PLOTNO]:[PLANT_NO]. Given a trial with the following details:
 
 * Name = MyTrial
-* Location = L1
+* Location Abbreviation = L1
 * Season = A
 
-The Seed Source string will expand to: **MyTrial:L1:A:1**
+The Seed Source string will expand to: **MyTrial:L1:A:1:1**
 
 ### Placeholders Available to Use in Seed Source Strings
 
@@ -24,6 +24,7 @@ Currently, the following placeholders are supported in the origin format string:
 
 * **[NAME]** replaced by the name of the nursery/trial.
 * **[LOCATION]** replaced by the value of LOCATION_ABBR (cvterm id = 8189) variable if it is present in nursery/trial settings and has a non empty value. Defaults to empty string otherwise.
+* **[LABBR]** replaced by the value of the location abbreviaton for the instance location where the germplasm is generated.  Defaults to empty string otherwise.
 * **[SEASON]** replaced by the value of Crop_season_Code (cvterm id = 8371) variable if it is present in nursery/trial settings and has a non empty value. Defaults to current year and month in YYYYMM format otherwise.
 * **[PLOTNO]** replaced by the value of PLOT_NO (cvterm id = 8200) assigned to the germplasm
 * **[SELECTION_NUMBER]** replaced by a dash ("-") + the selection number (ear/plant number) IF advancing method results in selection of multiple plants/ears per plot. Nothing is applied if all plots are selected.
@@ -40,9 +41,7 @@ The BMS also supports the default format [NAME]:[PLOTNO] for Seed Source strings
 
 If you need to change the default formats to match your institution's standards, you can do so by editing the format definitions in the Fieldbook properties file.
 
-This properties file is located at:
- 
-C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\crossing.properties (as long as the BMS is installed in the default location).   
+This properties file (crossing.properties) is located at commons.jar embedded in BMSAPI and Fieldbook web applications. Edit the file inside the jar in both web apps, or edit it once and replace jar in both web apps. 
 
 Edit these parameters in the file to change the way the Seed Source strings are generated:
 
