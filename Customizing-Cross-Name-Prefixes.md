@@ -34,9 +34,7 @@ Currently, the following placeholders are supported in the cross name prefix for
 
 If you need to change the default formats to match your institution's standards, you can do so by editing the format definitions in the Crossing properties file.
 
-This properties file is located at:
-
-C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\WEB-INF\classes\crossing.properties (as long as the BMS is installed in the default location).
+The Crossing properties file can be found inside the commons.jar, embedded in BMSAPI and Fielbook web applications. Edit the crossing.properties file in both jars
 
 Edit this property in the file to change the way the cross name prefixes are generated:
 
