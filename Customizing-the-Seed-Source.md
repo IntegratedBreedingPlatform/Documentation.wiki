@@ -2,9 +2,7 @@
 The BMS generates Seed Source strings based on settings defined in a [properties file](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Properties-Based-Configuration-for-the-BMS). The BMS ships with a default formats for this string in the Fieldbook properties file, which you can begin using right away. If you need to customize the Seed Source formats, you can do so by modifying the properties file, as described below. 
 
 ### How Seed Source Formats are Generated
-Seed source (also called origin or plot code) strings for newly created germplasm are created when advancing or making crosses. These strings follow the format configured in the Crossing properties file, which can be found at:
-
-C:\BMS4\infrastructure\tomcat\webapps\Fieldbook\classes\crossing.properties
+Seed source (also called origin or plot code) strings for newly created germplasm are created when advancing or making crosses. These strings follow the format configured in the Crossing properties file. This properties file (crossing.properties) is located at commons.jar embedded in BMSAPI and Fieldbook web applications. Edit the file inside the jar in both web apps, or edit it once and replace jar in both web apps. 
 
 The formats consist of placeholders that will be replaced during the generation of the string, along with literal characters that are inserted into the string as they are shown in the configuration file. Some elements of these formats rely on variables being present in the nursery or trial, as detailed below.
 
