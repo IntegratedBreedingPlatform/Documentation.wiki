@@ -20,7 +20,7 @@
 * Branch has been merged and deleted	
 
 ## JIRA Format
-_See also "New format: "Testing" instructions only"_
+_See also "Testing instructions only" format_
 ```
 || Task || (/) / (x) ||
 | Followed all standards (no new Sonar rule violations introduced) | |
@@ -54,7 +54,7 @@ javascript:(function(){document.getElementById('comment-wiki-edit').getElementsB
 
 ```
 
-## New format: "Testing" instructions only
+## "Testing instructions only" format
 
 ```
 *Risk Assessment*:
@@ -68,11 +68,8 @@ javascript:(function(){document.getElementById('comment-wiki-edit').getElementsB
 | Performance Testing Needed | | |
 | Affected REST service(s) | | | 
 ```
-## Bookmarklet
-_For old JIRA version. **TODO**: new JIRA html format_
 ```
 javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '*Risk Assessment*:\n\n*Testing Instructions*\n|| Type of Change || (/) / (x) || Comments ||\n| Front-end Change | | |\n| Liquibase scripts | | |\n| Run Liquibase | | |\n| Regression Testing Needed | | |\n| Performance Testing Needed | | |\n| Affected REST service(s) | | |'}());
-
 ```
 
 # Detailed explanations and FAQs about checklist items
