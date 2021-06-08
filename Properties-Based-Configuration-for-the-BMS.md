@@ -207,4 +207,6 @@ This configuration file is located at:
 | bv.design.path| Path of BVDesign binary| ./tools/breeding_view/bin/BVDesign.exe|
 | bv.design.runner.timeout | Timeout in minutes of design generation call | 10|
 | design.runner | Class for running experimental design service | org.ibp.api.java.impl.middleware.design.runner.BVDesignRunner|
-| design.runner.license.service | Service class for checking design service license | org.ibp.api.java.impl.middleware.design.runner.BVDesignLicenseService |
+| design.runner.license.service | Service class for checking design service license | 
+org.ibp.api.java.impl.middleware.design.runner.BVDesignLicenseService |
+| max.file.upload.size | Maximum Upload File size | |
