@@ -120,7 +120,7 @@ This configuration file is located at:
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
 | maximum.number.of.sub.observation.sets| Maximum number of sub observation sets per study | 4 |
 | maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | 25 |
-
+| max.file.upload.size | Maximum Upload File size | |
 
 ## Crossing Config
 ### Purpose
@@ -209,4 +209,3 @@ This configuration file is located at:
 | design.runner | Class for running experimental design service | org.ibp.api.java.impl.middleware.design.runner.BVDesignRunner|
 | design.runner.license.service | Service class for checking design service license | 
 org.ibp.api.java.impl.middleware.design.runner.BVDesignLicenseService |
-| max.file.upload.size | Maximum Upload File size | |
