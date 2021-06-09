@@ -44,14 +44,6 @@ Each Lot is defined by a unique combination of ETYPE, EID, LOCID and SCALEID. Th
 
 The Transaction Table records inventory movement for each particular LOTID. Any LOTID used in the Transaction table needs to be defined in the Lot Table first. Each lot transaction has a transaction date and a quantity which can be either positive or negative. A positive quantity indicates that inventory is being put into the storage location and a negative quantity indicates that inventory is being taken from storage. The field TRNSTAT indicates whether the Transaction is penging or confirmed. 
 
-### ims_stock_transaction Table
-
-| Column Name | Description | Type | Length (bytes) |
-|----|----|----|----|
-|id | Unique stock transaction identification number | Integer| 4|
-|listdata_project_id | | Integer|4 |
-|trnid | |Integer | 4|
-|recordid| |Integer |4 |
 
 
 
