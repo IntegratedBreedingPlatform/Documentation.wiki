@@ -159,4 +159,10 @@ Table of definitions of user defined fields and constants
 |LAST_USED_SEQUENCE|Last sequence used for naming rule configuration|Integer|4|
 |OPTIMISTIC_LOCK_NUMBER|Optimistic locking as ultimate mechanism to ensure that two threads never end up getting the same sequence number from registry.|Integer|4|
 
+### The SEARCH_REQUEST TABLE
+Used by BMSAPI, DMS, Germplasm and Inventory  
 
+| Columns Short Name (Name) | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|REQUEST_ID|DB record Id|Integer|4|
+|PARAMETERS|Filters for Search|Medium Text||
