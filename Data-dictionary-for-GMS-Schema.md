@@ -150,4 +150,13 @@ Table of definitions of user defined fields and constants
 | FIELD_DATE(FDATE) | Date of field definition | Integer | 4 |
 | SCALE_ID(SCALEID) | Identification number of its scale. The valid values can be stored in the SCALEDIS or SCALECON table | Integer | 4 |
 
+### The KEY_SEQUENCE_REGISTER TABLE (key_sequence_register)
+
+| Columns Short Name (Name) | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|ID|DB Record Id|Integer|4|
+|KEY_PREFIX|Prefix for naming rule configuration|Text|255|
+|LAST_USED_SEQUENCE|Last sequence used for naming rule configuration|Integer|4|
+|OPTIMISTIC_LOCK_NUMBER|Optimistic locking as ultimate mechanism to ensure that two threads never end up getting the same sequence number from registry.|Integer|4|
+
 
