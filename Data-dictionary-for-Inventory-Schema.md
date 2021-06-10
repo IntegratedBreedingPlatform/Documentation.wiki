@@ -48,9 +48,9 @@ The Transaction Table records inventory movement for each particular LOTID. Any 
 
 | Columns - Long Name (Name) | Description | Type | Length (bytes) |
 |----|----|----|----|
-|TRANSACTION_ID (TRNID)|Foreign Key to ims_transaction table|Integer|11|
-|EXPERIMENT_ID(ND_EXPERIMENT_ID)|Foreign Key to nd_experiment_id table|Integer|11|
-|EXPERIMENT TRANSACTION TYPE (TYPE)|Planting Type is 1 and Harvesting Type is 2|Integer|11|
+|TRANSACTION_ID (TRNID)|Foreign Key to ims_transaction table|Integer|4|
+|EXPERIMENT_ID(ND_EXPERIMENT_ID)|Foreign Key to nd_experiment_id table|Integer|4|
+|EXPERIMENT TRANSACTION TYPE (TYPE)|Planting Type is 1 and Harvesting Type is 2|Integer|4|
 
 The ims_experiment_transaction store relationships between transactions and experiments.
 
