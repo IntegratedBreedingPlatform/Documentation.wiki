@@ -131,7 +131,7 @@ Stores information about the Germplasm material used in the study. [Chado stock 
 |description|Probably unused.TODO Confirm.|Text|255|
 |type_id|Foreign key to the cvterm table. TODO confirm usage.|Integer|4|
 |is_obsolete|Probably unused. TODO Confirm.|Tiny Int|1|
-|project_id|The study record the stock belongs to|Integer|11|
+|project_id|Foreign key to table project. The study record the stock belongs to|Integer|11|
 
 ### stockprop table
 
