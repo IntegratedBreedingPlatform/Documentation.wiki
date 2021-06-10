@@ -28,7 +28,7 @@ Each Lot is defined by a unique combination of ETYPE, EID, LOCID and SCALEID. Th
 |----|----|----|----|
 | TRANSACTION_ID (TRNID) | Unique transaction identification number | Integer | 4 |
 | USER_ID (USERID) | ID of the user processing the current transaction. Links to the USERS table | Integer | 4 |
-| LOT_ID (LOTID) | Identifies lot for this transaction. Links to LOT table | Integer | 4 |
+| LOT_ID (LOTID) | Foreign Key to LOT table | Integer | 4 |
 | TRANSACTION_DATE (TRNDATE) | Date of the current transaction (ICIS date format YYYMMDD) | Integer | 4 |
 | TRANSACTION_STATUS (TRNSTAT) | Transaction status: 0=Pending, 1=Confirmed, 9=Cancelled | Integer | 2 |
 | TRANSACTION_QUANTITY (TRNQTY) | Quantity involved in transaction: Positive (+) for deposits, negative (-) for withdrawals | Real | 8 |
