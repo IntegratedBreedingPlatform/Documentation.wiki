@@ -44,6 +44,16 @@ Each Lot is defined by a unique combination of ETYPE, EID, LOCID and SCALEID. Th
 
 The Transaction Table records inventory movement for each particular LOTID. Any LOTID used in the Transaction table needs to be defined in the Lot Table first. Each lot transaction has a transaction date and a quantity which can be either positive or negative. A positive quantity indicates that inventory is being put into the storage location and a negative quantity indicates that inventory is being taken from storage. The field TRNSTAT indicates whether the Transaction is penging or confirmed. 
 
+### ims_experiment_transaction Table
+
+| Columns - Long Name (Name) | Description | Type | Length (bytes) |
+|----|----|----|----|
+|TRANSACTION_ID (TRNID)|Foreign Key to ims_transaction table|Integer|11|
+|EXPERIMENT_ID(ND_EXPERIMENT_ID)|Foreign Key to nd_experiment_id table|Integer|11|
+|EXPERIMENT TRANSACTION TYPE (TYPE)|Planting Type is 1 and Harvesting Type is 2|Integer|11|
+
+The ims_experiment_transaction store relationships between transactions and experiments.
+
 
 
 
