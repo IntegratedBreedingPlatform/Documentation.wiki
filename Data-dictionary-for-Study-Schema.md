@@ -231,3 +231,18 @@ This contains values for different types of dataset.
 |cvterm_id|ID in cvterm table of record when dataset types still existed in ontology|Integer|4|
 |is_subobs_type|Indicator if dataset type is sub-observation dataset type |TINYINT|4|
 |is_obs_type|Indicator if dataset type is observation dataset type |TINYINT|4|
+
+### germplasm_study_source Table
+
+Store relationships between crosses/advances and its source experimental unit and study.
+
+> Existing cross lists and advance lists were inserted into this table, however with only the source study(project_id column) populated. The source experimental unit (nd_experiment_id column) could not be deduced and hence is empty.
+
+| Column Name | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|germplasm_study_source_id|Primary key. DB record id. |Integer|4|
+|gid|Foreign Key to the germplasm table|Integer|4|
+|project_id|Foreign key to the project table|Integer|4|
+|nd_experiment_id|Foreign key to the nd_experiment table|Integer|4|
+|type|Germplasm Study Source Type: ADVANCE/CROSS|Text|45|
+
