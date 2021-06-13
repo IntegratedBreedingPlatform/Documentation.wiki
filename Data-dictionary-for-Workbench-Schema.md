@@ -226,15 +226,6 @@ Stores links that reside in each category in the side menu for the BMS
 | sidebar_link_name | A string based key for the name | VARCHAR | 255 |
 | sidebar_link_title | String based term to be displayed on screen | VARCHAR | 255 |
 
-### workbench_sidebar_category_link_role
-Stores which sidebar links are visible per role
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| sidebar_category_link_role_id | Primary Key : internal use only | INT | 11 |
-| sidebar_category_link_id | foreign key to workbench_sidebar_category_link table | INT | 11 |
-| role_id| foreign key to role table| INT | 11 |
-
 ## workbench_tool
 Tools that operate within the workbench portal application view.
 
