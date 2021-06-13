@@ -310,3 +310,21 @@ Stores success/failure status of the individual migration steps for a program
 | componentKey || VARCHAR | 45 |
 | stageKey | |VARCHAR | 45 |
 | status | | VARCHAR | 45 |
+
+### release_note
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+|release_note_id| Primary key |Integer|4|
+|version|Unique Key|Text|255|
+|release_date| Release Date|Time Stamp|4|
+|has_coming_soon||Tinyint|1|
+|enabled||Tinyint|1|
+|file_name|File Name|Text|255|
+
+### release_note_user 
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+|release_note_id| Foreign key to release_note table |Integer|4|
+|user_id| Foreign key to user table |Integer|4|
+|view_date| |Time Stamp|4|
+|show_again||Tinyint|1|
