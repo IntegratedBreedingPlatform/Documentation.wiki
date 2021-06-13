@@ -31,6 +31,26 @@ There are six fields in the LISTNMS table for which the user must enter values: 
 
 Thus, a row in LISTNMS can represent either a list or a folder. A Folder, can contain another folder(subfolder) or a List, but no ListData Entries. A List can only contain ListData entries. Locking/unlocking and finalizing a list are done recursively to its subfolders and lists. For example if folder PARENT has subfolders SUBF1, SUBF2, and list LST1, and hidden list LST2 and if PARENT is locked (liststatus = 100) then SUBF1, SUBF2 will also have liststatus = 100, LST1 will have liststatus = 101 and LST2 will have liststatus = 111
 
+### listnms_bkp Table 
+Only contains snapshot lists deleted
+| Columns - Long Name (Name) | Description | Type | Length (bytes) |
+| --- | --- | --- | ---|
+| LIST_ID (LISTID) | The unique ID for each list generated | Integer | 4 |
+| LIST_NAME (LISTNAME) | Corresponding name of list | Text | 50 |
+| LIST_DATE (LISTDATE) | Date list was created | Integer | 4 |
+| LIST_TYPE (LISTTYPE) | Type of list; links to LISTYPE and FCODE in the UDFLDS table | Text | 10 |
+| LIST_USER_ID (LISTUID) | ID of user owning the list | Integer | 2 |
+| LIST_DESCRIPTION (LISTDESC) | Title or description of the list | Text | 255 |
+| LIST_HIERARCHY (LHIERARCHY) | ID of the parent list folder | Integer | 4 |
+| LIST_STATUS (LSTATUS) | Status of list or folder: 0=Folder, 1=Open List, 1x = hidden, 1xx = locked, 1xxx= final, 9= Deleted | Integer | 4 |
+|SDATE| | Integer|4|
+|EDATE| | Integer|4|
+|LISTLOCN| | Integer|4|
+|LISTREF| | Integer|4|
+|PROJECTID| | Integer|4|
+|PROGRAM_UUID| | Text|36|
+|NOTES|Notes!|Text|Variable|
+
 ### listdata Table
 
 A list consists of germplasm entries, which are stored in the table, (LISTDATA). Each record in LISTDATA pertains to an entry within a list. ENTRYID is a positive integer which must be unique within each LISTID. Entry_code (ENTRYCD) may be a simple entry number or a code, which often relates to a field row or plot in unreplicated trials. For replicated trials, entry codes correspond to treatment codes in a field layout. The SOURCE column may be used to store a code to indicate where the planting materials came from. This is often the plot id from a previous season, or an accession or stock number. The DESIG column is used to store the name the user wants printed in a fieldbook, not necessarily a variety’s preferred name. The GRPName field usually stores a cross history for the entry. The ENTRYCD, SOURCE, DESIG and GRPNAME columns may be used for other purposes and any of these may also be blank, if the user so desires. Lists often contain entries for unspecified germplasm such as local checks and/or textlines. Textline is an entry used for a comment or for any other purpose it may serve the user. These type of entries, checks and textlines, have zero in the GID field.
