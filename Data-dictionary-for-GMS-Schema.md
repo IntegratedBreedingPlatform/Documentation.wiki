@@ -28,8 +28,8 @@ Main details of germplasm its parents, genesis methods and other metadata.
 | cid |  | Number (Integer) | 4 |
 | sid |  | Number (Integer) | 4 |
 | gchange |  | Number (Integer) | 4 |
-| deleted | 1 or 0 _(supersedes GRPLCE = GID)_   | Number (Tinyint) | 1 |
-| germplsm_uuid | Germplasm nique identifier   | Text | 60 |
+| deleted | 1 or 0 _(supersedes GRPLCE = GID)_. Added index: germplsm_idx13 to improve performance (mainly total count) in the new germplasm search module  | Number (Tinyint) | 1 |
+| germplsm_uuid | Germplasm unique identifier   | Text | 60 |
 
 #### <a name="gpid_diagram"></a> gpid diagram
 
