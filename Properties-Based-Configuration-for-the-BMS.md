@@ -58,7 +58,6 @@ This configuration file is located at:
 | workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
 | workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
 | workbench.version | Version of the BMS | (depends on version installed) |
-| workbench.is.server.app | Indicates whether the BMS is installed on a server or on a local desktop computer | True |
 | workbench.is.single.user.only| Indicates whether the BMS installation is configured to allow multiple users. If not only admin user is enabled | True |
 | workbench.is.add.program.enabled| Indicates whether the Add Programs option is available in the instance. | True |
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
