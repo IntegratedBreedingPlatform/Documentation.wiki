@@ -143,7 +143,6 @@ Name/Value pair style propertied associated with a study germplasm.
 |stock_id|Foreign key to the stock table. |Integer|4|
 |type_id|Foreign key to the cvterm table, representing the "name" part of the property|Integer|4|
 |value|Value of the stock property|Text|255|
-|rank|Groups related stock properties|Integer|4|
 
 ### nd_geolocation Table
 
