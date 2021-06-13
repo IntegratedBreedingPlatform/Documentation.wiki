@@ -37,7 +37,6 @@ Each Lot is defined by a unique combination of ETYPE, EID, LOCID and SCALEID. Th
 | SOURCE_TYPE (SOURCETYPE) | The type of the transaction source (e.g. LIST or STUDY) | Text | 10 |
 | SOURCE (SOURCEID) | The particular ID of the source. (e.g. LISTID or STUDYID) | Integer | 4 |
 | SOURCE_REC_ID (RECORDID) | The particular record where the transaction is obtained (e.g. specific LRECID in the LIST or OUNITID in the STUDY) | Long | 4 |
-| PREVIOUS_AMOUNT (PREVAMOUNT) | The previous amount if a transaction was corrected | Real | 8 |
 | BULK_WITH | The list of stock ID that it can be bulked together (comma-separated values)  | Text|200|
 | BULK_COMPL | Indicates if bulking is completed (e.g. Y or N) | Text|10 |
 | TRNTYPE | Transaction Type. 1: Withdrawal, 2: Discard, 3: Adjustment, 4: Deposit | Integer |11 |
