@@ -191,7 +191,7 @@ This configuration file is located at:
 | server.contextPath | Root context of API webapplication | /bmsapi |
 | spring.thymeleaf.cache |  Flag for enabling Thymeleaf cache |  true|
 | spring.jackson.mapper.default-view-inclusion |  Flag for including default view |  true|
-| authentication.xauth.secret|  Secret token for use encrypting authentication token |  |
+| authentication.xauth.secret|  Secret token for use encrypting authentication token | Default value extracted to BMSConfig so that is not exposed publicly, but the default value remains the same  |
 | authentication.xauth.tokenValidityInSeconds |  Validity period of authentication token |  21600|
 | maximum.number.of.sub.observation.sets| Maximum number of sub observation sets per study | Default is 4 |
 | maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | Default is 25 |
