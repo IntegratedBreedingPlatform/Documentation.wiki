@@ -166,3 +166,33 @@ Used by BMSAPI, DMS, Germplasm and Inventory
 | ------------- | ------------- | ------------- | ------------- |
 |REQUEST_ID|DB record Id|Integer|4|
 |PARAMETERS|Filters for Search|Medium Text||
+
+### The EXTERNAL_REFERENCE_GERMPLASM TABLE
+Stores external references specified when using BraPI POST /germplasm
+
+| Columns Short Name (Name) | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|ID|Primary key. DB Record id|Integer|4|
+|GID|Foreign Key to germplasm table| Integer|4|
+|REFERENCE_ID| Reference Id|Text|2000|
+|REFERENCE_SOURCE| Reference Source|Text|255|
+|CREATED_DATE| Created Date|TimeStamp|4|
+|CREATED_BY| Created By user_id|Integer|4|
+|MODIFIED_BY| Modified By user_id|Integer|4|
+|MODIFIED_DATE| Modified Date|TimeStamp|4|
+
+### The EXTERNAL_REFERENCE_GERMPLASM_AUD TABLE
+Germplasm Audit Table 
+
+| Columns Short Name (Name) | Description | Type | Size (bytes) |
+| ------------- | ------------- | ------------- | ------------- |
+|AUD_ID|Primary key. DB Record id|Integer|4|
+|REV_TYPE||TinyInt|1|
+|ID||Integer|4|
+|GID|GID of Germplasm|Integer|4|
+|REFERENCE_ID| Reference Id|Text|2000|
+|REFERENCE_SOURCE| Reference Source|Text|255|
+|CREATED_BY| Created by user_id|Integer|4|
+|MODIFIED_BY| Modified by user_id|Integer|4|
+|CREATED_DATE| Created Date|TimeStamp|4|
+|MODIFIED_DATE| Modified Date|TimeStamp|4|
