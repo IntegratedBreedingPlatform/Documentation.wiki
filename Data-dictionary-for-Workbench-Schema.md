@@ -277,39 +277,9 @@ Contains parameters associated with an R call record.
 | call_id | foreign key to r_call table | INT | 11 |
 
 
-## v3 to v4 Migration
 
-### migration_identity_map
-Used by the Migrator tool to map the identities of entities between BMS V3 and BMS V4 schemas.
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| id | |INT | 11 |
-| crop_name | |VARCHAR | 200 |
-| program_name | |VARCHAR | 200 |
-| entity_name | |VARCHAR | 200 |
-| dual_database_id | |INT | 11 |
-| merged_database_id | |INT | 11 |
-
-
-### migration_report 
-Stores user presentable progress messages regarding the migration of a Program DB Schema in to BMS V4
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| reportKey | | VARCHAR | 45 |
-| sectionKey | | VARCHAR | 45 |
-| messageNumber | | INT | 11 |
-| message | | VARCHAR | 512 |
-
-### migration_status 
-Stores success/failure status of the individual migration steps for a program
-
-| Column Name | Description | Type | Length (bytes) |
-| --- | --- | --- | --- |
-| componentKey || VARCHAR | 45 |
-| stageKey | |VARCHAR | 45 |
-| status | | VARCHAR | 45 |
+## Release Notes
+Tables for displaying release notes per user
 
 ### release_note
 | Column Name | Description | Type | Length (bytes) |
