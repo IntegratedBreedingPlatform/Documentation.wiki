@@ -37,6 +37,7 @@ Clone following BMS projects from GitHub:
 ```bash
 git clone git@github.com:IntegratedBreedingPlatform/bms-config-template.git BMSConfig
 git clone git@github.com:IntegratedBreedingPlatform/Middleware
+git clone git@github.com:IntegratedBreedingPlatform/BMSAPI
 git clone git@github.com:IntegratedBreedingPlatform/Commons
 git clone git@github.com:IntegratedBreedingPlatform/Fieldbook
 git clone git@github.com:IntegratedBreedingPlatform/Workbench
