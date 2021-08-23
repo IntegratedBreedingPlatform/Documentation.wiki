@@ -42,7 +42,6 @@ _See also "Testing instructions only" format_
 || Type of Change || (/) / (x) || Comments ||
 | Front-end Change | | |
 | Liquibase scripts | | |
-| Run Liquibase | | |
 | Regression Testing Needed | | |
 | Performance Testing Needed | | |
 | Affected REST service(s) | | | 
@@ -50,7 +49,7 @@ _See also "Testing instructions only" format_
 ## Bookmarklet
 _For old JIRA version. **TODO**: new JIRA html format_
 ```
-javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '|| Task || (/) / (x) ||\n| Followed all standards (no new Sonar rule violations introduced) | |\n| Automated Unit and integration tests (JUnit) have been written and passed | |\n| Deployed on Standalone Server ideally a BMS install | |\n| Ensured that all tests are passing in branch (local and remote) | |\n| Database script changes tested on clean install using Groovy scripts | |\n| Liquibase change logs tested | |\n| Tested in all supported browsers | |\n| Tested UI changes at minimum resolution | |\n| **Reviewer** Code has been reviewed | |\n| **Reviewer** Code has been committed and CI build has passed | |\n| **Reviewer** Branch has been merged and deleted | |\n| **Reviewer** Pushed to QA | |\n\n*Risk Assessment*: \n\n*Testing Instructions*\n|| Type of Change || (/) / (x) || Comments ||\n| Front-end Change | | |\n| Liquibase scripts | | |\n| Run Liquibase | | |\n| Regression Testing Needed | | |\n| Performance Testing Needed | | |\n| Affected REST service(s) | | | '}());
+javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '|| Task || (/) / (x) ||\n| Followed all standards (no new Sonar rule violations introduced) | |\n| Automated Unit and integration tests (JUnit) have been written and passed | |\n| Deployed on Standalone Server ideally a BMS install | |\n| Ensured that all tests are passing in branch (local and remote) | |\n| Database script changes tested on clean install using Groovy scripts | |\n| Liquibase change logs tested | |\n| Tested in all supported browsers | |\n| Tested UI changes at minimum resolution | |\n| **Reviewer** Code has been reviewed | |\n| **Reviewer** Code has been committed and CI build has passed | |\n| **Reviewer** Branch has been merged and deleted | |\n| **Reviewer** Pushed to QA | |\n\n*Risk Assessment*: \n\n*Testing Instructions*\n|| Type of Change || (/) / (x) || Comments ||\n| Front-end Change | | |\n| Liquibase scripts | | |\n| Regression Testing Needed | | |\n| Performance Testing Needed | | |\n| Affected REST service(s) | | | '}());
 
 ```
 
@@ -63,13 +62,12 @@ javascript:(function(){document.getElementById('comment-wiki-edit').getElementsB
 || Type of Change || (/) / (x) || Comments ||
 | Front-end Change | | |
 | Liquibase scripts | | |
-| Run Liquibase | | |
 | Regression Testing Needed | | |
 | Performance Testing Needed | | |
 | Affected REST service(s) | | | 
 ```
 ```
-javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '*Risk Assessment*:\n\n*Testing Instructions*\n|| Type of Change || (/) / (x) || Comments ||\n| Front-end Change | | |\n| Liquibase scripts | | |\n| Run Liquibase | | |\n| Regression Testing Needed | | |\n| Performance Testing Needed | | |\n| Affected REST service(s) | | |'}());
+javascript:(function(){document.getElementById('comment-wiki-edit').getElementsByTagName('textarea')[0].value = '*Risk Assessment*:\n\n*Testing Instructions*\n|| Type of Change || (/) / (x) || Comments ||\n| Front-end Change | | |\n| Liquibase scripts | | |\n| Regression Testing Needed | | |\n| Performance Testing Needed | | |\n| Affected REST service(s) | | |'}());
 ```
 
 # Detailed explanations and FAQs about checklist items
