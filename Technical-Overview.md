@@ -91,7 +91,7 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
 * **Inventory Manager** - A new and powerful module to manage inventory. 
 
 
-All of the web applications utilise following two libraries for database access and common utility functions:
+All of the web applications utilize following two libraries for database access and common utility functions:
 * [Middleware](https://github.com/IntegratedBreedingPlatform/Middleware)
 * [Commons](https://github.com/IntegratedBreedingPlatform/Commons)
 
@@ -103,7 +103,7 @@ In addition to these core web applications, BMS utilizes some third-party deskto
  * Multi Site Analysis (MSA)
 
 The following are libraries, standards and technologies which are used by the BMS:
-* [Graphviz](http://www.graphviz.org/)
+* [Graphviz](http://www.graphviz.org/) ([d3-graphviz](https://github.com/magjac/d3-graphviz))
 * [R](http://www.r-project.org/)
 * [Flapjack](http://ics.hutton.ac.uk/flapjack/)
 * [BrAPI](https://brapi.org/)
