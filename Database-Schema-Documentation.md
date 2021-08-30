@@ -35,7 +35,7 @@ As you can see there are many tables in the full schema so it is hard to visuali
 
 ## Germplasm List Management Module
 
-![List Management Module JUn 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GermplasmListManagementModule.png)
+![List Management Module JUn 2018](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/SchemaDiagrams/Diagrams/GermplasmListManagementSystem.png)
 
 [Data dictionary for List Management Schema](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Data-dictionary-for-List-Management-Schema)
 
