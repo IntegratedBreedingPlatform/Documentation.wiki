@@ -61,7 +61,6 @@ This configuration file is located at:
 | workbench.is.single.user.only| Indicates whether the BMS installation is configured to allow multiple users. If not only admin user is enabled | True |
 | workbench.is.add.program.enabled| Indicates whether the Add Programs option is available in the instance. | True |
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
-| graphviz.executable.path| Path to executable binary for GraphViz functionality | infrastructure/graphviz/bin/dot.exe |
 | pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
 | old.germplasm.search.enabled | Enables old germplasm tab in Germplasm Lists| Default is false |
 
@@ -188,6 +187,7 @@ This configuration file is located at:
 | :---                | :---    | :---            | 
 | server.port | Spring embedded Tomcat server port |  19080|
 | server.contextPath | Root context of API webapplication | /bmsapi |
+| baseUrl | Public absolute base url for BMS instance (considering proxies). Needed for BrAPI OAuth/OIDC flow. E.g: https://www.bms-uat-test.net/ | 
 | spring.thymeleaf.cache |  Flag for enabling Thymeleaf cache |  true|
 | spring.jackson.mapper.default-view-inclusion |  Flag for including default view |  true|
 | authentication.xauth.secret|  Secret token for use encrypting authentication token | Default value extracted to BMSConfig so that is not exposed publicly, but the default value remains the same  |
@@ -198,6 +198,10 @@ This configuration file is located at:
 | pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
 | swagger.enable | Flag whether to enable Swagger UI | true |
 | germplasm.list.add.entries.limit | Max number of entries that can be added to a list when this one has parents related columns added | Default is 500 |
+| max.file.upload.size | Max file size | 10 MB |
+| germplasm.edition.max.recursion | Max recursive queries when editing germplasm pedigree  | 10 |
+| export.lot.max.total.results |maximum number of entries for a lot export operation | 20000|
+| export.germplasm.max.total.results | maximum number of entries for a germplasm export operation| 3000|
 
 ### Experimental Design Generation
 | Configuration Item  | Details | Default Setting | 
