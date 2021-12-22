@@ -32,15 +32,15 @@
 ## Step 5. Delivering zip files
 * Go to [Jenkins](http://ci.leafnode.io/).
 * Search for the build named **BMS-CREATE-ZIP**.
-* Build with parameters twice (for release and cimmyt profiles).
+* Build with parameters (e.g. profile=release, branch=19.4.1, buildByTagName=true)
 * Go to the ran build -> Pipeline Steps -> Allocate node: Start -> Workspace
-* Download 2 zip files (e.g. _4.0.0.BETA.12-cimmyt.zip_ and _4.0.0.BETA.12-release.zip_)
+* Download the zip file (e.g. _19.4.1-release.zip_)
 * Unpack the zip locally as well as key WAR files inside. Open MANIFEST.MF and compare the git revision number against what is expected.
 * For sprint-internal releases, we upload to [Google Drive]( https://drive.google.com/drive/u/2/folders/15t6YqxymgeM4zjMPb-GiLIaFEy2G2-tI).
 * For public releases, we upload to Amazon S3 server:
-1.  Open CyberDuck to access amazon server. Connect to Amazon S3 server (more info [here](https://leafnode.atlassian.net/wiki/spaces/GCP/pages/5014020/Build+and+File+Servers#BuildandFileServers-AmazonS3)).
-2. Go to the folder **Leafnode/installerdata/[version_number]**. Copy https links to the zips with right click.
-3. Update the confluence [page](https://ibplatform.atlassian.net/wiki/spaces/DEV/pages/25854037/Installation+files). Add the info about the new version as per template. Add the https links to the files.
+  1.  Open CyberDuck to access amazon server. Connect to Amazon S3 server (more info [here](https://leafnode.atlassian.net/wiki/spaces/GCP/pages/5014020/Build+and+File+Servers#BuildandFileServers-AmazonS3)).
+  2. Go to the folder **Leafnode/installerdata/[version_number]**. Copy https links to the zips with right click.
+  3. Update the confluence [page](https://ibplatform.atlassian.net/wiki/spaces/DEV/pages/25854037/Installation+files). Add the info about the new version as per template. Add the https links to the files.
 
 ## Step 6. Update SwaggerHub API documentation
 Upload new version to https://app.swaggerhub.com/apis/ibp_bms/BMSAPI
