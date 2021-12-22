@@ -38,7 +38,7 @@
 * [Coding Standards](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Coding-Standards)
 * [Continuous Integration](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Continuous-Integration)
 * [Code Quality Analysis](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Code-Quality-Analysis)
-* [Release process. Bumping the version](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Release-process.-Bumping-the-version)
+* [Release process](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Release-process)
 * [Getting Help](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Getting-Help)
 
 ## QA Documentation
