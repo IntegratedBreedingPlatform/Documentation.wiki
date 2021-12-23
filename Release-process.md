@@ -36,7 +36,7 @@
 * Go to the ran build -> Pipeline Steps -> Allocate node: Start -> Workspace
 * Download the zip file (e.g. _19.4.1-release.zip_)
 * Unpack the zip locally as well as key WAR files inside. Open MANIFEST.MF and compare the git revision number against what is expected.
-* For sprint-internal releases, we upload to [Google Drive]( https://drive.google.com/drive/u/2/folders/15t6YqxymgeM4zjMPb-GiLIaFEy2G2-tI).
+* For sprint-internal releases, we upload to [Google Drive](https://drive.google.com/drive/folders/15t6YqxymgeM4zjMPb-GiLIaFEy2G2-tI).
 * For public releases, we upload to Amazon S3 server:
   1.  Open CyberDuck to access amazon server. Connect to Amazon S3 server (more info [here](https://leafnode.atlassian.net/wiki/spaces/GCP/pages/5014020/Build+and+File+Servers#BuildandFileServers-AmazonS3)).
   2. Go to the folder **Leafnode/installerdata/[version_number]**. Copy https links to the zips with right click.
