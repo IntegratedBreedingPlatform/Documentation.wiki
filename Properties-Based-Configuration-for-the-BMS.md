@@ -202,6 +202,7 @@ This configuration file is located at:
 | germplasm.edition.max.recursion | Max recursive queries when editing germplasm pedigree  | 10 |
 | export.lot.max.total.results |maximum number of entries for a lot export operation | 20000|
 | export.germplasm.max.total.results | maximum number of entries for a germplasm export operation| 3000|
+| germplasm.merge.max.number | Maximum number of germplasm that can be merged at a time | 100
 
 ### Experimental Design Generation
 | Configuration Item  | Details | Default Setting | 
