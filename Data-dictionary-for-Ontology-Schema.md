@@ -22,6 +22,7 @@ A controlled vocabulary (cv) or ontology is composed of cv terms (AKA terms, cla
 |dbxref_id | Databse cross-reference to a unique, global, public, stable identifier. Not used in BMS.|Integer |11|
 | is_obsolete| Whether the term is marked obsolete |Integer|4|
 | is_relationshiptype| Whether the term represents a relationship.|Integer |4|
+| is_system| Whether the term is marked system variable.|Tiny Integer |1|
 
 ### cvterm_relationship Table
 
