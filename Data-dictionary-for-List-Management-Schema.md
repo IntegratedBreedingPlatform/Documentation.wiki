@@ -67,8 +67,8 @@ Table for storing added columns and entry details variables of a list
 | --- | --- | --- | ---|
 | id | Primary key. DB record id | Integer | 4 |
 | listid | Foreign key to the listnms table. | Integer | 4 |
-| static_id |  | Integer | 4 |
-| name_fldno |  | Integer | 4 |
+| static_id | Static ID of added columns | Integer | 4 |
+| name_fldno | ID that references fldno in udflds table | Integer | 4 |
 | cvterm_id | Foreign key to the cvterm table | Integer | 4 |
 | type_id | Foreign key to the cvterm table | Integer | 4 |
 
