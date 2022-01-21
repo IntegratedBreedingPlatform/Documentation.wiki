@@ -58,3 +58,20 @@ Name/value pair style properties associated with each list data row.
 | listdata_id| Foreign key to the listdata table.| Integer| 4|
 | column_name| Name of the property.|Text |50 |
 | value| Value of the property. | Text|255 |
+
+### list_data_details Table
+
+Entry detail variables associated with each list data row
+
+| Columns | Description | Type | Length (bytes) |
+| --- | --- | --- | ---|
+| id | Primary key. DB record id | Integer | 4 |
+| variable_id | Foreign key to the cvterm table. | Integer | 4 |
+| lrecid | Foreign key to the listdata table. | Integer | 4 |
+| value | Value of the entry detail variable | Text | 255 |
+| cvalue_id | Foreign key to the cvterm table. | Integer | 4 |
+| created_by | ID of user who created the entry detail | Integer | 4 |
+| modified_by | ID of user who modified the entry detail | Integer | 4 |
+| created_date | Date and time created | Timestamp | |
+| modified_date | Date and time modified | Timestamp | |
+
