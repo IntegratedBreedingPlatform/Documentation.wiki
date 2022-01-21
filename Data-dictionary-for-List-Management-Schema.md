@@ -59,9 +59,22 @@ Name/value pair style properties associated with each list data row.
 | column_name| Name of the property.|Text |50 |
 | value| Value of the property. | Text|255 |
 
+### list_data_view Table
+
+Table for storing added columns and entry details variables of a list
+
+| Columns | Description | Type | Length (bytes) |
+| --- | --- | --- | ---|
+| id | Primary key. DB record id | Integer | 4 |
+| listid | Foreign key to the listnms table. | Integer | 4 |
+| static_id |  | Integer | 4 |
+| name_fldno |  | Integer | 4 |
+| cvterm_id | Foreign key to the cvterm table | Integer | 4 |
+| type_id | Foreign key to the cvterm table | Integer | 4 |
+
 ### list_data_details Table
 
-Entry detail variables associated with each list data row
+Table to store Entry detail with each list data row
 
 | Columns | Description | Type | Length (bytes) |
 | --- | --- | --- | ---|
