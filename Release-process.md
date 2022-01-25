@@ -28,6 +28,7 @@
 * Search for the build named **BMS-DeployDockerImage**.
 * Specify the version of BMS Docker Image and the server test instance to deploy to. Run the build.
 * Once the build has passed, open the link to the application on the IBP UAT/BrAPI server, login, check that everything is ok.
+  * If the version contains a new mandatory property in a property file that is being injected (see **Troubleshooting** section), edit this file and add the property.
 
 ## Step 5. Delivering zip files
 * Go to [Jenkins](http://ci.leafnode.io/).
