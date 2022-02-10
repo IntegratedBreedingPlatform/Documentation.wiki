@@ -58,33 +58,75 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 * Ensure `-Dspring.profiles.active=development` is never applied to production environments. Not following this is a violation of intended use of software.
 * Process for production deploys is to generate a "diff" SQL script using [Liquibase command line tools](http://www.liquibase.org/documentation/command_line.html) and apply the generated SQL manually to each BMS database. To generate the diff script:
 
-*NOTE This script is a work in progress. But here is how it will look like (Linux)*
+These scripts are also available here: https://github.com/IntegratedBreedingPlatform/DBScripts/tree/master/setuputils/scripts#liquibase
+
+Linux:
 ```sh
-TOMCAT_HOME=/Users/naymesh/servers/tomcat
+# Example setup
+user=root
+password=
+port=3306
+mysql_connector=/opt/mysql-connector-java-5.1.44.jar
+mysql_path=/usr/bin/mysql
+liquibase_folder=/opt/ibp/bms4/Middleware/src/main/resources
 
-mysql -N -u root --port=3306 -e "SELECT db_name FROM workbench.workbench_crop" | while read DB_NAME; do
+passcommand=-p$password
+if [ -z $password ]; then
+    passcommand=""
+fi
 
-   	eval "java -jar $TOMCAT_HOME/webapps/bmsapi/WEB-INF/lib/liquibase-core-3.5.0.jar \
-   		--classpath=$TOMCAT_HOME/webapps/ibpworkbench.war \
-   		--driver=com.mysql.jdbc.Driver \
-   		--changeLogFile=liquibase/crop_master.xml \
-   		--url='jdbc:mysql://localhost:3306/$DB_NAME' \
-   		--logLevel=debug \
-   		--username=root \
-   		--password= \
-   		updateSQL"
+# workbench
 
+eval "java -jar /opt/liquibase-core-3.5.0.jar \\
+  --classpath=$mysql_connector \\
+  --driver=com.mysql.jdbc.Driver \\
+  --changeLogFile=$liquibase_folder/liquibase/workbench_master.xml \\
+  --url='jdbc:mysql://localhost:3306/workbench' \\
+  --logLevel=debug \\
+  --username=$user \\
+  --password=$password \\
+  update"
+
+# crops
+$mysql_path -N -u $user $passcommand --port=$port -e "SELECT db_name FROM workbench.workbench_crop" | while read DB_NAME; do
+  eval "java -jar /opt/liquibase-core-3.5.0.jar \\
+  --classpath=$mysql_connector \\
+  --driver=com.mysql.jdbc.Driver \\
+  --changeLogFile=$liquibase_folder/liquibase/crop_master.xml \\
+  --url='jdbc:mysql://localhost:3306/$DB_NAME' \\
+  --logLevel=debug \\
+  --username=$user \\
+  --password=$password \\
+  update"
 done
 ```
 
-Windows equivalent:
+Windows:
 ```bat
+:: Example setup
 set USER=root
 set PASSWORD=
 set PORT=3306
 set MYSQL_CONNECTOR="C:\Program Files (x86)\MySQL\Connector.J 5.1\mysql-connector-java-5.1.44-bin.jar"
 :: No spaces, no quotes. use mklink /J if neccessary
 set MYSQL_PATH=C:/mysql/bin/mysql
+
+set PASSCOMMAND=-p%PASSWORD%
+if "%PASSWORD%"=="" set PASSCOMMAND=""
+
+:: workbench
+
+java -jar liquibase-core-3.5.0.jar^
+    --classpath=%MYSQL_CONNECTOR%^
+    --driver=com.mysql.jdbc.Driver^
+    --changeLogFile=liquibase/workbench_master.xml^
+    --url="jdbc:mysql://localhost:%PORT%/workbench"^
+    --logLevel=debug^
+    --username=%USER%^
+    --password=%PASSWORD%^
+    update
+
+:: crops
 
 for /F "delims=" %%G in (
         '%MYSQL_PATH% -N -u %USER% %PASSCOMMAND% --port=%PORT% -e "SELECT db_name FROM workbench.workbench_crop"'
@@ -100,7 +142,6 @@ for /F "delims=" %%G in (
             update
     )
 ```
-This one also shows how to use it without building BMSAPI first, by providing liquibase-core and mysql-connector.
 
 ## Developers
 
