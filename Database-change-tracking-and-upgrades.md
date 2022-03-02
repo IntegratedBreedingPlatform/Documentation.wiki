@@ -152,6 +152,14 @@ for /F "delims=" %%G in (
     )
 ```
 
+## Running changelogs from BMSAPI classpath
+
+This method can be used to test changelogs in a BMS testing instance without running any scripts 
+or modifying the existing changelogs inside the middleware.jar.
+By creating the file bmsapi/WEB-INF/classes/liquibase/crop_master.xml, it will override [the crop_master changelog in middleware](https://github.com/IntegratedBreedingPlatform/Middleware/blob/4812c236b2ea2a19a955b3b75b7e923a8859445b/src/main/java/org/generationcp/middleware/liquibase/LiquibaseInitBean.java#L74) 
+(will run instead of that one) because LiquibaseInitBean loads the file from the classpath.
+
+
 ## Developers
 
 * Read the [online documentation](http://www.liquibase.org/documentation/index.html) to learn core concepts - such as [changelog](http://www.liquibase.org/documentation/databasechangelog.html), [changeset](http://www.liquibase.org/documentation/changeset.html), [precondition](http://www.liquibase.org/documentation/changeset.html) - and how Liquibase works in detail.
