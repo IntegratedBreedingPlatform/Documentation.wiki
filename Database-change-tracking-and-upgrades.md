@@ -29,7 +29,7 @@ Adopting Liqiuibase in existing projects can be done in different ways as descri
 
 We have chosen to use BMS v 4.0.0.BETA6 as a baseline version and start developing the changelogs for each release after that. All existing manual SQL tracked on [confluence page](https://leafnode.atlassian.net/wiki/display/GCP/Database+Schema+and+Reference+Data+Change+Tracker) have been written as Liquibase changelogs and tested already as part of initial integration work.
 
-Adopting a new tool such as Liquibase is not only a learning exercise but a cultural change for everyone involved in the process. Following sections covers some key aspects in this regard for various stakeholders.
+Adopting a new tool such as Liquibase is not only a learning exercise, but a cultural change for everyone involved in the process. Following sections covers some key aspects in this regard for various stakeholders.
 
 ## How to enable Liquibase?
 
@@ -37,7 +37,7 @@ Liquibase is not enabled by default as a best practice for production environmen
 
 In all other deploys such as those used for UAT, QA testing, staging, development etc. enabling Liquibase is highly recommended so that database changes are applied automatically. Following instructions show how to enable Liquibase for all such *non-production* deployments of BMS: 
 
-**For Windows Installations of BMS**
+### For Windows Installations of BMS
 
 * Locate and run `C\BMS4\infrastructure\tomcat\bin\BMSTomcatw.exe`. 
 * Under the *Java* tab there should be a Java Options section. 
@@ -47,18 +47,27 @@ In all other deploys such as those used for UAT, QA testing, staging, developmen
 * Restart the *BMSTomcat* service using the Windows services manager.
 ![BMSTomcatService](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMSTomcatService.png)
 
-**For Mac OSX Linux and Development Environments**
+### For Mac OSX Linux and Development Environments
 * Add `-Dspring.profiles.active=development` in your BMS runtime environment as a system property to activate automatic upgrades (application of changesets) on startup. 
 * In Tomcat launch configuration in case of running from within Eclipse. Run -> Run Configurations and choose your Tomcat run configuration. Click the Arguments tab and add `-Dspring.profiles.active=development` at the end of VM arguments. 
 * When running on external Tomcat, add `JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=development` in `setenv.sh` for Linux. Add  `JAVA_OPTS=%JAVA_OPTS% -Dspring.profiles.active=development` in `setenv.bat` for Windows.
 
+### Docker
+Set [LIQUIBASE_PARAM](https://github.com/IntegratedBreedingPlatform/DockerCompose/blob/e93785421306db4afdad9f6a6886883f3b146a0e/.env.sample#L9) environment variable
+
 ## Manual Production Database Upgrade
 * Take a complete backup of all your BMS databases before any change is applied.
 * Shut down BMS if it is running.
-* Ensure `-Dspring.profiles.active=development` is never applied to production environments. Not following this is a violation of intended use of software.
-* Process for production deploys is to generate a "diff" SQL script using [Liquibase command line tools](http://www.liquibase.org/documentation/command_line.html) and apply the generated SQL manually to each BMS database. To generate the diff script:
+* Ensure `-Dspring.profiles.active=development` is never applied to production environments.
+* Process for production deploys is to generate a "diff" SQL script using [Liquibase command line tools](http://www.liquibase.org/documentation/command_line.html) and apply the generated SQL manually to each BMS database. 
+  To generate the diff script, see the "Scripts" section below, and use `updateSQL` instead of `update` to generate the diff.
+  Parameter `--outputFile` can be used to save the sql to a file.
+  
+## Scripts
 
 These scripts are also available here: https://github.com/IntegratedBreedingPlatform/DBScripts/tree/master/setuputils/scripts#liquibase
+
+They can be used to apply the changelogs manually.
 
 Linux:
 ```sh
