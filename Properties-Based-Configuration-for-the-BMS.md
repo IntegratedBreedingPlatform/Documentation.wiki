@@ -55,14 +55,10 @@ This configuration file is located at:
 | :---                | :---    | :---            |
 | bmsapi.url |  | **(SNC) (path)** [http://localhost/bmsapi/](http://localhost/bmsapi/) |
 | web.api.url |  | **(SNC) (path)** [http://localhost/bmsapi/rest/breeding_view/ssa/save_result_summary](http://localhost/bmsapi/rest/breeding_view/ssa/save_result_summary) |
-| workbench.mysqlDumpPath | Backup/Restore - backup | dbexec/bin/mysqldump |
-| workbench.mysqlExePath | Backup/Restore - restore | dbexec/bin/mysql |
-| workbench.version | Version of the BMS | (depends on version installed) |
 | workbench.is.single.user.only| Indicates whether the BMS installation is configured to allow multiple users. If not only admin user is enabled | True |
 | workbench.is.add.program.enabled| Indicates whether the Add Programs option is available in the instance. | True |
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
 | pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
-| old.germplasm.search.enabled | Enables old germplasm tab in Germplasm Lists| Default is false |
 
 
 
@@ -70,7 +66,6 @@ This configuration file is located at:
 | tomcat.manager.url |  | **(SNC)** http://localhost/manager/text |
 | tomcat.manager.username |  | **(SNC)** tomcat |
 | tomcat.manager.password |  | **(SNC)** tomcat |
-| workbench.installation_dir | Important for saving files | C:\\BMS4 |
 
 
 **Settings to customize the Login Screen**
@@ -112,13 +107,16 @@ This configuration file is located at:
 | upload.directory | directory where temporary uploads are held |  |
 | url.program.locations | Should not change | ibpworkbench/content/ProgramLocations?programId= |
 | url.program.breeding.methods | Should not change | ibpworkbench/content/ProgramMethods?programId= |
-| url.germplasm.details | Should not change | ibpworkbench/maingpsb/germplasm- |
 | delete.old.format.temp | set this to the location of the Excel file to use |  |
 | dataset.import.maximum.row.limit | The maximum number of rows that the dataset importer can process | 10000 |
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
 | maximum.number.of.sub.observation.sets| Maximum number of sub observation sets per study | 4 |
 | maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | 25 |
 | max.file.upload.size | Maximum Upload File size | |
+| germplasm.edition.max.recursion | Max recursive queries when editing germplasm pedigree  | 10 |
+| advancing.lines.warning.threshold | Maximum # of lines to be advanced in a batch  | 1000 |
+| germplasm.grouping.max.recursion| Max recursive queries when grouping germplasm  | 10 |
+| stabrapp.url| Enables STA BrAPP action in manage studies | |
 
 ## Crossing Config
 ### Purpose
@@ -213,3 +211,15 @@ This configuration file is located at:
 | design.runner | Class for running experimental design service | org.ibp.api.java.impl.middleware.design.runner.BVDesignRunner|
 | design.runner.license.service | Service class for checking design service license | 
 org.ibp.api.java.impl.middleware.design.runner.BVDesignLicenseService |
+
+
+### File storage config: aws or sftp, from environment variables
+| aws.accessKeyId |  |  |
+| aws.secretAccessKey |  |  |
+| aws.bucketName |  |  |
+| aws.region |  |  |
+| sftp.host |  |  |
+| sftp.username |  |  |
+| sftp.password|  |  |
+| sftp.privateKeyPath |  |  |
+
