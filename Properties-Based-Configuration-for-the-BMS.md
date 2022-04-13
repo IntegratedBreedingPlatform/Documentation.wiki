@@ -63,6 +63,8 @@ This configuration file is located at:
 
 
 ### Tomcat Settings ###
+| Configuration Item  | Details | Default Setting |
+| :--- | :--- | :--- |
 | tomcat.manager.url |  | **(SNC)** http://localhost/manager/text |
 | tomcat.manager.username |  | **(SNC)** tomcat |
 | tomcat.manager.password |  | **(SNC)** tomcat |
@@ -214,6 +216,8 @@ org.ibp.api.java.impl.middleware.design.runner.BVDesignLicenseService |
 
 
 ### File storage config: aws or sftp, from environment variables
+| Configuration Item  | Details | Default Setting |
+| :--- | :--- | :--- |
 | aws.accessKeyId |  |  |
 | aws.secretAccessKey |  |  |
 | aws.bucketName |  |  |
