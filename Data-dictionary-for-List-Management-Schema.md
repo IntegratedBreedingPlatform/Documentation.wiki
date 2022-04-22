@@ -42,8 +42,8 @@ A list consists of germplasm entries, which are stored in the table, (LISTDATA).
 | ENTRY_ID (ENTRYID) | Sort order for entries in a list | Integer | 4 |
 | ENTRY_CODE (ENTRYCD) | Entry no. or plot in a nursery identifying an entry | Text | 47 |
 | SEED SOURCE (SOURCE) | Seed source of germplasm entry | Text | 255 |
-| DESIGNATION (DESIG) | Germplasm name | Text | 255 |
-| GROUP_NAME(GRPNAME) | Germplasm cross history | Text | 255 |
+| DESIGNATION (DESIG) | Germplasm name | Text | 5000 |
+| GROUP_NAME(GRPNAME) | Germplasm cross history | Text | 5000 |
 | LIST_RECORD_ID (LRECID) | Record ID within the list | Integer | 4 |
 | LIST_RECORD_STATUS (LRSTATUS) | Status of the entry: 0 = active, 9 = deleted | Integer | 4 |
 | LOCAL_LIST_RECORD_ID (LLRECID) | Local List ID. Legacy. Unused. | Integer | 4 |
