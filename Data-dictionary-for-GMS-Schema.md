@@ -59,7 +59,7 @@ Stores all germplasm names, abbreviations and naming details.
 | NAME_TYPE (NTYPE) | Number that identifies the type of name or abbreviation. FLDNO in UDFLDS table | Number (Integer) | 4 |
 | NAME_STATUS(NSTAT) | Number indicating the storage type and status of the name: 1 – Preferred name (must be ASCII), 8 - Preferred ID, 2 - Preferred abbreviations (must be ASCII), 3 - Chinese-GBK (GD) DBCS names, 4 - Chinese Big 5, 5 - Japanese 6 – Korean, 10 - UNICODE names which are not preferred, 9 - the name is marked as deleted | Number (Integer) | 4 |
 | NAME_USER_ID (NUID) | ID of the user naming the germplasm. UID in the USERS table | Number (Integer) | 4 |
-| NAME_VALUE (NVAL) | Germplasm name. For ASCII names each character occupies one byte, but for UNICODE names (eg Chinese), each character occupies 2 bytes| Text | 255 |
+| NAME_VALUE (NVAL) | Germplasm name. For ASCII names each character occupies one byte, but for UNICODE names (eg Chinese), each character occupies 2 bytes| Text | 5000 |
 | NAME_LOCATION_NO (NLOCN) | Identifier for the location where the name was first assigned to the maintenance neighbourhood of which this GID is a member. LOCN in LOCATION table. NLOCN = 0 if the location is unknown. If the name was newly created for this GID, then NLOCN=GLOCN. If the name was inherited from the source GID (implying a management method of germplasm creation), then NLOCN is inherited from the same name of the source GID. For example, suppose IRRI’s genebank holds an accession donated to it by USDA, identified in USDA with a PI accession number created by USDA. IRIS will contain two GIDs, one (GID-a) to represent the original accession held by USDA, and one (GID-b) to represent the copy held by IRRI, and GPID2 of GID-b will point to GID-a. IRIS will also hold two instances of the corresponding PI number: one as name type ACCNO associated with GID-a, and one as name type FACCN associated with GID-b. Both instances of the PI number must have the same NLOCN, and it must point to USDA.| Number (Integer) | 4 |
 | NAME_DATE (NDATE) | Date on which the name was first assigned to the maintenance neighbourhood of which this GID is a member. (YYYYMMDD). NDATE = 0 if the date is unknown. If the name was newly created for this GID, then NDATE=GDATE. If the name was inherited from the source GID (implying a management method of germplasm creation), then NDATE is inherited from the same name of the source GID. For example, suppose IRRI’s genebank holds an accession donated to it by USDA, identified in USDA with a PI accession number created by USDA. IRIS will hold two instances of the corresponding PI number (see NLOCN). Both instances of the PI number must have the same NDATE, and that must be the date that USDA assigned that PI number to its accession| Number (Integer) | 4 |
 | NAME_REFERENCE(NREF) | A number that identifies a bibliographic reference for the name. NREF is missing if the source is unpublished or unknown | Number (Integer) | 4 |
@@ -125,7 +125,7 @@ Table of germplasm attributes used to store information about germplasm genesis,
 | GERMPLASM _ID (GID) | ID of germplasm with which the attribute is associated. GID in GERMPLASM table. | Number (Integer) | 4 |
 | ATTRIBUTE_TYPE (ATYPE) | Number that identifies the attribute. FLDNO in UDFLDS table. Use 999 to mark the attribute as deleted. | Number (Integer). | 4 |
 | ATTRIBUTE_USER_ID (AUID) | ID of the user giving the attribute value. UID in USERS table | Number (Integer) | 4 |
-| ATTRIBUTE _VALUE (AVAL) | Contains the attribute value. | Text | 255 |
+| ATTRIBUTE _VALUE (AVAL) | Contains the attribute value. | Text | 5000 |
 | ATTRIBUTE_LOCATION_NO (ALOCN) | Identifier for the location where the attribute value was set. LOCN on the LOCATION table. ALOCN = MISSING if the location is unknown. | Number (Integer) | 4 |
 | ATTRIBUTE_REFERENCE(AREF) | Key to the reference for the attribute data. MISSING if the source is unknown | Number (Integer) | 4 |
 | ATTRIBUTE_DATE (ADATE) | Date of value assignation. (YYYYMMDD) | Number (Integer) | 4 |
@@ -155,7 +155,7 @@ Table of definitions of user defined fields and constants
 | Columns Short Name (Name) | Description | Type | Size (bytes) |
 | ------------- | ------------- | ------------- | ------------- |
 |ID|DB Record Id|Integer|4|
-|KEY_PREFIX|Prefix for naming rule configuration|Text|255|
+|KEY_PREFIX|Prefix for naming rule configuration|Text|5000|
 |LAST_USED_SEQUENCE|Last sequence used for naming rule configuration|Integer|4|
 |OPTIMISTIC_LOCK_NUMBER|Optimistic locking as ultimate mechanism to ensure that two threads never end up getting the same sequence number from registry.|Integer|4|
 
