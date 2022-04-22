@@ -26,6 +26,7 @@
 ## Technical Overview
 * [Technical Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Technical-Overview)
 * [Database Schema Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation)
+* [Glossary of Terms](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Glossary-of-Terms)
 
 ## Development Processes Documentation
 * [Development Process Overview](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Development-Process-Overview)
