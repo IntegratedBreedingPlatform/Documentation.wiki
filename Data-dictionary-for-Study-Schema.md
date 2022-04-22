@@ -125,7 +125,7 @@ Stores information about the Germplasm material used in the study. [Chado stock 
 |stock_id|Primary key. DB record id.|Integer|4|
 |dbxref_id|Foreign key to the germplsm table|Integer|4|
 |organism_id|Probably unused.|Integer|4|
-|name|Designation/name of the Germplasm stock used in study|Text|255|
+|name|Designation/name of the Germplasm stock used in study|Text|5000|
 |uniquename|Entry # of the germplasm in the list used for study|Text|255|
 |value|Probably unused.TODO Confirm.|Text|255|
 |description|Probably unused.TODO Confirm.|Text|255|
