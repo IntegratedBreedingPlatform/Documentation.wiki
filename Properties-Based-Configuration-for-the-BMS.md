@@ -203,6 +203,7 @@ This configuration file is located at:
 | export.lot.max.total.results |maximum number of entries for a lot export operation | 20000|
 | export.germplasm.max.total.results | maximum number of entries for a germplasm export operation| 3000|
 | germplasm.merge.max.number | Maximum number of germplasm that can be merged at a time | 100
+| cop.max.entries | Maximum number of germplasm entries for COP (Coefficient Of Parentage) operation | 20
 
 ### Experimental Design Generation
 | Configuration Item  | Details | Default Setting | 
