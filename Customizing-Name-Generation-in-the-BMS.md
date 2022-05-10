@@ -32,7 +32,8 @@ If you need to change the default naming rules to align them with your instituti
 
 When generating cross names, the BMS will read the columns in the methods table from left to right, and assemble the names based on the results of the process codes and any literal strings that are included.
 
-For the names of advanced lines, the system will take the name of the parent germplasm as the source name, then add on to it by executing the naming rules as described above. For these names, the _separator_ field will determine which character is inserted between the source name and the remainder of the name format, which begins the selection history for the germplasm. The _snametype_ field will control which name type is assigned to the new name.
+For the names of advanced lines, the system will take the name of the parent germplasm as the source name, then add on to it by executing the naming rules as described above. For these names, the _separator_ field will determine which character is inserted between the source name and the remainder of the name format, which begins the selection history for the germplasm. The _snametype_ field will control which name type to take from the source germplasm being advanced to use as first portion in the new generated germplasm name.
+
 
 ### Examples of Customized Cross Name Formats
 
@@ -100,7 +101,7 @@ Please refer to [this page](https://github.com/IntegratedBreedingPlatform/Docume
 
 Unlike cross names, the names for advanced lines take the name of the parent germplasm as the source name, then add onto it according to the rules in place for the method. Because of this, the _separator_ field is used to note what character will separate the source name from the remainder of the name (the selection history). This is often the - character, as shown in this example.
 
-The value in the _snametype_ field determines which name type is assigned to the new name for the new germplasm. In this example, the BMS will assign a name type value of 5, _Derivative Name_.
+The value in the _snametype_ field determines which name type to take from the source germplasm being advanced to use as the first portion in the new generated germplasm name. In this example, the BMS will use the _Derivative Name_ of the source germplasm. If _snametype_ is null or not specified, the system will pick up the preferred name of the source germplasm for constructing the resulting new name using the syntax: snametype+separator+prefix+Count+suffix
 
 Otherwise, the name rules for advanced lines work in the same way as for crosses. Process codes and/or literal strings can be inserted into the _prefix_, _count_, and _suffix_ fields to customize the way the selection history portion of the name is generated. In this example, the [SEQUENCE] process code is used to generate a a sequence number for each name generated, just as in the cross name examples shown above. 
 
