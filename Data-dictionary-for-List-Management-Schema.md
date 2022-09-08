@@ -33,16 +33,15 @@ Thus, a row in LISTNMS can represent either a list or a folder. A Folder, can co
 
 ### listdata Table
 
-A list consists of germplasm entries, which are stored in the table, (LISTDATA). Each record in LISTDATA pertains to an entry within a list. ENTRYID is a positive integer which must be unique within each LISTID. Entry_code (ENTRYCD) may be a simple entry number or a code, which often relates to a field row or plot in unreplicated trials. For replicated trials, entry codes correspond to treatment codes in a field layout. The SOURCE column may be used to store a code to indicate where the planting materials came from. This is often the plot id from a previous season, or an accession or stock number. The DESIG column is used to store the name the user wants printed in a fieldbook, not necessarily a variety’s preferred name. The GRPName field usually stores a cross history for the entry. The ENTRYCD, SOURCE, DESIG and GRPNAME columns may be used for other purposes and any of these may also be blank, if the user so desires. Lists often contain entries for unspecified germplasm such as local checks and/or textlines. Textline is an entry used for a comment or for any other purpose it may serve the user. These type of entries, checks and textlines, have zero in the GID field.
+A list consists of germplasm entries, which are stored in the table, (LISTDATA). Each record in LISTDATA pertains to an entry within a list. ENTRYID is a positive integer which must be unique within each LISTID. The SOURCE column may be used to store a code to indicate where the planting materials came from. This is often the plot id from a previous season, or an accession or stock number. The DESIG column is used to store the name the user wants printed in a fieldbook, not necessarily a variety’s preferred name. The GRPName field usually stores a cross history for the entry. The ENTRYCD, SOURCE, DESIG and GRPNAME columns may be used for other purposes and any of these may also be blank, if the user so desires. Lists often contain entries for unspecified germplasm such as local checks and/or textlines. Textline is an entry used for a comment or for any other purpose it may serve the user. These type of entries, checks and textlines, have zero in the GID field.
 
 | Columns - Long Name (Name) | Description | Type | Length (bytes) |
 | --- | --- | --- | ---|
 | LIST_ID (LISTID) | ID of the list to which the entry belongs (links to the LISTNMS Table) | Integer | 4 |
 | GERMPLASM_ID (GID) | GID of germplasm entry. | Integer | 4 |
 | ENTRY_ID (ENTRYID) | Sort order for entries in a list | Integer | 4 |
-| ENTRY_CODE (ENTRYCD) | Entry no. or plot in a nursery identifying an entry | Text | 47 |
+| ENTRY_CODE (ENTRYCD_BKP) | Entry no. or plot in a nursery identifying an entry. UNUSED | Text | 47 |
 | SEED SOURCE (SOURCE) | Seed source of germplasm entry | Text | 255 |
-| DESIGNATION (DESIG) | Germplasm name | Text | 5000 |
 | GROUP_NAME(GRPNAME) | Germplasm cross history | Text | 5000 |
 | LIST_RECORD_ID (LRECID) | Record ID within the list | Integer | 4 |
 | LIST_RECORD_STATUS (LRSTATUS) | Status of the entry: 0 = active, 9 = deleted | Integer | 4 |
