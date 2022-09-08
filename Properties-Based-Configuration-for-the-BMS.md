@@ -116,9 +116,8 @@ This configuration file is located at:
 | maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | 25 |
 | max.file.upload.size | Maximum Upload File size | |
 | germplasm.edition.max.recursion | Max recursive queries when editing germplasm pedigree  | 10 |
-| advancing.lines.warning.threshold | Maximum # of lines to be advanced in a batch  | 1000 |
+| advancing.lines.warning.threshold | Maximum # of lines to be advanced in a batch  | 3000 |
 | germplasm.grouping.max.recursion| Max recursive queries when grouping germplasm  | 10 |
-| stabrapp.url| Enables STA BrAPP action in manage studies | |
 
 ## Crossing Config
 ### Purpose
