@@ -53,6 +53,21 @@ The Transaction Table records inventory movement for each particular LOTID. Any 
 
 The ims_experiment_transaction store relationships between transactions and experiments.
 
+### ims_lot_attribute Table
+| Columns - Long Name (Name) | Description | Type | Length (bytes) |
+|----|----|----|----|
+|AID|Primary key|Integer|11|
+|LOTID|Foreign Key to ims_lot table|Integer|11|
+|ATYPE|Foreign Key to the attributs table|Integer|11|
+|AVAL|Value for the attibute assigned to the lot|Text|5000|
+|CVAL_ID|Foreign key to the cvterm table for the category selected|Integer|11|
+|ALOCN|Foreign key to the location table|Integer|11|
+|AREF|- |Integer|11|
+|ADATE|Attribute date|Integer|11|
+|CREATED_DATE|System creation date|TIMESTAMP||
+|CREATED_BY|User that created the row|Integer|11|
+|MODIFIED_DATE|Modification date|TIMESTAMP||
+|MODIFIED_BY|Last user that modified the row|Integer|11|
 
 
 
