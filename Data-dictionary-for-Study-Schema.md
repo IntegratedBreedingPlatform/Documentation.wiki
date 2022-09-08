@@ -128,11 +128,12 @@ Stores information about the Germplasm material used in the study. [Chado stock 
 |organism_id|Probably unused.|Integer|4|
 |name|Designation/name of the Germplasm stock used in study|Text|5000|
 |uniquename|Entry # of the germplasm in the list used for study|Text|255|
-|value|Probably unused.TODO Confirm.|Text|255|
+|value_bkp|Probably unused.TODO Confirm.|Text|255|
 |description|Probably unused.TODO Confirm.|Text|255|
-|type_id|Foreign key to the cvterm table. TODO confirm usage.|Integer|4|
+|type_id_bkp|Foreign key to the cvterm table. TODO confirm usage.|Integer|4|
 |is_obsolete|Probably unused. TODO Confirm.|Tiny Int|1|
 |project_id|Foreign key to table project. The study record the stock belongs to|Integer|11|
+|cross_value|Cross for the germplasm in the entry|Text|5000|
 
 ### stockprop table
 
@@ -144,6 +145,7 @@ Name/Value pair style propertied associated with a study germplasm.
 |stock_id|Foreign key to the stock table. |Integer|4|
 |type_id|Foreign key to the cvterm table, representing the "name" part of the property|Integer|4|
 |value|Value of the stock property|Text|255|
+|cvalue_id|Term id of the categorical value|Integer|11|
 
 ### nd_geolocation Table
 
