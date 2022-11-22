@@ -36,10 +36,8 @@ This configuration file is located at:
 ### Purpose
 This is the heart of the BMS configuration as controlled through file-based properties. In this file we configure: 
 * BreedingView - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Setting-up-the-License-for-Breeding-View-Design-and-Analysis-Tools) for licensing; [information](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Running-the-Breeding-View-Analysis-Tools-Locally) on how to run Breeding View in server and local installation scenarios
-* Server vs Desktop mode
 * BMS Version
 * Tomcat redirect
-* Enable/disable account creation from the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Add a text message to the login screen - [detailed instructions](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/How-to-Customize-the-BMS-Login-Screen)
 * Email for Forgotten Password - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation)
 * Email for Ask Support - [detailed instructions] (https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Networking-for-BMS-4-server-installation) 
@@ -59,6 +57,8 @@ This configuration file is located at:
 | workbench.is.add.program.enabled| Indicates whether the Add Programs option is available in the instance. | True |
 | atomikos.transaction.timeout| Indicates maximum time, in seconds, the system will wait for a transaction to finish | 1200 |
 | pagedresult.max.page.size| Maximum number of items in a page for search results| Default is 10000 |
+| active.users.max.number | The maximum number of active users allowed | Default is 200 |
+| bv.design.validation.on.login.enabled | Enable validation of BV Design license upon log in  | false |
 
 
 
@@ -70,15 +70,14 @@ This configuration file is located at:
 | tomcat.manager.password |  | **(SNC)** tomcat |
 
 
-**Settings to customize the Login Screen**
+### Settings to customize the Login Screen ###
 
 | Configuration Item  | Details | Default Setting |
 | :--- | :--- | :--- |
-| workbench.enable.create.account | Sets whether the login screen includes a link to allow users to create their own BMS accounts | false |
 | institute.logo.path | The place where your institution logo is found | |
 | footer.message | Sets a text message to appear on the login screen | |
 
-**SMTP Settings for Forgot password functionality – (CAREFUL – consult IBP)**
+### SMTP Settings for Forgot password functionality – (CAREFUL – consult IBP) ###
 
 | Configuration Item  | Details | Default Setting |
 | :--- | :--- | :--- |
@@ -89,6 +88,18 @@ This configuration file is located at:
 | mail.server.sender.email |  |  |
 | mail.server.password |  |  |
 | reset.expiry.hours |  | 24 |
+
+### Settings for Two-Factor Auhentication ###
+
+| Configuration Item  | Details | Default Setting |
+| :--- | :--- | :--- |
+| security.2fa.enabled | Enable two-factor authentication feature in the BMS instance | true |
+| security.2fa.enforce.otp.on.unknown.device | Enforce two-factor authentication when user logs in to an unknown device. If security.2fa.enabled is set to false, this property is automatically ignored and disabled. | false |
+| security.2fa.otp.expiry.interval | The number of minutes the OTP (one time password verification code) will expire  | Default is 5 minutes |
+| security.2fa.otp.length | The length of OTP code | Default is 6 digits |
+| security.2fa.otp.maximum.verification.attempts | The number of OTP verification attempts | Default is 5 attempts |
+| security.2fa.otp.maximum.verification.attempts.expiry.interval | The number of minutes the user has to wait after maximum verification attempt is reached  | Default is 5 minutes |
+
 
 
 ## Fieldbook Config
