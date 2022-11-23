@@ -99,6 +99,7 @@ This configuration file is located at:
 | security.2fa.otp.length | The length of OTP code | Default is 6 digits |
 | security.2fa.otp.maximum.verification.attempts | The number of OTP verification attempts | Default is 5 attempts |
 | security.2fa.otp.maximum.verification.attempts.expiry.interval | The number of minutes the user has to wait after maximum verification attempt is reached  | Default is 5 minutes |
+| security.login.password.minimum.length | The minimum required password length  | Default is 6 characters |
 
 
 
