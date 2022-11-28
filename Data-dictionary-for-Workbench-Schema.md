@@ -298,3 +298,23 @@ Tables for displaying release notes per user
 |user_id| Foreign key to user table |Integer|4|
 |view_date| |Time Stamp|4|
 |show_again||Tinyint|1|
+
+
+## Security
+Tables for storing One-Time Password and user device meta data.
+
+### one_time_password 
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+|id| Primary key |Integer|11|
+|otp_code| The one-time password verification code |Integer|11|
+|expires| The date and time the one-time password verification code expires|Time Stamp||
+
+### user_device_meta_data 
+| Column Name | Description | Type | Length (bytes) |
+| --- | --- | --- | --- |
+|id| Primary key |Integer|11|
+|userid| Foreign key to the users table |Integer||
+|device_details| The browser/client device meta data (the browser's User-Agent) |VARCHAR|500|
+|location| The client's IP Address|VARCHAR|300|
+|last_logged_in| The last date/time the user logged in to the device|Time Stamp||
