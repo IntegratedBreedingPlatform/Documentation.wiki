@@ -56,6 +56,7 @@ Stores name/value pair style properties for each of the dataset in *project* tab
 |rank|One property is described in this table with multiple rows. Rank is used to group related properties.|Integer|4|
 |variable_id|Id of the variable in cvterm|Integer|11|
 |alias|Alias of the variable|Varchar|255|
+|name_fldno|Foreign key to the udflds table|Integer|11|
 
 ### nd_experiment Table
 
@@ -126,11 +127,8 @@ Stores information about the Germplasm material used in the study. [Chado stock 
 |stock_id|Primary key. DB record id.|Integer|4|
 |dbxref_id|Foreign key to the germplsm table|Integer|4|
 |organism_id|Probably unused.|Integer|4|
-|name|Designation/name of the Germplasm stock used in study|Text|5000|
 |uniquename|Entry # of the germplasm in the list used for study|Text|255|
-|value_bkp|Probably unused.TODO Confirm.|Text|255|
 |description|Probably unused.TODO Confirm.|Text|255|
-|type_id_bkp|Foreign key to the cvterm table. TODO confirm usage.|Integer|4|
 |is_obsolete|Probably unused. TODO Confirm.|Tiny Int|1|
 |project_id|Foreign key to table project. The study record the stock belongs to|Integer|11|
 |cross_value|Cross for the germplasm in the entry|Text|5000|
