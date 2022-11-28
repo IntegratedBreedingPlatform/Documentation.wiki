@@ -314,7 +314,7 @@ Tables for storing One-Time Password and user device meta data.
 | Column Name | Description | Type | Length (bytes) |
 | --- | --- | --- | --- |
 |id| Primary key |Integer|11|
-|userid| Foreign key to the users table |Integer||
+|userid| Foreign key to the users table |Integer|11|
 |device_details| The browser/client device meta data (the browser's User-Agent) |VARCHAR|500|
 |location| The client's IP Address|VARCHAR|300|
 |last_logged_in| The last date/time the user logged in to the device|Time Stamp||
