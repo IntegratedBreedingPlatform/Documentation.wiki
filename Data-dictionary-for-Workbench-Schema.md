@@ -43,6 +43,7 @@ Please also refer to [users table ibdbv2] (https://github.com/IntegratedBreeding
 | userid | Primary Key and Unique identifier | INT | 11 | YES |
 | ustatus | User Status - Unassigned = 0 | INT | 11 | NO |
 | utype | User Type (coded, please see original docs) | INT | 11 | NO |
+| multi_factor_authentication_enabled | Enable two-factor authentication for this user (Default value is 0 (False)) | TINYINT | 4 | NO |
 
 ### role_type
 Stores configured role types with three basic levels: INSTANCE, CROP, PROGRAM
