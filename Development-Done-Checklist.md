@@ -20,7 +20,8 @@
 * Branch has been merged and deleted	
 
 ## JIRA Format
-_See also "Testing instructions only" format_
+* _See also "Testing instructions only" format_
+* _New JIRA UI won't accept this format anymore, templates copied to confluence: https://ibplatform.atlassian.net/wiki/spaces/DEV/pages/2710798337/Development+Done+Checklist_
 ```
 || Task || (/) / (x) ||
 | Followed all standards (no new Sonar rule violations introduced) | |
