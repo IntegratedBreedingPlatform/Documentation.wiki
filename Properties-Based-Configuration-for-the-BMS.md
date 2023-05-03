@@ -130,6 +130,7 @@ This configuration file is located at:
 | germplasm.edition.max.recursion | Max recursive queries when editing germplasm pedigree  | 10 |
 | advancing.lines.warning.threshold | Maximum # of lines to be advanced in a batch  | 3000 |
 | germplasm.grouping.max.recursion| Max recursive queries when grouping germplasm  | 10 |
+| old.advancing.options.enabled| Enable/disable old advancing options  | false |
 
 ## Crossing Config
 ### Purpose
