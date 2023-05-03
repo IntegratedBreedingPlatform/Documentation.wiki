@@ -108,6 +108,9 @@ This is where measurements, trait observations are stored for each observation u
 |updated_date|Modification Date|TIMESTAMP||
 |draft_value|Draft value of the trait or characteristic observed.|Text|255|
 |draft_cvalue_id|Cvterm of categorical variable value|Integer|4|
+|created_by|ID of user who created the phenotype observation|Integer|4|
+|updated_by|ID of user who updated the phenotype observation|Integer|4|
+|json_props|Stores additional info of an observation in json format|LONGTEXT||
 
 ### phenotype_outlier Table
 
