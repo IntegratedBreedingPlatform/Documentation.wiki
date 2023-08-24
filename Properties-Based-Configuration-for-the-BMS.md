@@ -100,6 +100,9 @@ This configuration file is located at:
 | security.2fa.otp.maximum.verification.attempts | The number of OTP verification attempts | Default is 5 attempts |
 | security.2fa.otp.maximum.verification.attempts.expiry.interval | The number of minutes the user has to wait after maximum verification attempt is reached  | Default is 5 minutes |
 | security.login.password.minimum.length | The minimum required password length  | Default is 6 characters |
+| security.login.password.minimum.uppercase | The minimum number of uppercase characters required in a password  | Default is 0 |
+| security.login.password.minimum.numeric | The minimum number of numeric characters required in a password  | Default is 0 |
+| security.login.password.minimum.special.character | The minimum number of special characters required in a password.  | Default is 0 |
 
 
 
@@ -128,9 +131,7 @@ This configuration file is located at:
 | maximum.number.of.sub.observation.parent.unit| Maximum number of sub observation sets per parent unit | 25 |
 | max.file.upload.size | Maximum Upload File size | |
 | germplasm.edition.max.recursion | Max recursive queries when editing germplasm pedigree  | 10 |
-| advancing.lines.warning.threshold | Maximum # of lines to be advanced in a batch  | 3000 |
 | germplasm.grouping.max.recursion| Max recursive queries when grouping germplasm  | 10 |
-| old.advancing.options.enabled| Enable/disable old advancing options  | false |
 
 ## Crossing Config
 ### Purpose
