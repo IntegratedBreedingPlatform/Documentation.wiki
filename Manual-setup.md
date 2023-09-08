@@ -120,7 +120,7 @@ This is one of Tomcat setting required to deal with [Spring Load Time Weaving](h
 
 Workbench uses the [Tomcat Manager](http://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html) application to check the status of the web application before launching.
 
-Make sure you have the Tomcat Manager application deployed (`TOMCAT_HOME/webapps/manager` folder should be non empty). If you downloaded the 7.0.50 zip distribution of Tomcat, the manager application comes with it.
+Make sure you have the Tomcat Manager application deployed (`TOMCAT_HOME/webapps/manager` folder should be non empty). If you downloaded the 9.0.74 zip distribution of Tomcat, the manager application comes with it.
 
 Add following lines under your `TOMCAT_HOME/conf/tomcat-users.xml` under <tomcat-users> element:
 
