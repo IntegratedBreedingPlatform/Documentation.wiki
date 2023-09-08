@@ -9,15 +9,13 @@ If you do not have any of the following installed, follow the instructions.
 
 ### MySQL
 
-Download and install [MySQL Community Server 5.6]
+Download and install [MySQL Community Server 5.7.41]
 
 You will probably also want to install [MySQL Workbench](http://www.mysql.com/products/workbench) and [MySQL Utilities](https://dev.mysql.com/downloads/tools/utilities/) to assist in working with your MySQL databases.
 
 ### Tomcat
 
-Download and extract [version 7.0.50](http://archive.apache.org/dist/tomcat/tomcat-7/v7.0.50/bin/apache-tomcat-7.0.50.zip) of Tomcat.
-
-**NOTE:** It is important that you do not use a version more recent than 7.0.50, due to an issue with load time weaving in 7.0.51+.
+Download and extract [version 9.0.74](http://archive.apache.org/dist/tomcat/tomcat-9/v9.0.74/bin/apache-tomcat-9.0.74.zip) of Tomcat.
 
 ### JDK
 
