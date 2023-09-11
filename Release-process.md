@@ -52,6 +52,7 @@ Upload new version to https://app.swaggerhub.com/apis/ibp_bms/BMSAPI
 | --- | ----------- |
 | Some files can be cached in TOMCAT\work\Catalina\localhost, causing problems (See [BMS-4835](https://leafnode.atlassian.net/browse/BMS-4835)) | If this happens, [some people suggest to delete the work folder](https://github.com/Esri/geoportal-server/wiki/Clear-the-Tomcat-Work-Folder). |
 | Fieldbook module fail to start, error messages in log about missing properties. | fieldbook.properties is usually [injected with custom properties](https://github.com/IntegratedBreedingPlatform/DockerCompose/commit/b9f8bb1d9f88cd07372d8c8e9834077b7f7a7a38). If fieldbook.properties is present in files.txt, then new properties must be manually added to it: e.g in UAT, go to multi/custom/fieldbook.properties and edit accordingly |
+| When deploying docker to a server via [BMS-DeployDockerImage](https://ci.leafnode.io/job/BMS-DeployDockerImage/). This error may occur if the server doesn't have credentials to pull the bms docker image from docker repo `Pulling bmsapp... unauthorized: incorrect username or password` | Connect to the target server via SSH using ec2-user account, then execute `docker login` command. Specify the docker username and password. |
 
 
 
