@@ -23,11 +23,15 @@ Install the latest Java 8.x JDK and set the JAVA_HOME variable.
 
 ### Maven
 
-Install the latest version of [Maven](http://maven.apache.org/download.cgi) and follow the installation instructions. 
+Install the 3.6.3 version of [Maven](http://maven.apache.org/download.cgi) and follow the installation instructions. 
 Add maven bin directory on your command line path for direct access.
 
 ### Git
 Download latest version of [Git](http://git-scm.com/downloads) for your OS and follow the installation instructions.
+
+### NodeJS
+
+Install the 14.17 version of NodeJS.
 
 ## Project Code
 
