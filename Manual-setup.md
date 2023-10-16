@@ -33,12 +33,14 @@ Download latest version of [Git](http://git-scm.com/downloads) for your OS and f
 
 Clone following BMS projects from GitHub:
 ```bash
-git clone git@github.com:IntegratedBreedingPlatform/bms-config-template.git BMSConfig
+git clone git@github.com:IntegratedBreedingPlatform/BMSConfig-New.git BMSConfig
 git clone git@github.com:IntegratedBreedingPlatform/Middleware
 git clone git@github.com:IntegratedBreedingPlatform/BMSAPI
 git clone git@github.com:IntegratedBreedingPlatform/Commons
 git clone git@github.com:IntegratedBreedingPlatform/Fieldbook
 git clone git@github.com:IntegratedBreedingPlatform/Workbench
+git clone git@github.com:IntegratedBreedingPlatform/InventoryManager
+git clone git@github.com:IntegratedBreedingPlatform/GDMS
 ```
 
 Middleware is the data access layer library of the BMS.
