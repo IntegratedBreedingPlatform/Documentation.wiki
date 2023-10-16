@@ -32,7 +32,7 @@ Download latest version of [Git](http://git-scm.com/downloads) for your OS and f
 ## Project Code
 
 Clone following BMS projects from GitHub:
-```bash
+```
 git clone git@github.com:IntegratedBreedingPlatform/BMSConfig-New.git BMSConfig
 git clone git@github.com:IntegratedBreedingPlatform/Middleware
 git clone git@github.com:IntegratedBreedingPlatform/BMSAPI
