@@ -31,7 +31,7 @@ Download latest version of [Git](http://git-scm.com/downloads) for your OS and f
 
 ### NodeJS
 
-Install the 14.17 version of NodeJS.
+Install the [14.17](https://nodejs.org/en/blog/release/v14.17.6) version of NodeJS.
 
 ## Project Code
 
