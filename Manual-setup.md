@@ -39,8 +39,8 @@ Clone following BMS projects from GitHub:
 ```
 git clone git@github.com:IntegratedBreedingPlatform/BMSConfig-New.git BMSConfig
 git clone git@github.com:IntegratedBreedingPlatform/Middleware
-git clone git@github.com:IntegratedBreedingPlatform/BMSAPI
 git clone git@github.com:IntegratedBreedingPlatform/Commons
+git clone git@github.com:IntegratedBreedingPlatform/BMSAPI
 git clone git@github.com:IntegratedBreedingPlatform/Fieldbook
 git clone git@github.com:IntegratedBreedingPlatform/Workbench
 git clone git@github.com:IntegratedBreedingPlatform/InventoryManager
@@ -82,8 +82,7 @@ Leafnode team keeps this configuration in a sigle repo: BMSConfig
 
 ## Create DB Schema
 
-You can find a sample db schema on Middleware/src/main/resources/liquibase/fixture-db.
-Import the schema and run BMS to apply liquibase updates to it.
+To create DB Schema, please refer to this link: https://github.com/IntegratedBreedingPlatform/DBScripts/tree/master/setuputils#create-db-schema
 
 ## Configuring Tomcat
 
