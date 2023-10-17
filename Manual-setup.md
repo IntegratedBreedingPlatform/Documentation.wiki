@@ -120,6 +120,12 @@ This is one of Tomcat setting required to deal with [Spring Load Time Weaving](h
 * Download `spring-instrument-4.1.6.RELEASE.jar` from [Maven repository](http://mvnrepository.com/artifact/org.springframework/spring-instrument/4.1.6.RELEASE) and save it to a known location.
 * Alter the `-javaagent` property in the `CATALINA_OPTS` variable in `tomcat_settings/setenv.sh` (setenv.bat for windows users) to be the location of `spring-instrument-4.1.6.RELEASE.jar`.
 
+### Install BMS and Start Tomcat
+
+Copy the WAR files into `TOMCAT_HOME/webapps` directory.
+
+Start tomcat by executing `TOMCAT_HOME/bin/startup.sh`.
+
 ### Tomcat Manager Setup
 
 Workbench uses the [Tomcat Manager](http://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html) application to check the status of the web application before launching.
