@@ -9,7 +9,7 @@ If you do not have any of the following installed, follow the instructions.
 
 ### MySQL
 
-Download and install [MySQL Community Server 5.7.41]
+Download and install [MySQL Community Server 5.7.41](https://downloads.mysql.com/archives/community/)
 
 You will probably also want to install [MySQL Workbench](http://www.mysql.com/products/workbench) and [MySQL Utilities](https://dev.mysql.com/downloads/tools/utilities/) to assist in working with your MySQL databases.
 
@@ -31,7 +31,7 @@ Download latest version of [Git](http://git-scm.com/downloads) for your OS and f
 
 ### NodeJS
 
-Install the [14.17](https://nodejs.org/en/blog/release/v14.17.6) version of NodeJS.
+Install the [14.17](https://nodejs.org/en/blog/release/v14.17.6) version of NodeJS and follow the installation instructions.
 
 ## Project Code
 
