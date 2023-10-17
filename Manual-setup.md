@@ -50,8 +50,7 @@ git clone git@github.com:IntegratedBreedingPlatform/GDMS
 Middleware is the data access layer library of the BMS.
 
 Commons contain some common classes that are used by all BMS web applications.
-
-BreedingManager, Fieldbook and Workbench are the main web applications BMS ships with. 
+Fieldbook, Workbench and GDMS are the main web applications BMS ships with. 
 Workbench is the front-end/launcher/portal for the BMS providing access to various tools and applications for the breeders (both native Windows and browser based apps). 
 See the home page README.md on GitHub for each of the above projects for project specific details.
 Other third party applications are also integrated within BMS, but those will not be covered here.
