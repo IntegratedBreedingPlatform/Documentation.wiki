@@ -1,4 +1,4 @@
-**NOTE:** These instructions were originally posted on the [IBP Confluence](https://ibplatform.atlassian.net/wiki/display/docs/BMS+Database+Configuration+for+Rules-Based+Naming) site. Going forward, we will maintain this document here.
+**NOTE:** These instructions were originally posted for the purpose of customization via the database backend. Since BMS v21, users with _Manage Crop Settings _permissions are able to [customize naming rules](https://ibplatform.atlassian.net/wiki/spaces/BMS/pages/2832142796/v25+Manage+Crop+Settings#Name-rules-for-new-germplasm) for every germplasm creation method up to a certain extent.
 
 ## Introduction
 
