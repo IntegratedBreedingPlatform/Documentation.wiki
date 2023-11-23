@@ -54,7 +54,7 @@ BMS uses MySQL as its data store. BMS uses InnoDB as its MySQL storage engine. I
 * [Bootstrap](http://getbootstrap.com/)
 * [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
 * [OpenCPU](https://github.com/opencpu/opencpu)
-* [SurveyMonkey](https://www.surveymonkey.com/)
+* [SurveyHero](https://www.surveyhero.com/)
 * [Gigwa](https://southgreen.fr/content/gigwa)
 
 ## Current Architecture Overview
