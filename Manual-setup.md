@@ -37,7 +37,7 @@ Install the [14.17](https://nodejs.org/en/blog/release/v14.17.6) version of Node
 
 Clone following BMS projects from GitHub:
 ```
-git clone git@github.com:IntegratedBreedingPlatform/BMSConfig-New.git BMSConfig
+git clone git@github.com:IntegratedBreedingPlatform/BMSConfig-v25.git BMSConfig
 git clone git@github.com:IntegratedBreedingPlatform/Middleware
 git clone git@github.com:IntegratedBreedingPlatform/Commons
 git clone git@github.com:IntegratedBreedingPlatform/BMSAPI
