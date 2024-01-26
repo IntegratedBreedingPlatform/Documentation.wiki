@@ -71,7 +71,7 @@ The current BMS architecture is depicted below.
 
 ![](https://www.lucidchart.com/publicSegments/view/5780d65b-ff70-49e5-ae15-518f111629d5/image.png)
 
-BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. This leads to transactional and performance overheads that are not ideal. Ideally, we would have a [multi-tenanted](https://en.wikipedia.org/wiki/Multitenancy) single database supporting multiple crops and multiple clients.
+BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. 
 
 ## Component Architecture
 
@@ -91,7 +91,7 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
 
 * **GDMS** - Module to help capture low density genotypic data. 
 
-* **Inventory Manager** - A new and powerful module to manage inventory. 
+* **Inventory Manager** - A module to manage inventory. 
 
 
 All of the web applications utilize following two libraries for database access and common utility functions:
