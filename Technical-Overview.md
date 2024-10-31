@@ -124,23 +124,5 @@ Some external BrApps, which are tools built using BrAPI specifications, are bein
 # Database Schema
 See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation) page.
 
-# Reference State
 
-A reference architecture is a future state that we wish to move the current architecture towards.   
-
-Business and technology are constantly changing. Architecture must accommodate change have the ability to respond to a constantly changing business and technological environment. There are a couple of patterns that we can use to help accommodate change. This include:
-* Reduce intercomponent dependencies
-* Leverage industry standards technologies (Hibernate, Spring, Tomcat) and protocols (REST and SOAP)
-* Use domain specific architecture - Generic architectures are difficult to change. They are too broad and take into account scenarios that are not used. We must limit the scope of our architecture by taking into account the domain and industry trends.
-
-With the above in mind, our current **high-level** reference architecture is depicted below. Note there are no absolutes in software and undoubtedly this architecture will evolve. 
  
-![Reference Architecture Overview](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/bms_referencestate_tiers.png)
-
-The architecture above is designed to accommodate three main tasks during a breeding cycle. These includes:
-
-* **Data Collection and Curation** - The main goal of this subsystem is to ensure easy data collection and curation. 
-* **Breeding Cycle Management** - The main goal of this subsystem is to ensure easy setup and management of various workflows during a breeding cycle
-* **Breeding Analytics** - This subsystem is responsible for the most important part of the breeding cycle i.e. making informed decisions based current and historical data collected.
-
-Note a layered architectural pattern will no be enough to support our reference architecture and will need to look towards other architectural patterns to help realise our reference architecture. 
