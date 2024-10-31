@@ -32,7 +32,6 @@ The BMS makes heavy use Java and related open source technologies. This section 
 * [Hibernate](http://hibernate.org/) : Hibernate is a long standing Object-Relational Mapping technology modelled on the Container Managed Beans on EJB 2.0, but lighter, more flexible and more powerful. Hibernate readily couples with the Spring Framework to provide data access management at an enterprise level.
 
 ## UI
-* [Vaadin 6](https://vaadin.com/home)
 * [Javascript/JQuery](https://jquery.com/)
  * JQuery is a long established framework for making it easy for Javascript code to access and manipulate the DOM - the Object Oriented expression of the underlying structure of the HTML page.
 * [Thymeleaf](http://www.thymeleaf.org/)
