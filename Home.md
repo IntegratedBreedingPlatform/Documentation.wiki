@@ -1,4 +1,4 @@
-## Getting Started with the BMS
+## Getting Started with the Breeding Management System (BMS)
 * [Checklist for Installing, configuring, and customizing the BMS](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Checklist-for-Getting-Started-with-the-BMS)
 
 ## Installation and Deployment
