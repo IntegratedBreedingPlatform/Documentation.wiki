@@ -98,9 +98,9 @@ All of the web applications utilize following two libraries for database access 
 In addition to these core web applications, BMS utilizes some third-party desktop tools for some parts of the overall breeding management workflow. These tools are :
 
 * [Breeding View](http://www.vsni.co.uk/)
- * Experimental Design
- * Single Site Analysis (SSA)
- * Multi Site Analysis (MSA)
+* [CycDesigN Experimental Design](https://vsni.co.uk/software/cycdesign/)
+* Single Site Analysis (SSA)
+* Multi Site Analysis (MSA)
 
 The following are libraries, standards and technologies which are used by the BMS:
 * [Graphviz](http://www.graphviz.org/) ([d3-graphviz](https://github.com/magjac/d3-graphviz))
