@@ -88,7 +88,7 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
 * **BMSAPI** - This is the API layer of the application used both for internal and external client connection purposes. The goal is to have every UI component access the BMS via the BMSAPI layer as we continue to move towards an API driven architecture (see reference state)
 
 
-* **Inventory Manager** - A module to manage inventory. 
+* **Inventory Manager** - A powerful module to manage inventory. 
 
 
 All of the web applications utilize following two libraries for database access and common utility functions:
