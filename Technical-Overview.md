@@ -109,9 +109,12 @@ The following are libraries, standards and technologies which are used by the BM
 * [BrAPI](https://brapi.org/)
 * [OpenCPU](https://www.opencpu.org/)
 
-Some external BrApps, which are tools built using BrAPI specifications, are being implemented into the BMS:
+Some external BrAPPs, which are tools built using BrAPI specifications, have been implemented into the BMS or can be launched from the BMS:
 * [BrAPI Fieldmap](https://github.com/solgenomics/brapi-fieldmap)
 * [BrAPI Graphical Filtering Tool](https://github.com/solgenomics/BrAPI-Graphical-Filtering)
+* [TDxPLOR, the trial data explorer](https://github.com/IntegratedBreedingPlatform/ShinyBrAPPs?tab=readme-ov-file#tdxplor)
+* [STABrAPP, single trial mixed model analysis](https://github.com/IntegratedBreedingPlatform/ShinyBrAPPs?tab=readme-ov-file#stabrapp)
+* [BrAVISE Decision Support](https://github.com/IntegratedBreedingPlatform/ShinyBrAPPs?tab=readme-ov-file#bravise)
 
 # Transaction Management in the BMS
 ![BMS Transaction Management Overview](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMS%20Transactions.jpeg) 
