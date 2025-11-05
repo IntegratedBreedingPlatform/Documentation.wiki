@@ -12,7 +12,7 @@ Breeding Management System (BMS) is a suite of web applications that help breede
 * Managing Germplasm and Lists
 * Statistical Analysis of Trial Data
 * Cross Study Queries
-* Generating Genotyping Samples
+* Generate genotyping samples
 
 
 # Tech Stack
@@ -77,13 +77,14 @@ The module level architecture of the BMS is displayed below. The depiction of Mi
 
 * **Workbench** - The main purpose of the workbench component is to enable single sign on to other BMS application. The Workbench also enables rudimentary user management. It also enables managements of germplasm and lists
 
-* **Fieldbook**- The filedbook is the heart of the BMS and enables management of various workflows during the breeding cycle. This includes: 
+* **Fieldbook**- The fieldbook is the heart of the BMS and enables management of various workflows during the breeding cycle. This includes: 
    * Creating Studies
    * Design Field maps
    * Experimental Design
    * Label Printing
    * Running Trials
    * Importing datasets
+   * Generating genotyping samples
 
 * **BMSAPI** - This is the API layer of the application used both for internal and external client connection purposes. The goal is to have every UI component access the BMS via the BMSAPI layer as we continue to move towards an API driven architecture (see reference state)
 
@@ -95,12 +96,10 @@ All of the web applications utilize following two libraries for database access 
 * [Middleware](https://github.com/IntegratedBreedingPlatform/Middleware)
 * [Commons](https://github.com/IntegratedBreedingPlatform/Commons)
 
-In addition to these core web applications, BMS utilizes some third-party desktop tools for some parts of the overall breeding management workflow. These tools are :
+In addition to these core web applications, BMS utilizes some proprietary VSNi tools within the framework of the [IBP-VSNi Public-Private Partnership] (https://integratedbreeding.net/1863/our-work/ibp-vsni-ppp). These tools are :
 
 * [Breeding View](http://www.vsni.co.uk/)
 * [CycDesigN Experimental Design](https://vsni.co.uk/software/cycdesign/)
-* Single Site Analysis (SSA)
-* Multi Site Analysis (MSA)
 
 The following are libraries, standards and technologies which are used by the BMS:
 * [Graphviz](http://www.graphviz.org/) ([d3-graphviz](https://github.com/magjac/d3-graphviz))
