@@ -96,7 +96,7 @@ All of the web applications utilize following two libraries for database access 
 * [Middleware](https://github.com/IntegratedBreedingPlatform/Middleware)
 * [Commons](https://github.com/IntegratedBreedingPlatform/Commons)
 
-In addition to these core web applications, BMS utilizes some proprietary VSNi tools within the framework of the [IBP-VSNi Public-Private Partnership] (https://integratedbreeding.net/1863/our-work/ibp-vsni-ppp). These tools are :
+In addition to these core web applications, BMS utilizes some proprietary VSNi tools within the framework of the [IBP-VSNi Public-Private Partnership](https://integratedbreeding.net/1863/our-work/ibp-vsni-ppp). These tools are :
 
 * [Breeding View](http://www.vsni.co.uk/)
 * [CycDesigN Experimental Design](https://vsni.co.uk/software/cycdesign/)
