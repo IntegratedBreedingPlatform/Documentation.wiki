@@ -53,7 +53,7 @@ BMS uses MySQL as its data store. BMS uses InnoDB as its MySQL storage engine. I
 * [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
 * [OpenCPU](https://github.com/opencpu/opencpu)
 * [SurveyHero](https://www.surveyhero.com/)
-* [Gigwa](https://southgreen.fr/content/gigwa)
+
 
 ## Current Architecture Overview
 
@@ -115,6 +115,7 @@ Some external BrAPPs, which are tools built using BrAPI specifications, have bee
 * [TDxPLOR, the trial data explorer](https://github.com/IntegratedBreedingPlatform/ShinyBrAPPs?tab=readme-ov-file#tdxplor)
 * [STABrAPP, single trial mixed model analysis](https://github.com/IntegratedBreedingPlatform/ShinyBrAPPs?tab=readme-ov-file#stabrapp)
 * [BrAVISE Decision Support](https://github.com/IntegratedBreedingPlatform/ShinyBrAPPs?tab=readme-ov-file#bravise)
+* [Gigwa, genotyping data management system](https://southgreen.fr/content/gigwa)
 
 # Transaction Management in the BMS
 ![BMS Transaction Management Overview](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/BMS%20Transactions.jpeg) 
