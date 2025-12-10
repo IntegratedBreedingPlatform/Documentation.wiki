@@ -28,6 +28,7 @@ It is highly recommended that following conceptual and background information do
 |dataset_type_id|Dataset Type of the project (applicable for dataset record)|int|4|
 |locked|Indicates if the project is locked from editing by other users|tinyint|1|
 |generation_level|Indicates the cross generation level for the entries associated to the study|int|11|
+|listid|germplasm list used in the study|int|11|
 
 Following example shows the three (dataset) rows in project table that are inserted when a trial (named T1) is created in BMS:
 
