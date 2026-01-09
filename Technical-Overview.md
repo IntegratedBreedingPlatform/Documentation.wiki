@@ -50,10 +50,6 @@ BMS uses MySQL as its data store. BMS uses InnoDB as its MySQL storage engine. I
 * [Gulp](http://gulpjs.com/)
 * [Sass](http://sass-lang.com/)
 * [Bootstrap](http://getbootstrap.com/)
-* [Install4j](https://www.ej-technologies.com/products/install4j/overview.html)
-* [OpenCPU](https://github.com/opencpu/opencpu)
-* [SurveyHero](https://www.surveyhero.com/)
-
 
 ## Current Architecture Overview
 
@@ -67,29 +63,26 @@ The BMS uses a [multi layered](https://en.wikipedia.org/wiki/Multilayered_archit
 
 The current BMS architecture is depicted below.
 
-![](https://www.lucidchart.com/publicSegments/view/5780d65b-ff70-49e5-ae15-518f111629d5/image.png)
+![](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/BMS_architecture.png)
 
-BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. 
+BMS must support multiple crops including custom crops. Currently, there is a database for each crop. This requires the application to dynamically switch databases depending on the crop being used. This leads to transactional and performance overheads that are not ideal. Ideally, we would have a [multi-tenanted](https://en.wikipedia.org/wiki/Multitenancy) single database supporting multiple crops and multiple clients.
 
 ## Component Architecture
 
 The module level architecture of the BMS is displayed below. The depiction of Middleware in this diagram is a single module. The truth is that middleware is packaged inside each war file deployed as a duplicated library jar. In the near future, we would like to extract middleware behind an API and deploy into the Web Server only once.
 
-* **Workbench** - The main purpose of the workbench component is to enable single sign on to other BMS application. The Workbench also enables rudimentary user management. It also enables managements of germplasm and lists
-
-* **Fieldbook**- The fieldbook is the heart of the BMS and enables management of various workflows during the breeding cycle. This includes: 
+* **Workbench** - Workbench serves as the central hub of the BMS, facilitating Single Sign-On (SSO) for all integrated applications and providing essential user management. As the core engine of the system, it orchestrates the entire breeding cycle by managing germplasm, lists, and critical workflows, including:
    * Creating Studies
    * Design Field maps
    * Experimental Design
    * Label Printing
    * Running Trials
-   * Importing datasets
    * Generating genotyping samples
+   * Manage Inventory
+
+* **Fieldbook**- The Fieldbook module is deprecated and is currently restricted to importing datasets. This functionality is slated for a complete rewrite in a future update.
 
 * **BMSAPI** - This is the API layer of the application used both for internal and external client connection purposes. The goal is to have every UI component access the BMS via the BMSAPI layer as we continue to move towards an API driven architecture (see reference state)
-
-
-* **Inventory Manager** - A powerful module to manage inventory. 
 
 
 All of the web applications utilize following two libraries for database access and common utility functions:
@@ -124,5 +117,23 @@ Some external BrAPPs, which are tools built using BrAPI specifications, have bee
 # Database Schema
 See [Database-Schema-Documentation](https://github.com/IntegratedBreedingPlatform/Documentation/wiki/Database-Schema-Documentation) page.
 
+# Reference State
 
+A reference architecture is a future state that we wish to move the current architecture towards.   
+
+Business and technology are constantly changing. Architecture must accommodate change have the ability to respond to a constantly changing business and technological environment. There are a couple of patterns that we can use to help accommodate change. This include:
+* Reduce intercomponent dependencies
+* Leverage industry standards technologies (Hibernate, Spring, Tomcat) and protocols (REST and SOAP)
+* Use domain specific architecture - Generic architectures are difficult to change. They are too broad and take into account scenarios that are not used. We must limit the scope of our architecture by taking into account the domain and industry trends.
+
+With the above in mind, our current **high-level** reference architecture is depicted below. Note there are no absolutes in software and undoubtedly this architecture will evolve. 
  
+![Reference Architecture Overview](https://raw.githubusercontent.com/IntegratedBreedingPlatform/Documentation/master/images/bms_referencestate_tiers.png)
+
+The architecture above is designed to accommodate three main tasks during a breeding cycle. These includes:
+
+* **Data Collection and Curation** - The main goal of this subsystem is to ensure easy data collection and curation. 
+* **Breeding Cycle Management** - The main goal of this subsystem is to ensure easy setup and management of various workflows during a breeding cycle
+* **Breeding Analytics** - This subsystem is responsible for the most important part of the breeding cycle i.e. making informed decisions based current and historical data collected.
+
+Note a layered architectural pattern will no be enough to support our reference architecture and will need to look towards other architectural patterns to help realise our reference architecture. 
