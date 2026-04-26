@@ -215,6 +215,8 @@ Stores the categories appearing in the BMS side menu.
 | sidebar_category_id | Primary Key : internal use only | INT | 11 |
 | sidebar_category_label | A Sentence Case representation of the label that appears on the screen. Currently transformed to all capitals in the menu bar | VARCHAR | 255 |
 | sidebar_category_name | Internal string based key to represent the menu-group item | VARCHAR | 255 |
+| sidebar_category_label_key | String based translation key for category link | VARCHAR | 255 |
+
 
 ### workbench_sidebar_category_link
 Stores links that reside in each category in the side menu for the BMS
@@ -226,6 +228,7 @@ Stores links that reside in each category in the side menu for the BMS
 | sidebar_category_id | FK to the Workbench_sidebar_category.id record, grouping this record under that major menu heading | INT | 11 |
 | sidebar_link_name | A string based key for the name | VARCHAR | 255 |
 | sidebar_link_title | String based term to be displayed on screen | VARCHAR | 255 |
+| sidebar_link_title_key | String based translation key for translation for sidebar link | VARCHAR | 255 |
 
 ## workbench_tool
 Tools that operate within the workbench portal application view.
