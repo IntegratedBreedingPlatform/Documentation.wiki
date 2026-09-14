@@ -1,51 +1,62 @@
 # Introduction
 
-Breeding Management System (BMS) is a suite of web applications that help breeders manage the breeding process. It consists of tools that help in key areas of the breeding process:
+The Breeding Management System (BMS) is a suite of web applications that help breeders manage the breeding process. It consists of tools that support key areas of the breeding workflow:
 
 * Breeding Program Planning
 * Creating Studies
-* Design Field maps
+* Designing Field Maps
 * Experimental Design
 * Label Printing
 * Running Trials
 * Inventory Management
 * Managing Germplasm and Lists
 * Statistical Analysis of Trial Data
-* Cross Study Queries
-* Generate genotyping samples
+* Cross-Study Queries
+* Generating Genotyping Samples
 
+
+---
 
 # Tech Stack
 
-The Technical Stack, and the corresponding features that are expressed in these different technologies are shown below. 
+The technical stack below outlines the technologies used in BMS and the features they enable.
 
 ## Core Platform
-The BMS makes heavy use Java and related open source technologies. This section focuses on key technolongies used in the BMS.
- 
-* [Spring Framework](https://spring.io/) : The Spring Framework is a comprehensive framework that supplies enterprise server features around a backbone of dependency injection. The extra features Spring offers are numerous - we use a subset and will likely adopt more
+
+BMS makes heavy use of Java and related open-source technologies. This section focuses on the key technologies used in BMS.
+
+**Current core versions:**
+
+| Technology | Version |
+|---|---|
+| Java | 17 |
+| Spring Boot | 2.7.18 |
+| MySQL | 5.7 |
+| Tomcat | 9 |
+
+* **[Spring Framework](https://spring.io/)** (Spring Boot 2.7.18) — A comprehensive framework that supplies enterprise server features around a backbone of dependency injection. Spring offers many capabilities; BMS currently uses a subset and will likely adopt more over time, including:
   * Dependency Injection
   * Security
   * Mail
   * REST
   * Testing
-  * Distributed Transaction Management - [Atomikos](https://www.atomikos.com/Main/WebHome)
-* [Hibernate](http://hibernate.org/) : Hibernate is a long standing Object-Relational Mapping technology modelled on the Container Managed Beans on EJB 2.0, but lighter, more flexible and more powerful. Hibernate readily couples with the Spring Framework to provide data access management at an enterprise level.
+  * Distributed Transaction Management — [Atomikos](https://www.atomikos.com/Main/WebHome)
+* **[Hibernate](http://hibernate.org/)** — A long-standing Object-Relational Mapping (ORM) technology, modeled on the Container Managed Beans of EJB 2.0, but lighter, more flexible, and more powerful. Hibernate integrates closely with the Spring Framework to provide enterprise-level data access management.
 
 ## UI
-* [Javascript/JQuery](https://jquery.com/)
- * JQuery is a long established framework for making it easy for Javascript code to access and manipulate the DOM - the Object Oriented expression of the underlying structure of the HTML page.
-* [Thymeleaf](http://www.thymeleaf.org/)
- * Thymeleaf is a Spring Framework technology for HTML templating. HTML templating is a server side rendering of HTML, that nests data from the DB into the HTML page before sending HTML to the browser. (In contrast, client side rendering occurs when JS and JSON is sent to the browser, and the browser assembles the page by running the Javascript in the browser to create the HTML
-* [AngularJS](https://angularjs.org/) / [Angular](https://angular.io/)
- * Angular is a popular MVC framework for Javascript
 
-### Database
+* **[JavaScript / jQuery](https://jquery.com/)** — jQuery is a long-established framework that simplifies how JavaScript accesses and manipulates the DOM (the object-oriented representation of an HTML page's structure).
+* **[Thymeleaf](http://www.thymeleaf.org/)** — A Spring Framework technology for HTML templating. Templating renders HTML server-side by embedding data from the database directly into the page before sending it to the browser. This contrasts with client-side rendering, where JS and JSON are sent to the browser and the browser itself assembles the page by executing the JavaScript.
+* **[AngularJS](https://angularjs.org/) / [Angular](https://angular.io/)** — A popular MVC framework for JavaScript.
 
-BMS uses MySQL as its data store. BMS uses InnoDB as its MySQL storage engine. InnoDB is used to provides the standard ACID-compliant transaction features, along with declarative referential integrity.
+## Database
+
+BMS uses MySQL 5.7 as its data store, with InnoDB as the storage engine. InnoDB provides standard ACID-compliant transaction features along with declarative referential integrity.
 
 ## Other Technologies Used
+
 * [Liquibase](http://www.liquibase.org/index.html)
-* [Tomcat](http://tomcat.apache.org/)
+* [Tomcat](http://tomcat.apache.org/) 9 — BMS is packaged as a WAR file and deployed to an external Tomcat 9 instance.
 * [Maven](https://maven.apache.org/)
 * [Gulp](http://gulpjs.com/)
 * [Sass](http://sass-lang.com/)
