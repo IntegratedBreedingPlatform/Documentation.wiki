@@ -77,8 +77,7 @@ mvn clean install -DskipTests
 
 On successful build, `.war` files will be created in `target` folder under each web application project directory. 
 
-### Leafnode team
-Leafnode team keeps this configuration in a single repo: BMSConfig
+This configuration is kept in a single repo: BMSConfig
 
 ## Create DB Schema
 
